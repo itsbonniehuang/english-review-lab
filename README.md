@@ -4,6 +4,8 @@
 
 **原始錯題 → 重新作答 → 理解錯誤原因 → 學習文法與單字 → 練習全新題目 → 間隔複習 → 真正掌握觀念**
 
+網站：https://itsbonniehuang.github.io/english-review-lab/
+
 純靜態網站（HTML、CSS、原生 JavaScript ES Modules、JSON），可以直接部署到 GitHub Pages。不需要後端、不呼叫任何 AI API、沒有追蹤工具。學習紀錄只存在使用者的瀏覽器（localStorage）。
 
 ## 功能
@@ -52,10 +54,10 @@ english-review-lab/
 ```powershell
 node scripts/build-data.mjs
 node scripts/validate-data.mjs
-python -m http.server 8000
+node scripts/serve.mjs 8000
 ```
 
-然後打開 `http://localhost:8000/`。直接用檔案總管打開 `index.html` 無法載入題庫，必須透過網址開啟。
+然後打開 `http://127.0.0.1:8000/english-review-lab/`（和 GitHub Pages 相同的子路徑）。直接用檔案總管打開 `index.html` 無法載入題庫，必須透過網址開啟。
 
 ## 測試
 
@@ -64,6 +66,8 @@ npx playwright test
 ```
 
 測試會啟動本機伺服器，並以 `/english-review-lab/` 子路徑模擬 GitHub Pages，涵蓋 375、390、768、1440 px 四種寬度。
+
+部署後對線上網站跑同一組測試：`npx playwright test -c playwright.live.config.js`
 
 ## 更新題庫（新增錯題照片）
 

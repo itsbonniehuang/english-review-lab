@@ -273,8 +273,7 @@ test('export, import validation and two-step clear', async ({ page }) => {
   await page.locator('[data-act=clear]').click();
   await page.locator('dialog button[value=yes]').click();
   await page.locator('dialog button[value=yes]').click();
-  st = await page.evaluate((KEY) => JSON.parse(localStorage.getItem(KEY)), KEY);
-  expect(st.attempts.length).toBe(0);
+  await expect.poll(() => page.evaluate((KEY) => JSON.parse(localStorage.getItem(KEY) || '{"attempts":[]}').attempts.length, KEY)).toBe(0);
 
   // Valid backup restores.
   await page.locator('[data-act=import]').setInputFiles({ name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(backup) });
@@ -317,7 +316,7 @@ test('vocabulary practice modes run with saved words', async ({ page }) => {
   }, KEY);
   for (const m of ['enzh', 'zhen', 'spell', 'flash', 'cloze']) {
     await page.goto(`./#/vocab/practice/${m}`);
-    await page.reload();
+    await page.reload({ waitUntil: 'networkidle' });
     await expect(page.locator('.quiz-top, .empty')).toBeVisible();
     if (m === 'enzh' || m === 'zhen') {
       await page.locator('.opt').first().click();
