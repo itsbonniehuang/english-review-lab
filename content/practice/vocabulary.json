@@ -1,0 +1,1165 @@
+[
+ {
+  "id": "prac-v-context-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-context"
+  ],
+  "level": 1,
+  "stem": "A: What ___ of music do you enjoy?\nB: I like pop music and jazz.",
+  "options": {
+   "A": "size",
+   "B": "number",
+   "C": "color",
+   "D": "kind"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "A：你喜歡哪一種類型的音樂？\nB：我喜歡流行音樂和爵士樂。",
+  "full": "A: What kind of music do you enjoy?\nB: I like pop music and jazz.",
+  "steps": [
+   "① 先閱讀 B 的回答，確認 pop music 和 jazz 代表什麼資訊。",
+   "② 關鍵字 pop music 和 jazz 都是音樂的不同種類。",
+   "③ 本題在測依照上下文選擇適當的名詞，以及 What kind of 的固定句型。",
+   "④ A 想知道 B 喜歡哪一種類型的音樂，因此使用 kind 表示種類。",
+   "⑤ size 表示尺寸；number 表示數字或數量；color 表示顏色，都無法對應音樂種類。"
+  ],
+  "point": {
+   "name": "What kind of + 名詞",
+   "formula": "What kind of + 名詞 + do / does + 主詞 + 原形動詞 ...?",
+   "tip": "當回答提供不同類型的食物、音樂、電影或運動時，可以使用 What kind of 詢問種類。"
+  },
+  "opts": {
+   "A": "size：表示大小或尺寸，不適合詢問流行音樂與爵士樂的類型。",
+   "B": "number：表示數字或數量，但回答沒有提供數量資訊。",
+   "C": "color：表示顏色，與音樂種類無關。",
+   "D": "kind：正確，表示種類或類型。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為知道 What size 可以用來提問，但本題不是在詢問物品的大小。",
+   "B": "如果你選 B，可能是因為注意到回答列出了兩種音樂，但問句詢問的是種類，而不是數量。",
+   "C": "如果你選 C，可能是因為還不熟悉不同名詞的使用情境，可以先確認回答提供的是哪一類資訊。"
+  },
+  "vocab": [
+   [
+    "kind",
+    "n.",
+    "種類；類型",
+    "what kind of music 表示哪一種類型的音樂"
+   ],
+   [
+    "pop music",
+    "n.",
+    "流行音樂",
+    "一種常見的音樂類型"
+   ],
+   [
+    "jazz",
+    "n.",
+    "爵士樂",
+    "與 pop music 並列的另一種音樂類型"
+   ]
+  ],
+  "memo": "回答提供事物的種類時，可以使用 What kind of + 名詞 提問。",
+  "hints": [
+   "先觀察 B 列出的兩個答案。",
+   "流行音樂和爵士樂都是音樂的不同類型。",
+   "選擇具有「種類；類型」意思的名詞。"
+  ]
+ },
+ {
+  "id": "prac-v-context-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-context"
+  ],
+  "level": 2,
+  "stem": "Before you mail the letter, remember to put a ___ on the envelope.",
+  "options": {
+   "A": "stamp",
+   "B": "ticket",
+   "C": "menu",
+   "D": "cover"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "在你寄出這封信之前，記得在信封上貼一張郵票。",
+  "full": "Before you mail the letter, remember to put a stamp on the envelope.",
+  "steps": [
+   "① 先閱讀整個句子，了解說話者正在準備寄信。",
+   "② 關鍵字 mail the letter 和 envelope 分別表示寄信與信封。",
+   "③ 本題在測依照生活情境與常見單字搭配選擇適當的名詞。",
+   "④ 寄信時通常需要在信封上貼郵票，因此選擇 stamp。",
+   "⑤ ticket 是票券；menu 是菜單；cover 是封面或蓋子，都不是一般寄信時需要貼在信封上的物品。"
+  ],
+  "point": {
+   "name": "依生活情境選擇單字",
+   "formula": "mail a letter / put a stamp on an envelope.",
+   "tip": "遇到單字填空題時，可以先想像句子描述的生活情境，再判斷哪個物品最合理。"
+  },
+  "opts": {
+   "A": "stamp：正確，郵票是寄送一般信件時常貼在信封上的物品。",
+   "B": "ticket：表示車票、門票等票券，不是寄信所需的郵票。",
+   "C": "menu：表示菜單，通常出現在餐廳情境。",
+   "D": "cover：表示封面或蓋子，不符合本題寄信的情境。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為票券和郵票都是小張的紙製品，但兩者的用途不同。",
+   "C": "如果你選 C，可能是因為還不熟悉 envelope 的意思，可以先利用 mail the letter 判斷情境。",
+   "D": "如果你選 D，可能是因為注意到物品需要放在信封表面，但本題強調的是寄信前需要準備的郵資。"
+  },
+  "vocab": [
+   [
+    "mail",
+    "v.",
+    "郵寄",
+    "mail the letter 表示寄出這封信"
+   ],
+   [
+    "envelope",
+    "n.",
+    "信封",
+    "on the envelope 表示在信封上"
+   ],
+   [
+    "stamp",
+    "n.",
+    "郵票；印章",
+    "本題指貼在信封上的郵票"
+   ]
+  ],
+  "memo": "單字選擇題要先找出生活情境，再選擇最符合用途的單字。",
+  "hints": [
+   "這個句子描述寄信前需要完成的事情。",
+   "空格中的物品通常會貼在信封上。",
+   "想想寄送一般信件時，用來支付郵資的小張紙製品叫什麼。"
+  ]
+ },
+ {
+  "id": "prac-v-context-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-context"
+  ],
+  "level": 2,
+  "stem": "Jason has a great ___ in space. He reads books about stars and planets every day.",
+  "options": {
+   "A": "Internet",
+   "B": "interest",
+   "C": "interview",
+   "D": "address"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "Jason 對太空非常感興趣。他每天都閱讀有關星星和行星的書籍。",
+  "full": "Jason has a great interest in space. He reads books about stars and planets every day.",
+  "steps": [
+   "① 先閱讀第二句，了解 Jason 每天閱讀哪一類書籍。",
+   "② 關鍵字 stars、planets 和 every day 顯示他對太空有濃厚的興趣。",
+   "③ 本題在測形近字的辨別，以及 have an interest in 的固定搭配。",
+   "④ Jason 經常閱讀太空相關書籍，因此使用 interest 表示興趣，形成 have a great interest in space。",
+   "⑤ Internet 表示網際網路；interview 表示訪談或面試；address 表示地址，都不符合本題語意。"
+  ],
+  "point": {
+   "name": "interest 與形近字辨別",
+   "formula": "have an interest in + 名詞 / V-ing.",
+   "tip": "Internet、interest 和 interview 的拼字有部分相似，但意思完全不同，應透過上下文與固定搭配判斷。"
+  },
+  "opts": {
+   "A": "Internet：表示網際網路，與本題描述的個人興趣不符。",
+   "B": "interest：正確，have a great interest in 表示對某事有濃厚的興趣。",
+   "C": "interview：表示訪談或面試，不符合每天閱讀太空書籍的情境。",
+   "D": "address：表示地址，與 Jason 的閱讀喜好無關。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為 Internet 和 interest 的拼字有些相似，可以再比較兩個單字的意思及常見搭配。",
+   "C": "如果你選 C，可能是因為注意到 interview 也是以 inter 開頭，但本題沒有訪問或面試的情境。",
+   "D": "如果你選 D，可能是因為還不熟悉 in space 的意思，可以利用第二句提到的星星和行星判斷。"
+  },
+  "vocab": [
+   [
+    "interest",
+    "n.",
+    "興趣",
+    "have a great interest in 表示對某事非常感興趣"
+   ],
+   [
+    "space",
+    "n.",
+    "太空；空間",
+    "本題指地球以外的太空"
+   ],
+   [
+    "planet",
+    "n.",
+    "行星",
+    "stars and planets 表示星星與行星"
+   ]
+  ],
+  "memo": "遇到拼字相似的單字，不要只看字形，要利用句意與固定搭配判斷。",
+  "hints": [
+   "Jason 每天閱讀與太空有關的書籍。",
+   "這個習慣顯示他對太空有某種喜好。",
+   "選擇可以與 have a great ... in 搭配，並表示興趣的名詞。"
+  ]
+ },
+ {
+  "id": "prac-v-context-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "v-context"
+  ],
+  "level": 3,
+  "stem": "We got up at five in the morning and went to the beach to watch the ___. The sun slowly appeared above the sea. (sun + rise，合成一個單字)",
+  "answer": "sunrise",
+  "accept": [],
+  "shuffle": false,
+  "tr": "我們早上五點起床，前往海灘觀賞日出。太陽慢慢從海面上升起。",
+  "full": "We got up at five in the morning and went to the beach to watch the sunrise. The sun slowly appeared above the sea.",
+  "steps": [
+   "① 先觀察事情發生的時間，以及太陽在第二句中的變化。",
+   "② 關鍵字 five in the morning 和 appeared above the sea 表示清晨太陽升起的情景。",
+   "③ 本題在測依照上下文辨別 sunrise 與 sunset，以及複合名詞的組成。",
+   "④ 清晨太陽從海面升起是日出，將 sun 和 rise 合成一個單字 sunrise。",
+   "⑤ 常見錯誤是混淆 sunrise 和 sunset，或將複合名詞錯誤拆成 sun rise 兩個單字。"
+  ],
+  "point": {
+   "name": "sunrise 與 sunset 的差異",
+   "formula": "sun + rise = sunrise（日出）/ sun + set = sunset（日落）.",
+   "tip": "rise 表示升起，set 可以表示太陽落下。觀察時間與太陽移動的方向，就能區分兩者。"
+  },
+  "vocab": [
+   [
+    "rise",
+    "v.",
+    "升起；上升",
+    "the sun rises 表示太陽升起"
+   ],
+   [
+    "appear",
+    "v.",
+    "出現",
+    "appeared above the sea 表示出現在海面上方"
+   ],
+   [
+    "beach",
+    "n.",
+    "海灘",
+    "go to the beach 表示前往海灘"
+   ]
+  ],
+  "memo": "清晨太陽升起是 sunrise，傍晚太陽落下是 sunset。",
+  "hints": [
+   "故事發生在早上五點，而不是傍晚。",
+   "太陽正在出現並升起，而不是慢慢消失。",
+   "將表示太陽的名詞與表示升起的單字合併成一個複合名詞。"
+  ]
+ },
+ {
+  "id": "prac-v-context-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-context"
+  ],
+  "level": 4,
+  "stem": "Which sentence uses a word incorrectly?（哪一個句子中的單字使用不正確？）",
+  "options": {
+   "A": "The waiter brought us two cups of tea at the restaurant.",
+   "B": "My mother keeps important papers in a drawer.",
+   "C": "The farmer served us dinner and brought us the bill at the restaurant.",
+   "D": "The driver stopped the bus in front of the station."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子中的單字使用不正確？\nA：服務生在餐廳端了兩杯茶給我們。\nB：我的媽媽把重要文件放在抽屜裡。\nC：農夫在餐廳為我們提供晚餐，並拿帳單給我們。\nD：司機把公車停在車站前面。",
+  "full": "The waiter served us dinner and brought us the bill at the restaurant.",
+  "steps": [
+   "① 先找出每個句子中的人物或物品名詞，確認它們的意思。",
+   "② 關鍵字 served us dinner、the bill 和 at the restaurant 描述餐廳服務生的典型工作。",
+   "③ 本題在測職業單字、物品名詞及其常見使用情境。",
+   "④ 在一般餐廳服務的情境中，負責送餐與提供帳單的人通常是 waiter，而不是 farmer，因此 C 的用字最不符合常見情境。",
+   "⑤ A 的 waiter 符合餐廳情境；B 的 drawer 表示存放物品的抽屜；D 的 driver 符合駕駛公車的情境。"
+  ],
+  "point": {
+   "name": "職業名詞與物品名詞的辨別",
+   "formula": "waiter → serve food / farmer → grow crops / driver → drive vehicles / drawer → keep things.",
+   "tip": "許多以 -er 結尾的單字表示從事某種工作的人，但 drawer 在家具情境中表示抽屜，不是職業。"
+  },
+  "opts": {
+   "A": "用字正確，waiter 表示餐廳服務生，端飲料符合其常見工作內容。",
+   "B": "用字正確，drawer 表示抽屜，可以用來存放文件。",
+   "C": "用字最不符合一般情境，farmer 表示農夫，而餐廳送餐及提供帳單通常是服務生的工作。",
+   "D": "用字正確，driver 表示司機，駕駛公車符合其工作內容。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為混淆 waiter 與其他以 -er 結尾的職業名詞，可以利用 restaurant 判斷。",
+   "B": "如果你選 B，可能是因為認為所有以 -er 結尾的單字都表示人物，但 drawer 在本題表示家具中的抽屜。",
+   "D": "如果你選 D，可能是因為還不熟悉 driver 的意思，可以從動詞 drive 表示駕駛來推測。"
+  },
+  "vocab": [
+   [
+    "waiter",
+    "n.",
+    "服務生",
+    "負責餐廳送餐等服務工作的人"
+   ],
+   [
+    "farmer",
+    "n.",
+    "農夫；農民",
+    "通常指從事農業工作的人"
+   ],
+   [
+    "drawer",
+    "n.",
+    "抽屜",
+    "in a drawer 表示在抽屜裡"
+   ]
+  ],
+  "memo": "不要只靠 -er 字尾判斷單字意思，要確認它代表人物還是物品，以及是否符合上下文。",
+  "hints": [
+   "先將每個句子的名詞與後面的動作配對。",
+   "有些以 -er 結尾的單字表示職業，有些則表示物品。",
+   "找出人物的職業與句子描述的典型工作內容最不相符的選項。"
+  ]
+ },
+ {
+  "id": "prac-v-context-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "v-context"
+  ],
+  "level": 5,
+  "stem": "請依照括號中的中文意思，改正以下三個句子中的錯誤單字，並寫出完整的英文句子。\n1. I couldn't find the information because my phone had no interest connection.（網際網路連線）\n2. The sky turned orange as we watched the sunrise at six in the evening.（日落）\n3. Before the school trip, the children were counted, checked, and giving name tags.（被發給名牌）",
+  "answer": "1. I couldn't find the information because my phone had no Internet connection.\n2. The sky turned orange as we watched the sunset at six in the evening.\n3. Before the school trip, the children were counted, checked, and given name tags.",
+  "checklist": [
+   "第一題有沒有區分表示興趣的單字與表示網際網路的單字？",
+   "第二題有沒有根據 in the evening 選擇正確的日出或日落單字？",
+   "第三題有沒有根據 were counted 和 checked，將 give 改成正確的過去分詞？",
+   "有沒有完整保留原本句子的其他內容，而不是只寫出更正後的單字？"
+  ],
+  "shuffle": false,
+  "tr": "1. 我找不到那些資訊，因為我的手機沒有網際網路連線。\n2. 傍晚六點，我們觀賞日落時，天空變成了橘色。\n3. 在校外教學之前，孩子們被清點人數、接受檢查，並獲發名牌。",
+  "full": "1. I couldn't find the information because my phone had no Internet connection.\n2. The sky turned orange as we watched the sunset at six in the evening.\n3. Before the school trip, the children were counted, checked, and given name tags.",
+  "steps": [
+   "① 先閱讀每個完整句子，找出與括號中文意思不符的單字。",
+   "② 關鍵字 phone 和 connection 指向網路連線；in the evening 指向傍晚；were counted 和 checked 提供被動語態及並列結構的線索。",
+   "③ 本題在測形近字辨別、依情境選字，以及並列結構中的動詞形式一致性。",
+   "④ 第一題將 interest 改為 Internet；第二題將 sunrise 改為 sunset；第三題將 giving 改為過去分詞 given，使三個並列動作都搭配 were。",
+   "⑤ 常見錯誤是只根據單字外觀作答、忽略時間線索，或在被動語態的並列結構中混用現在分詞與過去分詞。"
+  ],
+  "point": {
+   "name": "上下文線索與並列結構的綜合運用",
+   "formula": "Internet connection / watch the sunset / be + p.p., p.p., and p.p.",
+   "tip": "選字時可以依序檢查單字意思、常見搭配、上下文情境及文法形式，避免只憑拼字印象作答。"
+  },
+  "vocab": [
+   [
+    "connection",
+    "n.",
+    "連線；連結",
+    "Internet connection 表示網際網路連線"
+   ],
+   [
+    "sunset",
+    "n.",
+    "日落；夕陽",
+    "watch the sunset 表示觀賞日落"
+   ],
+   [
+    "give",
+    "v.",
+    "給予",
+    "give → gave → given；本題需要使用過去分詞"
+   ]
+  ],
+  "memo": "依上下文選字時，要同時檢查意思是否合理、搭配是否自然，以及文法形式是否正確。",
+  "hints": [
+   "第一題與手機上網有關，第二題與傍晚的太陽有關，第三題與孩子們接受的動作有關。",
+   "前兩題需要更換意思不符合情境的名詞，第三題則需要調整動詞形式。",
+   "第三題的三個動詞共用 were，請觀察 counted 和 checked 的形式，並回想 give 的三態變化。"
+  ]
+ },
+ {
+  "id": "prac-v-collocation-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-collocation"
+  ],
+  "level": 1,
+  "stem": "Emma is crazy ___ Korean music. She listens to it every day.",
+  "options": {
+   "A": "with",
+   "B": "about",
+   "C": "at",
+   "D": "from"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "Emma 非常迷戀韓國音樂。她每天都聽韓國音樂。",
+  "full": "Emma is crazy about Korean music. She listens to it every day.",
+  "steps": [
+   "① 先觀察空格前面的形容詞 crazy，以及後面的名詞 Korean music。",
+   "② 關鍵字 listens to it every day 表示 Emma 非常喜歡韓國音樂。",
+   "③ 本題在測 be crazy about 表示非常喜歡或熱衷於某事物的固定搭配。",
+   "④ crazy 表示對某事物非常著迷時，通常搭配介系詞 about，因此選擇 about。",
+   "⑤ with、at 和 from 雖然都是常見介系詞，但不符合本題表示熱衷於某事物的固定搭配。"
+  ],
+  "point": {
+   "name": "be crazy about",
+   "formula": "主詞 + be + crazy about + 名詞 / V-ing.",
+   "tip": "be crazy about 的意思是非常喜歡或熱衷於某事物，語氣比 like 更強烈。"
+  },
+  "opts": {
+   "A": "with：不符合本題表示熱衷於某事物的固定搭配。",
+   "B": "about：正確，be crazy about Korean music 表示非常迷戀韓國音樂。",
+   "C": "at：常出現在 be good at 等片語中，但不是本題需要的介系詞。",
+   "D": "from：通常表示來源或起點，不符合 crazy 的固定搭配。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得 be happy with 等形容詞搭配，但不同形容詞需要搭配不同的介系詞。",
+   "C": "如果你選 C，可能是因為將 be good at 的搭配套用到 crazy，可以分別記憶這兩個片語。",
+   "D": "如果你選 D，可能是因為還不熟悉 crazy 的片語用法，可以將整個片語一起記憶。"
+  },
+  "vocab": [
+   [
+    "crazy",
+    "adj.",
+    "瘋狂的；著迷的",
+    "be crazy about 表示非常喜歡某事物"
+   ],
+   [
+    "Korean",
+    "adj.",
+    "韓國的；韓語的",
+    "Korean music 表示韓國音樂"
+   ],
+   [
+    "listen to",
+    "phr. v.",
+    "聆聽",
+    "listen to music 表示聽音樂"
+   ]
+  ],
+  "memo": "非常喜歡某事物可以用 be crazy about，記得將形容詞與介系詞一起背。",
+  "hints": [
+   "Emma 每天都聽韓國音樂，表示她非常喜歡它。",
+   "空格需要填入與 crazy 搭配的介系詞。",
+   "回想表示「對某事物著迷」的固定片語，而不是表示擅長某事的片語。"
+  ]
+ },
+ {
+  "id": "prac-v-collocation-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-collocation"
+  ],
+  "level": 2,
+  "stem": "My mother has a bad cold, so she decided to take some time ___ work and rest at home.",
+  "options": {
+   "A": "on",
+   "B": "over",
+   "C": "up",
+   "D": "off"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "我的媽媽得了嚴重的感冒，所以她決定暫時請假，在家休息。",
+  "full": "My mother has a bad cold, so she decided to take some time off work and rest at home.",
+  "steps": [
+   "① 先閱讀整個句子，了解媽媽目前的身體狀況與接下來的安排。",
+   "② 關鍵字 bad cold 和 rest at home 表示媽媽需要暫時停止工作並休息。",
+   "③ 本題在測 take time off work 表示暫時請假或休息的固定片語。",
+   "④ 媽媽因為生病而決定暫時不上班，因此使用 take some time off work。",
+   "⑤ on、over 和 up 都無法與本題的 take some time 形成表示請假的固定搭配。"
+  ],
+  "point": {
+   "name": "take time off",
+   "formula": "take + 時間 + off + work / school.",
+   "tip": "take time off 表示暫時離開工作或學校去休息、處理私事，也可以說 take a day off，表示休假一天。"
+  },
+  "opts": {
+   "A": "on：不符合 take time off 表示請假的固定搭配。",
+   "B": "over：take over 表示接管，但本題不是接管工作的情境。",
+   "C": "up：take up 可以表示開始從事某項活動或占用時間，但不表示請假休息。",
+   "D": "off：正確，take some time off work 表示暫時請假不上班。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為注意到 work 與時間有關，但本題強調的是暫時離開工作。",
+   "B": "如果你選 B，可能是因為曾經學過 take over，但這個片語表示接管，與請假的意思不同。",
+   "C": "如果你選 C，可能是因為記得 take up 與時間有關，但本題需要的是表示休假的固定片語。"
+  },
+  "vocab": [
+   [
+    "cold",
+    "n.",
+    "感冒",
+    "have a bad cold 表示得了嚴重的感冒"
+   ],
+   [
+    "decide",
+    "v.",
+    "決定",
+    "decide to + 原形動詞表示決定做某事"
+   ],
+   [
+    "take time off",
+    "phr.",
+    "請假；暫時休息",
+    "take some time off work 表示暫時請假不上班"
+   ]
+  ],
+  "memo": "take time off 表示暫時請假休息，不是花時間工作的意思。",
+  "hints": [
+   "媽媽因為感冒，需要在家休息。",
+   "空格所在的片語應該表示暫時離開工作。",
+   "回想哪個小字可以與 take a day 搭配，表示休假一天。"
+  ]
+ },
+ {
+  "id": "prac-v-collocation-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-collocation"
+  ],
+  "level": 2,
+  "stem": "The two countries stopped fighting. Their people hope to live in ___ with each other from now on.",
+  "options": {
+   "A": "peace",
+   "B": "piece",
+   "C": "place",
+   "D": "price"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "這兩個國家停止了戰爭。他們的人民希望從今以後能夠和平共處。",
+  "full": "The two countries stopped fighting. Their people hope to live in peace with each other from now on.",
+  "steps": [
+   "① 先閱讀第一句，了解兩個國家之間發生了什麼變化。",
+   "② 關鍵字 stopped fighting 表示雙方已經停止戰爭或衝突。",
+   "③ 本題在測 live in peace with 的固定搭配，以及 peace 和 piece 等形近字的辨別。",
+   "④ 人們希望停止衝突並和平共處，因此使用 peace，形成 live in peace with each other。",
+   "⑤ piece 表示一片或一塊；place 表示地方；price 表示價格，都不符合和平共處的語意。"
+  ],
+  "point": {
+   "name": "live in peace with",
+   "formula": "live in peace with + 人 / 群體.",
+   "tip": "peace 表示和平，piece 表示一片或一塊。兩個單字的發音相同，但拼字及意思不同。"
+  },
+  "opts": {
+   "A": "peace：正確，live in peace with each other 表示彼此和平共處。",
+   "B": "piece：表示一片或一塊，例如 a piece of paper，不表示和平。",
+   "C": "place：表示地方，與停止衝突後的相處方式無關。",
+   "D": "price：表示價格，不符合本題的國家與人民和平共處情境。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為 peace 和 piece 的發音相同，可以利用它們各自的固定搭配來區分。",
+   "C": "如果你選 C，可能是因為看到 live in 就想到居住地點，但本題描述的是人們相處的方式。",
+   "D": "如果你選 D，可能是因為這些單字的拼字有些相似，可以先利用 stopped fighting 判斷句意。"
+  },
+  "vocab": [
+   [
+    "peace",
+    "n.",
+    "和平；平靜",
+    "live in peace 表示和平地生活"
+   ],
+   [
+    "fight",
+    "v.",
+    "打架；戰鬥",
+    "stop fighting 表示停止戰鬥"
+   ],
+   [
+    "from now on",
+    "phr.",
+    "從今以後",
+    "表示從現在開始的未來時間"
+   ]
+  ],
+  "memo": "live in peace with 表示與某人和平共處，注意 peace 和 piece 的拼字差異。",
+  "hints": [
+   "兩個國家已經停止戰爭。",
+   "人們希望未來能夠沒有衝突地一起生活。",
+   "選擇表示和平，而不是物品的一部分、地點或價格的名詞。"
+  ]
+ },
+ {
+  "id": "prac-v-collocation-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "v-collocation"
+  ],
+  "level": 3,
+  "stem": "Before you put the new desk together, read the guide carefully and ___ the steps in the correct order. (按照；遵循，f 開頭)",
+  "answer": "follow",
+  "accept": [],
+  "shuffle": false,
+  "tr": "在組裝新書桌之前，請仔細閱讀說明書，並依照正確順序完成步驟。",
+  "full": "Before you put the new desk together, read the guide carefully and follow the steps in the correct order.",
+  "steps": [
+   "① 先觀察句子描述的活動是組裝新書桌，以及需要完成哪些準備工作。",
+   "② 關鍵字 read the guide、the steps 和 in the correct order 表示需要依照說明書的順序操作。",
+   "③ 本題在測 follow the steps 表示遵循步驟的固定搭配。",
+   "④ follow 可以表示按照指示或步驟行動，而且本題的祈使句中，read 和空格中的動詞以 and 並列，因此使用原形動詞 follow。",
+   "⑤ 常見錯誤是使用 follows、following 或 followed，這些形式都無法與本題的祈使句結構正確搭配。"
+  ],
+  "point": {
+   "name": "follow the steps",
+   "formula": "follow + the steps / the rules / the instructions.",
+   "tip": "follow 不只表示跟隨某個人，也可以表示遵循規則、步驟或指示。"
+  },
+  "vocab": [
+   [
+    "follow",
+    "v.",
+    "跟隨；遵循",
+    "follow the steps 表示按照步驟進行"
+   ],
+   [
+    "guide",
+    "n.",
+    "指南；說明書",
+    "read the guide 表示閱讀說明書"
+   ],
+   [
+    "put together",
+    "phr. v.",
+    "組裝；拼裝",
+    "put the desk together 表示組裝書桌"
+   ]
+  ],
+  "memo": "follow 可以搭配 steps、rules 和 instructions，表示按照步驟、規則或指示行動。",
+  "hints": [
+   "組裝家具時，需要按照說明書的順序進行。",
+   "空格中的動詞應該具有「遵循」的意思。",
+   "這個動詞以 f 開頭，也可以用來表示跟在某人後面，而且本題需要使用原形。"
+  ]
+ },
+ {
+  "id": "prac-v-collocation-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-collocation"
+  ],
+  "level": 4,
+  "stem": "Which sentence does NOT use the correct English collocation?",
+  "options": {
+   "A": "We stayed indoors because of the heavy rain.",
+   "B": "The village is 800 meters above sea level.",
+   "C": "Brushing your teeth twice a day is a good health custom.",
+   "D": "My sister is crazy about collecting postcards."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子沒有使用正確的英文固定搭配？\nA：因為下大雨，我們待在室內。\nB：這座村莊位於海拔 800 公尺處。\nC：每天刷牙兩次是一個良好的健康習慣。\nD：我的姊姊非常熱衷於收集明信片。",
+  "full": "Brushing your teeth twice a day is a good health habit.",
+  "steps": [
+   "① 先找出每個句子中的主要詞語搭配，確認它們在英文中的常見用法。",
+   "② 關鍵字 heavy rain、sea level、health custom 和 crazy about 分別涉及天氣、高度、習慣與喜好。",
+   "③ 本題在測固定搭配，以及 habit 和 custom 的語意差異。",
+   "④ C 描述個人每天重複進行的健康行為，應使用 habit 表示個人習慣，而不是通常用來描述群體傳統的 custom。",
+   "⑤ A 的 heavy rain 是常見搭配；B 的 above sea level 正確表示海拔高度；D 的 be crazy about 正確表示熱衷於某事。"
+  ],
+  "point": {
+   "name": "常見固定搭配與 habit 的用法",
+   "formula": "heavy rain / above sea level / a good health habit / be crazy about + V-ing.",
+   "tip": "habit 通常表示個人經常重複的行為；custom 通常表示某個社會或群體的習俗。"
+  },
+  "opts": {
+   "A": "搭配正確，heavy rain 表示大雨，是常見的天氣用語。",
+   "B": "搭配正確，above sea level 表示高於海平面，用於描述海拔高度。",
+   "C": "搭配不自然，個人每天刷牙的行為應稱為 habit，而不是 custom。",
+   "D": "搭配正確，be crazy about collecting postcards 表示非常熱衷於收集明信片。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為習慣將 heavy 理解為重量很重，但 heavy 也可以用來形容雨勢很大。",
+   "B": "如果你選 B，可能是因為不熟悉 sea level 的意思，它是表示海平面的固定搭配。",
+   "D": "如果你選 D，可能是因為認為 about 後面不能接動詞，但介系詞後面可以使用動名詞 collecting。"
+  },
+  "vocab": [
+   [
+    "habit",
+    "n.",
+    "習慣",
+    "a good health habit 表示良好的健康習慣"
+   ],
+   [
+    "custom",
+    "n.",
+    "習俗；慣例",
+    "通常指群體或社會共同遵循的傳統"
+   ],
+   [
+    "sea level",
+    "n.",
+    "海平面",
+    "above sea level 用於描述海拔高度"
+   ]
+  ],
+  "memo": "個人經常重複的行為通常用 habit，群體或社會的傳統習俗通常用 custom。",
+  "hints": [
+   "題目要求找出搭配不正確或不自然的句子。",
+   "分別確認四個句子中的固定搭配是否符合英文常見用法。",
+   "特別注意描述個人日常行為與描述社會傳統時，應使用不同的名詞。"
+  ]
+ },
+ {
+  "id": "prac-v-collocation-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "v-collocation"
+  ],
+  "level": 5,
+  "stem": "請完成以下三個任務。\n1. 將「養成每天早起的好習慣」翻譯成英文，使用 develop 和 habit。\n2. 將「我們應該按照老師的指示」翻譯成英文，使用 follow 和 instructions。\n3. 根據情境寫出適合的英文諺語：Ben 比其他人更早到市場，因此買到了最新鮮的水果。提示：這句諺語與早起的鳥有關。",
+  "answer": "1. Develop a good habit of getting up early every day.\n2. We should follow the teacher's instructions.\n3. The early bird catches the worm.",
+  "checklist": [
+   "第一題有沒有使用 develop a good habit 表示養成好習慣？",
+   "第一題有沒有在介系詞 of 後面使用動名詞 getting？",
+   "第二題有沒有使用 follow the teacher's instructions，並在 should 後面使用原形動詞？",
+   "第三題有沒有完整寫出表示及早行動能取得優勢的英文諺語？"
+  ],
+  "shuffle": false,
+  "tr": "1. 養成每天早起的好習慣。\n2. 我們應該按照老師的指示。\n3. 早起的鳥兒有蟲吃，意指及早行動的人更容易獲得機會。",
+  "full": "1. Develop a good habit of getting up early every day.\n2. We should follow the teacher's instructions.\n3. The early bird catches the worm.",
+  "steps": [
+   "① 先閱讀三個任務，分別找出習慣、遵循指示及及早行動的核心意思。",
+   "② 關鍵字 develop、habit、follow、instructions 和早起的鳥提供固定搭配與諺語的線索。",
+   "③ 本題在測常見固定搭配及英文諺語在新情境中的運用。",
+   "④ 第一題使用 develop a good habit of getting up early；第二題使用 follow the teacher's instructions；第三題使用表示及早行動能獲得優勢的諺語。",
+   "⑤ 常見錯誤是將 habit 誤寫成 custom、在 of 後面使用原形動詞、在 should 後面使用 follows，或任意改動諺語中的固定用字。"
+  ],
+  "point": {
+   "name": "固定搭配與英文諺語的綜合運用",
+   "formula": "develop a habit of + V-ing / follow + instructions / The early bird catches the worm.",
+   "tip": "固定搭配適合整組記憶；英文諺語除了記住原句，也要理解它所傳達的人生道理及適用情境。"
+  },
+  "vocab": [
+   [
+    "develop",
+    "v.",
+    "發展；培養；養成",
+    "develop a habit 表示養成習慣"
+   ],
+   [
+    "instruction",
+    "n.",
+    "指示；說明",
+    "follow the instructions 表示遵循指示"
+   ],
+   [
+    "worm",
+    "n.",
+    "蟲；蠕蟲",
+    "在本題諺語中象徵及早行動所獲得的機會"
+   ]
+  ],
+  "memo": "固定搭配要整組記憶，英文諺語則要同時理解字面意思與實際寓意。",
+  "hints": [
+   "第一題要表達培養習慣，第二題要表達按照指示，第三題要表達及早行動的好處。",
+   "第一題可以使用介系詞 of 連接習慣的具體內容；第二題注意 should 後面的動詞形式。",
+   "第三題的諺語以一隻早起的鳥為主詞，描述牠因為早起而獲得食物。"
+  ]
+ },
+ {
+  "id": "prac-v-numbers-time-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "level": 1,
+  "stem": "There are 40 students in the English club. Which is the correct spelling of 40?",
+  "options": {
+   "A": "fourty",
+   "B": "fourteen",
+   "C": "forty",
+   "D": "forteen"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "英文社有 40 位學生。哪一個是數字 40 的正確英文拼法？",
+  "full": "There are forty students in the English club.",
+  "steps": [
+   "① 先確認題目要求將哪一個阿拉伯數字寫成英文。",
+   "② 關鍵字 40 表示四十，而不是十四。",
+   "③ 本題在測英文基數的特殊拼字，特別是 forty 與 fourteen 的差異。",
+   "④ 數字 40 的正確英文拼法是 forty，雖然 4 拼成 four，但 40 的拼法沒有 u。",
+   "⑤ fourty 和 forteen 都是錯誤拼法；fourteen 則是數字 14 的正確英文拼法。"
+  ],
+  "point": {
+   "name": "forty 的特殊拼字",
+   "formula": "4 = four / 14 = fourteen / 40 = forty.",
+   "tip": "40 的英文是 forty，不是 fourty。注意它與 four 和 fourteen 的拼字差異。"
+  },
+  "opts": {
+   "A": "fourty：常見的錯誤拼法，正確的 40 不包含字母 u。",
+   "B": "fourteen：拼字正確，但代表數字 14，而不是 40。",
+   "C": "forty：正確，表示數字 40。",
+   "D": "forteen：不是正確的英文數字拼法。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為將 four 直接加上 ty，但 40 的英文具有特殊拼字，需要去掉 u。",
+   "B": "如果你選 B，可能是因為混淆了以 -teen 和 -ty 結尾的數字，可以比較十四與四十。",
+   "D": "如果你選 D，可能是因為同時混淆了數字的拼字與字尾，可以將 four、fourteen 和 forty 放在一起記憶。"
+  },
+  "vocab": [
+   [
+    "forty",
+    "num.",
+    "四十",
+    "forty students 表示四十位學生"
+   ],
+   [
+    "fourteen",
+    "num.",
+    "十四",
+    "與 forty 的數值及拼字不同"
+   ],
+   [
+    "club",
+    "n.",
+    "社團；俱樂部",
+    "English club 表示英文社"
+   ]
+  ],
+  "memo": "fourteen 是十四，forty 是四十，特別注意 forty 沒有字母 u。",
+  "hints": [
+   "題目要找的是四十，而不是十四。",
+   "整十的英文數字通常以 -ty 結尾。",
+   "這個數字的拼字與 four 不完全相同，需要留意其中一個字母的變化。"
+  ]
+ },
+ {
+  "id": "prac-v-numbers-time-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "level": 2,
+  "stem": "The movie starts at 6:00 p.m. It is now 5:45 p.m., and we have fifteen minutes before the movie starts. What time is it now?",
+  "options": {
+   "A": "It's a quarter to six.",
+   "B": "It's a quarter past six.",
+   "C": "It's a quarter to five.",
+   "D": "It's half past five."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "電影在下午六點開始。現在是下午五點四十五分，距離電影開始還有十五分鐘。現在幾點？",
+  "full": "It's a quarter to six.",
+  "steps": [
+   "① 先找出題目提供的目前時間 5:45 p.m.，不要將它與電影開始時間混淆。",
+   "② 關鍵字 fifteen minutes before the movie starts 表示距離六點還有十五分鐘。",
+   "③ 本題在測英文報時中的 a quarter、past 和 to。",
+   "④ a quarter 表示十五分鐘，而 5:45 距離六點還有十五分鐘，因此使用 a quarter to six。",
+   "⑤ a quarter past six 表示 6:15；a quarter to five 表示 4:45；half past five 表示 5:30。"
+  ],
+  "point": {
+   "name": "使用 to 表示距離下一個整點的時間",
+   "formula": "剩餘分鐘數 + to + 下一個整點.",
+   "tip": "a quarter 表示十五分鐘。使用 to 報時時，要說下一個即將到達的整點，而不是目前的整點。"
+  },
+  "opts": {
+   "A": "It's a quarter to six.：正確，表示距離六點還有十五分鐘，也就是 5:45。",
+   "B": "It's a quarter past six.：表示六點過十五分鐘，也就是 6:15。",
+   "C": "It's a quarter to five.：表示距離五點還有十五分鐘，也就是 4:45。",
+   "D": "It's half past five.：表示五點過三十分鐘，也就是 5:30。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為已經知道 a quarter 表示十五分鐘，但混淆了 past 和 to 的時間方向。",
+   "C": "如果你選 C，可能是因為注意到目前是五點多，但使用 to 時應該說下一個整點。",
+   "D": "如果你選 D，可能是因為混淆了 a quarter 和 half，前者是十五分鐘，後者是三十分鐘。"
+  },
+  "vocab": [
+   [
+    "quarter",
+    "n.",
+    "四分之一；十五分鐘",
+    "a quarter of an hour 表示十五分鐘"
+   ],
+   [
+    "past",
+    "prep.",
+    "超過；經過",
+    "報時時表示已經過了某個整點"
+   ],
+   [
+    "to",
+    "prep.",
+    "距離；到",
+    "報時時表示距離下一個整點還有多久"
+   ]
+  ],
+  "memo": "5:45 可以說 a quarter to six，因為距離下一個整點六點還有十五分鐘。",
+  "hints": [
+   "目前時間是五點四十五分，不是六點。",
+   "距離下一個整點還有十五分鐘。",
+   "選擇表示距離下一個整點還有多久的介系詞，並注意下一個整點是幾點。"
+  ]
+ },
+ {
+  "id": "prac-v-numbers-time-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "level": 2,
+  "stem": "On Monday, May 10, Amy arrived in Japan. She visited a museum the next day. When did she visit the museum?",
+  "options": {
+   "A": "On Sunday, May 9.",
+   "B": "On Monday, May 10.",
+   "C": "On Wednesday, May 12.",
+   "D": "On Tuesday, May 11."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "Amy 在 5 月 10 日星期一抵達日本。她在隔天參觀了一間博物館。她是什麼時候參觀博物館的？",
+  "full": "She visited the museum on Tuesday, May 11.",
+  "steps": [
+   "① 先找出 Amy 抵達日本的日期與星期，作為計算時間的基準。",
+   "② 關鍵字 Monday, May 10 和 the next day 表示從 5 月 10 日往後推一天。",
+   "③ 本題在測 the next day 表示隔天的時間片語。",
+   "④ 星期一的隔天是星期二，5 月 10 日的隔天是 5 月 11 日，因此選擇 On Tuesday, May 11。",
+   "⑤ A 是前一天；B 是抵達當天；C 是抵達後兩天，都不符合 the next day 的意思。"
+  ],
+  "point": {
+   "name": "the next day 的時間用法",
+   "formula": "基準日期 + 一天 = the next day.",
+   "tip": "the next day 表示某個已提及日期的隔天，不一定是從今天算起的明天。"
+  },
+  "opts": {
+   "A": "On Sunday, May 9.：是 Amy 抵達日本的前一天。",
+   "B": "On Monday, May 10.：是 Amy 抵達日本的當天。",
+   "C": "On Wednesday, May 12.：是 Amy 抵達日本後的第二天。",
+   "D": "On Tuesday, May 11.：正確，是 Amy 抵達日本的隔天。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為混淆了 the next day 和 the day before，前者往後推一天，後者往前推一天。",
+   "B": "如果你選 B，可能是因為直接選擇了文章中出現的日期，但還需要根據 the next day 進行推算。",
+   "C": "如果你選 C，可能是因為將隔天理解成兩天後，可以先以抵達日期為基準，只往後推一天。"
+  },
+  "vocab": [
+   [
+    "arrive",
+    "v.",
+    "抵達",
+    "arrive in Japan 表示抵達日本"
+   ],
+   [
+    "museum",
+    "n.",
+    "博物館",
+    "visit a museum 表示參觀博物館"
+   ],
+   [
+    "the next day",
+    "phr.",
+    "隔天；第二天",
+    "指某個已提及日期之後的一天"
+   ]
+  ],
+  "memo": "the next day 是以句子中已知的日期為基準，往後推一天。",
+  "hints": [
+   "Amy 抵達日本的日期是 5 月 10 日星期一。",
+   "她不是在抵達當天參觀博物館。",
+   "將日期和星期都從抵達當天往後推一天。"
+  ]
+ },
+ {
+  "id": "prac-v-numbers-time-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "level": 3,
+  "stem": "The small hotel has ___ rooms. (97，請使用英文基數，並注意連字號)",
+  "answer": "ninety-seven",
+  "accept": [
+   "ninety‑seven"
+  ],
+  "shuffle": false,
+  "tr": "這間小旅館有九十七間客房。",
+  "full": "The small hotel has ninety-seven rooms.",
+  "steps": [
+   "① 先觀察括號中的數字 97，將它拆成十位數與個位數。",
+   "② 關鍵字 97 表示九十加七，而且題目要求使用英文基數。",
+   "③ 本題在測 ninety 的特殊拼字，以及兩位數英文基數的連字號規則。",
+   "④ 九十寫成 ninety，七寫成 seven，兩者之間使用連字號，因此完整寫法為 ninety-seven。",
+   "⑤ 常見錯誤是將 ninety 寫成 ninty 或 nin ety、漏掉連字號，或誤用表示順序的序數形式。"
+  ],
+  "point": {
+   "name": "英文兩位數基數與連字號",
+   "formula": "十位數 + 連字號 + 個位數.",
+   "tip": "21 到 99 之間不是整十的數字，寫成英文時通常需要使用連字號，例如 twenty-one 和 eighty-six。"
+  },
+  "vocab": [
+   [
+    "ninety",
+    "num.",
+    "九十",
+    "組成 90 到 99 的英文基數"
+   ],
+   [
+    "seven",
+    "num.",
+    "七",
+    "在本題作為個位數"
+   ],
+   [
+    "room",
+    "n.",
+    "房間；客房",
+    "hotel rooms 表示旅館客房"
+   ]
+  ],
+  "memo": "英文兩位數基數若同時具有十位數與非零的個位數，記得使用連字號。",
+  "hints": [
+   "將 97 拆成九十和七。",
+   "注意九十的英文拼字需要保留正確的字母，不是直接將 nine 加上 ty。",
+   "將十位數與個位數的英文用連字號連接。"
+  ]
+ },
+ {
+  "id": "prac-v-numbers-time-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct? Pay attention to the numbers, times, and dates.",
+  "options": {
+   "A": "My grandfather is sixty-eight years old.",
+   "B": "It's a quarter past eight. (8:45)",
+   "C": "There are ninety students in the school hall.",
+   "D": "Christmas Day is on December 25."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？請注意數字、時間及日期。\nA：我的祖父六十八歲。\nB：現在是八點十五分。（括號標示為 8:45）\nC：學校禮堂裡有九十位學生。\nD：聖誕節在 12 月 25 日。",
+  "full": "It's a quarter to nine. (8:45)",
+  "steps": [
+   "① 先逐一檢查四個句子中的英文數字、報時方式與日期表達。",
+   "② 關鍵字 sixty-eight、a quarter past eight、8:45、ninety 和 December 25 提供判斷線索。",
+   "③ 本題在測英文數字拼字、連字號、報時及日期表達的錯誤辨識。",
+   "④ B 的 a quarter past eight 表示 8:15，但括號標示的是 8:45，因此應改成 a quarter to nine。",
+   "⑤ A 的 sixty-eight 正確使用連字號；C 的 ninety 拼字正確；D 使用 on 搭配特定日期，符合英文文法。"
+  ],
+  "point": {
+   "name": "數字、時間與日期的錯誤辨識",
+   "formula": "a quarter past + 整點 = 整點後十五分鐘 / a quarter to + 下一個整點 = 下一個整點前十五分鐘.",
+   "tip": "看到英文時間與阿拉伯數字同時出現時，應確認兩者是否代表相同時間，而不只是檢查英文句子的文法。"
+  },
+  "opts": {
+   "A": "句子正確，sixty-eight 表示六十八，連字號的位置也正確。",
+   "B": "句子與括號時間不一致，a quarter past eight 表示 8:15，而不是 8:45。",
+   "C": "句子正確，ninety 是九十的正確英文拼法。",
+   "D": "句子正確，December 25 是聖誕節的日期，且特定日期前使用 on。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為不確定兩位數是否需要連字號，但 sixty-eight 的拼法完全正確。",
+   "C": "如果你選 C，可能是因為不確定 ninety 是否需要保留 e，但 ninety 是正確的英文拼法。",
+   "D": "如果你選 D，可能是因為混淆月份與日期的介系詞，單獨的月份通常使用 in，特定日期則使用 on。"
+  },
+  "vocab": [
+   [
+    "sixty-eight",
+    "num.",
+    "六十八",
+    "sixty-eight years old 表示六十八歲"
+   ],
+   [
+    "hall",
+    "n.",
+    "大廳；禮堂",
+    "school hall 表示學校禮堂"
+   ],
+   [
+    "December",
+    "n.",
+    "十二月",
+    "December 25 表示十二月二十五日"
+   ]
+  ],
+  "memo": "報時題要確認 past 和 to 的方向，也要確認英文時間與數字時間是否一致。",
+  "hints": [
+   "題目要求找出不正確的句子或時間標示。",
+   "除了拼字，也要將英文報時換算成阿拉伯數字。",
+   "特別比較表示整點後十五分鐘與下一個整點前十五分鐘的兩種說法。"
+  ]
+ },
+ {
+  "id": "prac-v-numbers-time-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文。所有數字都必須使用英文拼字，報時請使用 a quarter past 或 a quarter to，並使用 the next day 表示隔天。\n1. 我們班有四十六位學生。\n2. 火車在早上七點十五分出發。\n3. 我們在下午四點四十五分抵達旅館。\n4. 我們隔天參觀了動物園。",
+  "answer": "1. There are forty-six students in our class.\n2. The train leaves at a quarter past seven in the morning.\n3. We arrived at the hotel at a quarter to five in the afternoon.\n4. We visited the zoo the next day.",
+  "checklist": [
+   "第一題有沒有正確拼寫 forty-six，並在十位數與個位數之間使用連字號？",
+   "第二題有沒有使用 a quarter past 表達七點過十五分鐘？",
+   "第三題有沒有使用 a quarter to，並以五點作為下一個整點？",
+   "第四題有沒有使用 the next day 表示隔天，並將 visit 改成過去式？"
+  ],
+  "shuffle": false,
+  "tr": "1. 我們班有四十六位學生。\n2. 火車在早上七點十五分出發。\n3. 我們在下午四點四十五分抵達旅館。\n4. 我們隔天參觀了動物園。",
+  "full": "1. There are forty-six students in our class.\n2. The train leaves at a quarter past seven in the morning.\n3. We arrived at the hotel at a quarter to five in the afternoon.\n4. We visited the zoo the next day.",
+  "steps": [
+   "① 先將四個句子的核心資訊分成學生人數、火車出發時間、抵達時間及隔天的活動。",
+   "② 關鍵字四十六、七點十五分、四點四十五分和隔天分別對應不同的數字與時間表達方式。",
+   "③ 本題在測英文基數拼字、past 和 to 的報時方式，以及 the next day 的綜合運用。",
+   "④ 第一題使用 forty-six；第二題使用 a quarter past seven；第三題使用 a quarter to five；第四題使用 the next day。",
+   "⑤ 常見錯誤是將 forty 寫成 fourty、漏掉連字號、將四點四十五分寫成 a quarter to four，或在 the next day 中漏掉定冠詞 the。"
+  ],
+  "point": {
+   "name": "數字、報時與時間片語的綜合運用",
+   "formula": "十位數-個位數 / a quarter past + 目前整點 / a quarter to + 下一個整點 / the next day.",
+   "tip": "英文報時使用 past 時，以已經過去的整點為基準；使用 to 時，以即將到達的下一個整點為基準。"
+  },
+  "vocab": [
+   [
+    "leave",
+    "v.",
+    "離開；出發",
+    "the train leaves 表示火車出發"
+   ],
+   [
+    "arrive",
+    "v.",
+    "抵達",
+    "arrive at the hotel 表示抵達旅館"
+   ],
+   [
+    "the next day",
+    "phr.",
+    "隔天",
+    "visited the zoo the next day 表示隔天參觀動物園"
+   ]
+  ],
+  "memo": "英文數字注意拼字與連字號，報時注意 past 和 to 的方向，隔天則以已知日期為基準。",
+  "hints": [
+   "先將四十六拆成十位數與個位數，並判斷兩個報時句子分別距離哪個整點十五分鐘。",
+   "七點十五分是七點之後十五分鐘；四點四十五分則是下一個整點之前十五分鐘。",
+   "最後一句描述已經發生的隔天活動，需要使用過去式及表示隔天的固定時間片語。"
+  ]
+ }
+]

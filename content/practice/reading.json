@@ -1,0 +1,2040 @@
+[
+ {
+  "id": "prac-r-detail-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-detail"
+  ],
+  "level": 1,
+  "passage": "Last Saturday, Kevin went to the city library with his sister. They arrived at ten in the morning. Kevin borrowed two books about animals, and his sister borrowed a book about cooking. After leaving the library at twelve, they had lunch at a small noodle shop. They went home at two in the afternoon.",
+  "stem": "What time did Kevin and his sister arrive at the library?",
+  "options": {
+   "A": "At ten in the morning.",
+   "B": "At twelve.",
+   "C": "At two in the afternoon.",
+   "D": "At nine in the morning."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "上星期六，Kevin 和妹妹一起去市立圖書館。他們早上十點抵達。Kevin 借了兩本關於動物的書，妹妹則借了一本關於烹飪的書。他們十二點離開圖書館後，在一家小麵店吃午餐。他們下午兩點回家。\n題目：Kevin 和妹妹幾點抵達圖書館？",
+  "full": "Kevin and his sister arrived at the library at ten in the morning.",
+  "steps": [
+   "① 先觀察題目中的 What time，知道題目在詢問時間。",
+   "② 圈出關鍵字 arrive 和 library。",
+   "③ 這題在測閱讀細節中的時間與動作配對。",
+   "④ 回到文章第二句，They arrived at ten in the morning. 直接提供抵達時間。",
+   "⑤ 十二點是離開圖書館的時間，下午兩點是回家的時間，早上九點則沒有出現在文章中。"
+  ],
+  "point": {
+   "name": "閱讀細節：時間定位",
+   "formula": "時間疑問詞 + 動作關鍵字 → 定位原文 → 核對時間",
+   "tip": "文章出現多個時間時，要確認每個時間分別對應哪一個動作。"
+  },
+  "opts": {
+   "A": "正確，文章第二句明確指出他們早上十點抵達。",
+   "B": "十二點是他們離開圖書館的時間。",
+   "C": "下午兩點是他們回家的時間。",
+   "D": "文章沒有提到早上九點。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你找到了圖書館附近的時間資訊，但沒有注意到 leaving 表示離開。",
+   "C": "如果你選 C，可能是因為你記住了文章最後出現的時間，但題目問的是抵達圖書館的時間。",
+   "D": "如果你選 D，可能是因為你根據一般圖書館的開放時間猜測，而沒有核對原文。"
+  },
+  "vocab": [
+   [
+    "arrive",
+    "v.",
+    "抵達",
+    "arrive at the library 表示抵達圖書館"
+   ],
+   [
+    "borrow",
+    "v.",
+    "借入",
+    "borrow two books 表示借兩本書"
+   ],
+   [
+    "leave",
+    "v.",
+    "離開",
+    "leaving the library 表示離開圖書館"
+   ]
+  ],
+  "memo": "看到時間不要急著選，先確認時間對應的動作。",
+  "hints": [
+   "題目是在問時間、地點，還是人物？",
+   "注意 arrive 和 leave 的意思不同。",
+   "回到文章開頭，找出描述他們抵達圖書館的句子。"
+  ]
+ },
+ {
+  "id": "prac-r-detail-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-detail"
+  ],
+  "level": 2,
+  "passage": "When Grandpa was young, he walked to school every day because there were no buses near his home. The trip took about forty minutes. Today, he lives near a train station. He usually takes the train when he visits his friends in the city. He still enjoys walking, but he only takes short walks after dinner.",
+  "stem": "How does Grandpa usually get to the city to visit his friends now?",
+  "options": {
+   "A": "He walks there.",
+   "B": "He takes the train.",
+   "C": "He takes the bus.",
+   "D": "He rides a bike."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "爺爺年輕時每天走路上學，因為他家附近沒有公車。這段路程大約需要四十分鐘。現在，他住在火車站附近。當他去市區拜訪朋友時，通常會搭火車。他仍然喜歡走路，但只會在晚餐後短暫散步。\n題目：爺爺現在通常如何前往市區拜訪朋友？",
+  "full": "Grandpa usually takes the train to visit his friends in the city now.",
+  "steps": [
+   "① 先觀察 How，知道題目詢問交通方式。",
+   "② 找出關鍵字 now、usually 和 visit his friends。",
+   "③ 這題在測能否區分過去與現在的資訊。",
+   "④ 原文用 Today 開啟現在的描述，接著說明爺爺通常搭火車拜訪朋友。",
+   "⑤ 走路上學是過去的情況，公車不是文中現在使用的交通工具，腳踏車則未被提及。"
+  ],
+  "point": {
+   "name": "閱讀細節：過去與現在",
+   "formula": "過去時間訊號 → 過去資訊；now / today → 現在資訊",
+   "tip": "同一個人物在不同時期可能有不同習慣，要特別注意題目的時間限制。"
+  },
+  "opts": {
+   "A": "走路上學是爺爺年輕時的習慣，不是現在拜訪朋友的主要方式。",
+   "B": "正確，文章指出爺爺現在通常搭火車去市區拜訪朋友。",
+   "C": "文章提到公車，但沒有說爺爺現在搭公車拜訪朋友。",
+   "D": "文章沒有提到騎腳踏車。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到了 walked to school，卻忽略題目中的 now。",
+   "C": "如果你選 C，可能是因為 buses 出現在文章中，但出現過的單字不一定就是答案。",
+   "D": "如果你選 D，可能是因為你根據生活經驗推測交通方式，而沒有找到原文證據。"
+  },
+  "vocab": [
+   [
+    "station",
+    "n.",
+    "車站",
+    "train station 表示火車站"
+   ],
+   [
+    "trip",
+    "n.",
+    "旅程；路程",
+    "The trip took about forty minutes. 表示這段路程約需四十分鐘"
+   ],
+   [
+    "usually",
+    "adv.",
+    "通常",
+    "usually takes the train 表示通常搭火車"
+   ]
+  ],
+  "memo": "以前的習慣不等於現在的習慣，時間關鍵字決定答案範圍。",
+  "hints": [
+   "題目問的是爺爺年輕時，還是現在？",
+   "找出文章中表示現在的時間訊號。",
+   "在描述現在生活的部分，尋找與拜訪朋友有關的交通方式。"
+  ]
+ },
+ {
+  "id": "prac-r-detail-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-detail"
+  ],
+  "level": 2,
+  "passage": "Amy: Are you free this Sunday, Ben?\nBen: I have a piano lesson in the morning, but I'm free after lunch.\nAmy: Great! Let's meet at the sports center at three. We can play badminton there.\nBen: Sounds good. Can I bring my cousin, Jack?\nAmy: Of course! I'll bring some water for everyone.",
+  "stem": "Which is true about their Sunday plans?",
+  "options": {
+   "A": "Amy will have a piano lesson.",
+   "B": "Ben and Amy will meet before lunch.",
+   "C": "They plan to play badminton in the afternoon.",
+   "D": "Jack will bring water for everyone."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "Amy：Ben，你這個星期日有空嗎？\nBen：我早上有鋼琴課，但午餐後有空。\nAmy：太好了！我們三點在運動中心見面吧。我們可以在那裡打羽球。\nBen：聽起來不錯。我可以帶我的表弟 Jack 一起去嗎？\nAmy：當然可以！我會幫大家帶一些水。\n題目：關於他們星期日的計畫，下列何者正確？",
+  "full": "They plan to play badminton in the afternoon.",
+  "steps": [
+   "① 先觀察 Which is true，知道要選出符合原文的敘述。",
+   "② 圈出各選項的人物、時間與動作。",
+   "③ 這題在測對話中的細節配對與同義改寫。",
+   "④ Amy 提議三點見面並打羽球，而 Ben 午餐後才有空，因此活動安排在下午。",
+   "⑤ 鋼琴課是 Ben 的行程，見面時間在午餐後，負責帶水的人則是 Amy。"
+  ],
+  "point": {
+   "name": "閱讀細節：對話資訊配對",
+   "formula": "人物 + 時間 + 動作 → 逐項核對原文",
+   "tip": "正確選項不一定照抄原文，例如 after lunch 和 at three 可以共同支持 in the afternoon。"
+  },
+  "opts": {
+   "A": "有鋼琴課的人是 Ben，不是 Amy。",
+   "B": "Ben 午餐後才有空，因此不是午餐前見面。",
+   "C": "正確，他們計畫下午三點見面並打羽球。",
+   "D": "Amy 說她會帶水，不是 Jack。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你記得鋼琴課這項活動，但沒有確認是哪一個人說的。",
+   "B": "如果你選 B，可能是因為你忽略了 before 和 after 表示相反的時間順序。",
+   "D": "如果你選 D，可能是因為你將 Jack 加入活動的資訊與 Amy 帶水的安排混在一起。"
+  },
+  "vocab": [
+   [
+    "badminton",
+    "n.",
+    "羽球",
+    "play badminton 表示打羽球"
+   ],
+   [
+    "cousin",
+    "n.",
+    "堂兄弟姊妹；表兄弟姊妹",
+    "my cousin, Jack 表示 Ben 的堂表親 Jack"
+   ],
+   [
+    "free",
+    "adj.",
+    "有空的",
+    "I'm free after lunch. 表示我午餐後有空"
+   ]
+  ],
+  "memo": "閱讀對話時，每個動作都要配對正確的說話者。",
+  "hints": [
+   "這題需要找出唯一符合對話的敘述。",
+   "分別確認 Amy、Ben 和 Jack 的活動安排。",
+   "注意 Ben 有空的時間，以及 Amy 提議見面的時間。"
+  ]
+ },
+ {
+  "id": "prac-r-detail-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "r-detail"
+  ],
+  "level": 3,
+  "passage": "School Art Club Trip\nDate: May 16\nMeeting time: 8:30 a.m.\nMeeting place: The school gate\nWe will visit the city museum and learn about famous paintings. Please bring a notebook and a pencil. The club will provide lunch and drinking water. Students should wear comfortable shoes because we will spend a lot of time walking around the museum.",
+  "stem": "Students will meet at the school ___. (Use one word from the passage.)",
+  "answer": "gate",
+  "accept": [],
+  "shuffle": false,
+  "tr": "學校美術社校外參訪\n日期：5 月 16 日\n集合時間：上午 8 點 30 分\n集合地點：校門口\n我們將參觀市立博物館，認識著名的畫作。請攜帶筆記本和鉛筆。社團會提供午餐和飲用水。學生應穿著舒適的鞋子，因為我們會花很多時間在博物館內走動。\n題目：學生將在學校的哪個地方集合？請從文章中找出一個英文單字填入空格。",
+  "full": "Students will meet at the school gate.",
+  "steps": [
+   "① 先觀察 meet at，知道空格需要填入集合地點的一部分。",
+   "② 找出關鍵字 meet、school 和 place。",
+   "③ 這題在測公告中的特定資訊定位。",
+   "④ 公告中的 Meeting place 欄位寫著 The school gate，因此空格只需要填入 gate。",
+   "⑤ 常見錯誤是填入 museum，混淆集合地點與參觀目的地，或重複填入 school gate，造成句子出現兩次 school。"
+  ],
+  "point": {
+   "name": "閱讀細節：公告資訊定位",
+   "formula": "題目關鍵字 → 對應公告欄位 → 擷取所需單字",
+   "tip": "公告通常將日期、時間、地點分開列出，直接尋找對應欄位即可。"
+  },
+  "vocab": [
+   [
+    "gate",
+    "n.",
+    "大門",
+    "school gate 表示校門口"
+   ],
+   [
+    "museum",
+    "n.",
+    "博物館",
+    "visit the city museum 表示參觀市立博物館"
+   ],
+   [
+    "provide",
+    "v.",
+    "提供",
+    "provide lunch 表示提供午餐"
+   ]
+  ],
+  "memo": "公告題先找欄位，再確認空格前後已經有哪些單字。",
+  "hints": [
+   "題目問的是集合地點，不是參觀目的地。",
+   "在公告中尋找 Meeting place 欄位。",
+   "空格前已經有 the school，因此只需要填入地點名稱剩下的一個字。"
+  ]
+ },
+ {
+  "id": "prac-r-detail-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-detail"
+  ],
+  "level": 4,
+  "passage": "Everyone in Lisa's family is busy preparing for her grandmother's birthday party. Lisa is making a birthday card in her bedroom. Her brother, Eric, is putting flowers on the dining table. Their father is cooking dinner in the kitchen. Their mother is at the bakery because she needs to pick up the birthday cake.",
+  "stem": "Which sentence is NOT correct according to the passage?",
+  "options": {
+   "A": "Lisa is making a birthday card.",
+   "B": "Eric is putting flowers on the dining table.",
+   "C": "Lisa's father is cooking dinner.",
+   "D": "Lisa's mother is making a cake in the kitchen."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "Lisa 家中的每個人都忙著準備奶奶的生日派對。Lisa 正在自己的房間製作生日卡片。她的哥哥 Eric 正在餐桌上擺放鮮花。他們的爸爸正在廚房煮晚餐。他們的媽媽在麵包店，因為她需要去拿生日蛋糕。\n題目：根據文章，下列哪一個敘述不正確？",
+  "full": "Lisa's mother is at the bakery to pick up the birthday cake.",
+  "steps": [
+   "① 先觀察題目中的 NOT correct，知道要找出錯誤的敘述。",
+   "② 圈出各選項的人物名稱、所在位置與正在進行的動作。",
+   "③ 這題在測否定題幹與人物、動作、地點的配對。",
+   "④ 原文指出媽媽在麵包店拿蛋糕，而不是在廚房製作蛋糕，因此 D 不符合文章。",
+   "⑤ A、B、C 都能在原文中找到直接證據，因此不是這道找錯題的答案。"
+  ],
+  "point": {
+   "name": "閱讀細節：否定題幹",
+   "formula": "NOT correct / NOT true → 找出與原文不符的選項",
+   "tip": "遇到 NOT 時，可以先在心中提醒自己：這題要選錯的，不是選對的。"
+  },
+  "opts": {
+   "A": "符合原文，Lisa 正在製作生日卡片，因此不是本題答案。",
+   "B": "符合原文，Eric 正在餐桌上擺放鮮花，因此不是本題答案。",
+   "C": "符合原文，爸爸正在煮晚餐，因此不是本題答案。",
+   "D": "正確選項，這個敘述不符合原文，媽媽是在麵包店拿蛋糕。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你成功找到了原文中的正確資訊，但忽略了題目要求選出不正確的敘述。",
+   "B": "如果你選 B，可能是因為你沒有留意 NOT，將找錯題當成一般的細節題。",
+   "C": "如果你選 C，可能是因為你確認了爸爸的動作後就直接作答，還沒有核對其他選項。"
+  },
+  "vocab": [
+   [
+    "prepare",
+    "v.",
+    "準備",
+    "prepare for a birthday party 表示準備生日派對"
+   ],
+   [
+    "bakery",
+    "n.",
+    "麵包店",
+    "at the bakery 表示在麵包店"
+   ],
+   [
+    "pick up",
+    "phr.",
+    "領取；拿取",
+    "pick up the birthday cake 表示去拿生日蛋糕"
+   ]
+  ],
+  "memo": "看到 NOT，先改變作答方向，再逐一核對人物、動作與地點。",
+  "hints": [
+   "注意題目中大寫的 NOT。",
+   "逐一確認每位家庭成員正在做什麼。",
+   "特別比較選項中的動作與地點是否都和原文一致。"
+  ]
+ },
+ {
+  "id": "prac-r-detail-06",
+  "kind": "practice",
+  "concepts": [
+   "r-detail"
+  ],
+  "level": 5,
+  "passage": "The Green Park Book Fair will be open from Friday to Sunday, from ten in the morning to six in the evening. All visitors can enter for free. However, the storytelling activity is only for children under twelve and takes place on Saturday at two in the afternoon. Visitors who bring three used books can get one new book for free.",
+  "stem": "Which visitor can get a free new book AND join the storytelling activity?",
+  "options": {
+   "A": "An eleven-year-old girl who brings three used books on Saturday at two.",
+   "B": "A thirteen-year-old boy who brings three used books on Saturday at two.",
+   "C": "A nine-year-old girl who brings two used books on Saturday at two.",
+   "D": "A ten-year-old boy who brings three used books on Sunday at two."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "綠園書展將於星期五至星期日開放，時間為上午十點至下午六點。所有訪客都可以免費入場。不過，說故事活動僅限未滿十二歲的兒童參加，並於星期六下午兩點舉行。攜帶三本二手書的訪客可以免費獲得一本新書。\n題目：哪一位訪客可以同時免費獲得一本新書，並參加說故事活動？",
+  "full": "An eleven-year-old girl who brings three used books on Saturday at two can get a free new book and join the storytelling activity.",
+  "steps": [
+   "① 先觀察大寫的 AND，知道答案必須同時符合兩項活動的條件。",
+   "② 找出關鍵字 free new book、storytelling、under twelve、Saturday 和 three used books。",
+   "③ 這題在測多項閱讀細節的整合與條件判斷。",
+   "④ 說故事活動要求未滿十二歲且星期六下午兩點到場，免費新書則要求攜帶三本二手書，只有 A 同時符合所有條件。",
+   "⑤ B 不符合年齡限制，C 攜帶的書本數量不足，D 則在錯誤的日期到場。"
+  ],
+  "point": {
+   "name": "閱讀細節：多重條件整合",
+   "formula": "條件一 AND 條件二 AND 條件三 → 全部符合才成立",
+   "tip": "可以把每項條件當成檢查清單，只要有一項不符合，就排除該選項。"
+  },
+  "opts": {
+   "A": "正確，年齡、攜帶書本數量及活動時間皆符合要求。",
+   "B": "十三歲不符合未滿十二歲的年齡限制。",
+   "C": "只攜帶兩本二手書，無法符合免費獲得新書的條件。",
+   "D": "星期日沒有舉辦文中提到的說故事活動。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你確認了時間與書本數量，卻漏掉 under twelve 的年齡限制。",
+   "C": "如果你選 C，可能是因為你確認了參加說故事活動的資格，但沒有同時檢查免費新書的條件。",
+   "D": "如果你選 D，可能是因為你將書展的開放日期與說故事活動的舉辦日期混在一起。"
+  },
+  "vocab": [
+   [
+    "visitor",
+    "n.",
+    "訪客",
+    "all visitors 表示所有訪客"
+   ],
+   [
+    "under",
+    "prep.",
+    "低於；未滿",
+    "children under twelve 表示未滿十二歲的兒童"
+   ],
+   [
+    "take place",
+    "phr.",
+    "舉行；發生",
+    "takes place on Saturday 表示於星期六舉行"
+   ]
+  ],
+  "memo": "多條件細節題不是符合其中一項就好，而是每一項都要核對。",
+  "hints": [
+   "題目要求同時完成兩件事。",
+   "列出參加活動的年齡、日期與取得新書的條件。",
+   "逐一檢查每位訪客是否有任何一項條件不符合。"
+  ],
+  "type": "mc"
+ },
+ {
+  "id": "prac-r-main-idea-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-main-idea"
+  ],
+  "level": 1,
+  "passage": "Nina wanted to learn how to ride a bike. On the first day, she fell several times and wanted to stop. Her father told her to try again. Nina practiced for twenty minutes every day. After two weeks, she could ride around the park by herself. She was happy that she did not give up.",
+  "stem": "What is the main message of the story?",
+  "options": {
+   "A": "Parks are the best places to ride bikes.",
+   "B": "Keep trying, and you can get better.",
+   "C": "Everyone needs to buy a bike.",
+   "D": "Riding a bike is always easy."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "Nina 想學會騎腳踏車。第一天，她跌倒了好幾次，並且想要放棄。爸爸告訴她再試一次。Nina 每天練習二十分鐘。兩個星期後，她可以自己騎腳踏車繞公園了。她很高興自己沒有放棄。\n題目：這個故事主要想傳達什麼訊息？",
+  "full": "The main message is that we can get better at something if we keep trying.",
+  "steps": [
+   "① 先觀察 main message，知道題目在詢問故事想傳達的道理。",
+   "② 注意 fell、try again、practiced 和 did not give up。",
+   "③ 這題在測能否從故事的發展與結局找出寓意。",
+   "④ Nina 從不會騎車到能獨立騎車，關鍵是持續練習、不放棄，因此故事強調努力能帶來進步。",
+   "⑤ 公園只是故事地點，買腳踏車不是文章重點，而 Nina 一開始不斷跌倒，也證明騎車並非總是容易。"
+  ],
+  "point": {
+   "name": "主旨與寓意：從結局找道理",
+   "formula": "遇到困難 → 採取行動 → 結果改變 → 故事寓意",
+   "tip": "故事寓意通常是可以應用在其他生活情境中的道理，而不只是描述主角做了什麼。"
+  },
+  "opts": {
+   "A": "公園只是 Nina 練習後騎車的地點，不是故事寓意。",
+   "B": "正確，持續嘗試與練習讓 Nina 成功學會騎車。",
+   "C": "文章沒有鼓勵每個人購買腳踏車。",
+   "D": "Nina 一開始跌倒很多次，因此這個敘述不符合故事。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到了 park 這個細節，但還沒有整理整篇故事的發展。",
+   "C": "如果你選 C，可能是因為你將故事中的物品當成了作者想傳達的道理。",
+   "D": "如果你選 D，可能是因為你注意到 Nina 最後成功了，卻忽略她一開始遇到的困難。"
+  },
+  "vocab": [
+   [
+    "practice",
+    "v.",
+    "練習",
+    "practiced for twenty minutes 表示練習了二十分鐘"
+   ],
+   [
+    "give up",
+    "phr.",
+    "放棄",
+    "did not give up 表示沒有放棄"
+   ],
+   [
+    "by oneself",
+    "phr.",
+    "獨自；靠自己",
+    "by herself 表示 Nina 靠自己完成"
+   ]
+  ],
+  "memo": "故事寓意要從主角如何克服困難，以及最後學到什麼來判斷。",
+  "hints": [
+   "Nina 一開始遇到了什麼困難？",
+   "她做了什麼，讓情況慢慢改變？",
+   "想想這個故事的道理能不能用在學英文或其他技能上。"
+  ]
+ },
+ {
+  "id": "prac-r-main-idea-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-main-idea"
+  ],
+  "level": 2,
+  "passage": "Many students use their phones before going to bed. They watch videos, play games, or talk with friends. However, using a phone late at night may make it difficult to fall asleep. Students who do not get enough sleep may feel tired in class. Putting phones away before bedtime can help students sleep better and feel more ready for school.",
+  "stem": "What is this passage mainly about?",
+  "options": {
+   "A": "The most popular phone games among students.",
+   "B": "Different ways to make friends online.",
+   "C": "Why students should use their phones less before bedtime.",
+   "D": "Why students should never use phones."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "許多學生在睡覺前使用手機。他們看影片、玩遊戲或與朋友聊天。然而，深夜使用手機可能讓人難以入睡。睡眠不足的學生可能會在課堂上感到疲倦。睡前將手機收起來，可以幫助學生睡得更好，也更有精神準備上學。\n題目：這篇文章主要在說什麼？",
+  "full": "The passage is mainly about why students should use their phones less before bedtime.",
+  "steps": [
+   "① 先觀察 mainly about，知道要找整篇文章的核心內容。",
+   "② 注意重複出現的 phones、sleep 和 bedtime，以及轉折詞 However。",
+   "③ 這題在測文章主旨與轉折後的重要資訊。",
+   "④ 文章先介紹學生睡前使用手機的習慣，再說明可能造成的睡眠問題，最後提出改善建議。",
+   "⑤ 遊戲與聊天只是使用手機的例子，而文章也沒有要求學生永遠不能使用手機。"
+  ],
+  "point": {
+   "name": "主旨：問題與解決方法",
+   "formula": "生活現象 + 造成的問題 + 改善建議 = 文章主旨",
+   "tip": "However 後面的內容經常是作者真正想強調的重點，但仍需結合全文判斷。"
+  },
+  "opts": {
+   "A": "手機遊戲只是文章列舉的一項活動，並未討論遊戲人氣。",
+   "B": "與朋友聊天只是使用手機的例子，文章沒有介紹交友方法。",
+   "C": "正確，涵蓋睡前使用手機的問題及改善睡眠的建議。",
+   "D": "never 表示永遠不，超出了文章建議的範圍。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到 play games，但沒有繼續閱讀後面的睡眠問題。",
+   "B": "如果你選 B，可能是因為你將文章中的一個例子當成了全文主旨。",
+   "D": "如果你選 D，可能是因為你理解作者不鼓勵睡前使用手機，卻將這項建議擴大成完全禁止使用手機。"
+  },
+  "vocab": [
+   [
+    "however",
+    "adv.",
+    "然而",
+    "用來引出與前文不同或形成對比的內容"
+   ],
+   [
+    "fall asleep",
+    "phr.",
+    "入睡",
+    "difficult to fall asleep 表示難以入睡"
+   ],
+   [
+    "bedtime",
+    "n.",
+    "就寢時間",
+    "before bedtime 表示睡覺前"
+   ]
+  ],
+  "memo": "主旨要涵蓋文章的問題與建議，不能只抓住其中一個例子。",
+  "hints": [
+   "文章除了手機，還反覆提到哪一件事？",
+   "注意 However 後面開始說明什麼問題。",
+   "比較各選項是否同時符合文章討論的時間範圍與改善方向。"
+  ]
+ },
+ {
+  "id": "prac-r-main-idea-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-main-idea"
+  ],
+  "level": 2,
+  "passage": "Leo and his classmates wanted to make their classroom a better place. Some students made colorful signs to remind everyone to keep the room clean. Others put small plants near the windows. Leo helped organize the books on the shelves. By Friday, the classroom looked much nicer. Their teacher was proud because everyone had helped in a different way.",
+  "stem": "Which is the best title for this passage?",
+  "options": {
+   "A": "How to Grow Plants",
+   "B": "Leo's Favorite Books",
+   "C": "A Teacher's Busy Friday",
+   "D": "Working Together for a Better Classroom"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "Leo 和同學們想讓教室變得更好。有些學生製作色彩繽紛的標語，提醒大家保持教室整潔。其他學生將小植物放在窗戶附近。Leo 幫忙整理書架上的書。到了星期五，教室看起來漂亮多了。老師感到很驕傲，因為每個人都用不同的方式提供幫助。\n題目：下列哪一個最適合當作這篇文章的標題？",
+  "full": "The best title for this passage is \"Working Together for a Better Classroom.\"",
+  "steps": [
+   "① 先觀察 best title，知道要選出最能代表整篇文章的標題。",
+   "② 找出共同關鍵字 classroom、helped 和 everyone。",
+   "③ 這題在測能否將不同人物的行動整合成共同主題。",
+   "④ 製作標語、擺放植物和整理書籍雖然是不同工作，但共同目標都是合作改善教室。",
+   "⑤ 種植物、整理書籍和星期五都只是文章的個別細節，無法涵蓋所有人的行動。"
+  ],
+  "point": {
+   "name": "主旨：選擇最佳標題",
+   "formula": "多個細節 → 找出共同目標 → 選擇涵蓋全文的標題",
+   "tip": "好的文章標題應該讓讀者大致知道整篇文章在說什麼，而不是只知道其中一段。"
+  },
+  "opts": {
+   "A": "植物只是改善教室的方法之一，文章沒有教讀者如何種植植物。",
+   "B": "Leo 整理書籍，但文章沒有介紹他最喜歡的書。",
+   "C": "星期五只是成果出現的時間，文章並非描述老師忙碌的一天。",
+   "D": "正確，涵蓋所有同學的合作行動與改善教室的共同目標。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你對植物的描述印象較深，但這個標題無法包含其他同學的工作。",
+   "B": "如果你選 B，可能是因為你將 Leo 整理書籍的行動當成整篇文章的核心。",
+   "C": "如果你選 C，可能是因為你注意到文章最後的老師與星期五，但忽略前面描述的合作過程。"
+  },
+  "vocab": [
+   [
+    "remind",
+    "v.",
+    "提醒",
+    "remind everyone to keep the room clean 表示提醒大家保持教室整潔"
+   ],
+   [
+    "organize",
+    "v.",
+    "整理；組織",
+    "organize the books 表示整理書籍"
+   ],
+   [
+    "proud",
+    "adj.",
+    "驕傲的；自豪的",
+    "Their teacher was proud. 表示他們的老師感到驕傲"
+   ]
+  ],
+  "memo": "最佳標題應該涵蓋所有重要細節的共同主題。",
+  "hints": [
+   "文章中的學生分別做了哪些事情？",
+   "雖然每個人的工作不同，他們的目標是否相同？",
+   "找出能同時涵蓋標語、植物和書籍整理的標題。"
+  ]
+ },
+ {
+  "id": "prac-r-main-idea-04",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-main-idea"
+  ],
+  "level": 3,
+  "passage": "Do you often forget what you need to do after school? Try making a short list before you leave school. Write down your homework, important activities, and things you need to prepare for the next day. Finish the most important tasks first. A simple list can help you use your time better and feel less worried.",
+  "stem": "What does the writer mainly want readers to do?",
+  "options": {
+   "A": "Make a list to organize their daily tasks.",
+   "B": "Spend more time doing homework than sleeping.",
+   "C": "Stop joining activities after school.",
+   "D": "Ask their teachers to do fewer activities."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "你是否經常忘記放學後需要做什麼？試著在離開學校前列一張簡短的清單。寫下你的回家作業、重要活動，以及隔天需要準備的東西。先完成最重要的任務。一張簡單的清單可以幫助你更有效地運用時間，並減少擔憂。\n題目：作者主要希望讀者做什麼？",
+  "full": "The writer mainly wants readers to make a list to organize their daily tasks.",
+  "steps": [
+   "① 先觀察 want readers to do，知道題目詢問作者希望讀者採取的行動。",
+   "② 找出 Try making、Write down、Finish 和 help 等表示建議或效益的關鍵字。",
+   "③ 這題在測作者的主要建議，而不是單一生活細節。",
+   "④ 作者建議讀者製作清單、記下待辦事項並安排優先順序，因此核心是透過清單管理日常任務。",
+   "⑤ 文章沒有要求犧牲睡眠、停止課後活動，或請老師減少活動。"
+  ],
+  "point": {
+   "name": "主旨：辨識作者的建議",
+   "formula": "讀者遇到的問題 + 作者提出的行動 + 行動的好處",
+   "tip": "遇到 Try、Remember、You should 等表達時，可以特別留意作者正在提出什麼建議。"
+  },
+  "opts": {
+   "A": "正確，列清單並整理每日任務是文章的主要建議。",
+   "B": "文章沒有比較寫作業與睡眠所需的時間。",
+   "C": "作者建議記下課後活動，而不是停止參加活動。",
+   "D": "文章沒有建議讀者要求老師減少活動。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你注意到了 homework，卻將文章沒有提到的睡眠安排加入了答案。",
+   "C": "如果你選 C，可能是因為你認為減少活動可以改善時間管理，但作者實際提出的是另一種方法。",
+   "D": "如果你選 D，可能是因為你從學生的生活問題延伸出其他解決方式，而沒有確認作者的原始建議。"
+  },
+  "vocab": [
+   [
+    "task",
+    "n.",
+    "任務；待辦事項",
+    "important tasks 表示重要的任務"
+   ],
+   [
+    "prepare",
+    "v.",
+    "準備",
+    "prepare for the next day 表示為隔天做準備"
+   ],
+   [
+    "worried",
+    "adj.",
+    "擔心的",
+    "feel less worried 表示感到比較不擔心"
+   ]
+  ],
+  "memo": "作者的建議要從原文找，不要用自己想到的解決方法代替。",
+  "hints": [
+   "文章開頭提出了什麼生活問題？",
+   "找出作者使用祈使句提出的幾項建議。",
+   "想想這些建議共同使用了哪一種簡單的時間管理工具。"
+  ]
+ },
+ {
+  "id": "prac-r-main-idea-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-main-idea"
+  ],
+  "level": 4,
+  "passage": "Oliver thought that learning English meant remembering as many words as possible. He spent hours reading word lists, but he could not use the words when talking to others. His teacher suggested reading short stories and using new words in conversations. Oliver followed her advice. Soon, he could remember words more easily and use them with greater confidence.",
+  "stem": "Which sentence does NOT agree with the main message of the passage?",
+  "options": {
+   "A": "Using new words in conversations can help us learn English.",
+   "B": "Remembering word lists is the only way to learn English well.",
+   "C": "Reading stories can be a useful way to learn new words.",
+   "D": "Learning words and using them in real situations can help us improve."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "Oliver 原本認為學英文就是記住盡可能多的單字。他花了好幾個小時閱讀單字表，卻無法在與他人交談時使用這些單字。老師建議他閱讀短篇故事，並在對話中使用新單字。Oliver 採納了老師的建議。不久後，他能更容易記住單字，也能更有自信地使用它們。\n題目：下列哪一個句子不符合這篇文章的主要訊息？",
+  "full": "Learning English involves more than remembering word lists; using new words in real situations can also help us improve.",
+  "steps": [
+   "① 先觀察 NOT agree，知道題目要求找出不符合文章主旨的敘述。",
+   "② 注意 thought、but、suggested 和 followed her advice，找出主角想法的改變。",
+   "③ 這題在測能否辨識故事轉折，以及與文章主旨相反的敘述。",
+   "④ Oliver 原本只背單字卻無法實際使用，後來透過閱讀與對話進步，因此文章不支持背單字表是唯一方法。",
+   "⑤ A、C、D 都符合文章所介紹的學習方式與進步方向，因此不是本題要找的錯誤敘述。"
+  ],
+  "point": {
+   "name": "主旨：辨識相反觀點",
+   "formula": "原本的想法 + but / however + 新方法與結果 → 作者真正支持的觀點",
+   "tip": "主角一開始的想法不一定代表文章主旨，故事後面的轉折可能正是在修正這個想法。"
+  },
+  "opts": {
+   "A": "符合文章主旨，在對話中使用新單字有助於學習。",
+   "B": "正確選項，only way 與文章介紹多種學習方法的內容相反。",
+   "C": "符合文章內容，老師確實建議透過短篇故事學習。",
+   "D": "符合文章主旨，將學到的單字運用於真實情境能幫助進步。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你辨識出了有效的學習方法，但忘記題目要求選出不符合主旨的敘述。",
+   "C": "如果你選 C，可能是因為你認為閱讀只是其中一個方法，但這不代表它與文章主旨相反。",
+   "D": "如果你選 D，可能是因為你成功掌握了文章核心，卻忽略題目中的 NOT agree。"
+  },
+  "vocab": [
+   [
+    "suggest",
+    "v.",
+    "建議",
+    "suggested reading short stories 表示建議閱讀短篇故事"
+   ],
+   [
+    "conversation",
+    "n.",
+    "對話",
+    "use new words in conversations 表示在對話中使用新單字"
+   ],
+   [
+    "confidence",
+    "n.",
+    "自信",
+    "with greater confidence 表示更有自信地"
+   ]
+  ],
+  "memo": "主角原本相信的事情可能正是故事想要改變的觀念。",
+  "hints": [
+   "這題要找的是符合主旨，還是不符合主旨的句子？",
+   "比較 Oliver 改變學習方法前後的情況。",
+   "注意選項是否將某一種學習方法說成唯一有效的方法。"
+  ]
+ },
+ {
+  "id": "prac-r-main-idea-06",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-main-idea"
+  ],
+  "level": 5,
+  "passage": "Grace wanted to help the environment, but she thought one person could not make a difference. One day, she decided to bring her own cup to school instead of using paper cups. Her friends noticed and started doing the same thing. A month later, their class was using far fewer paper cups. Grace learned that even a small action could encourage others to make a change.",
+  "stem": "Which sentence best expresses the lesson Grace learned?",
+  "options": {
+   "A": "People should wait for others before changing their habits.",
+   "B": "Only large groups can solve environmental problems.",
+   "C": "Small actions can inspire others and lead to bigger changes.",
+   "D": "Bringing a cup to school is the only way to protect the environment."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "Grace 想為環境盡一份心力，但她認為一個人無法帶來改變。有一天，她決定自己帶杯子到學校，而不再使用紙杯。朋友們注意到她的行動，也開始做同樣的事情。一個月後，他們班使用的紙杯數量大幅減少。Grace 明白，即使是一個小小的行動，也能鼓勵其他人做出改變。\n題目：下列哪一個句子最能表達 Grace 學到的道理？",
+  "full": "Grace learned that small actions can inspire others and lead to bigger changes.",
+  "steps": [
+   "① 先觀察 best expresses the lesson，知道題目要求選出最能概括故事寓意的句子。",
+   "② 找出 one person、small action、friends 和 make a change 等關鍵字。",
+   "③ 這題在測能否整合主角原本的想法、行動、他人的反應與最後的結果。",
+   "④ Grace 從認為個人力量有限，到發現自己的小行動能影響朋友並減少紙杯使用，因此故事強調小行動也能帶來更大的改變。",
+   "⑤ A 主張等待他人，與 Grace 主動行動相反；B 否定個人影響力；D 則將故事中的一個例子誤認為唯一方法。"
+  ],
+  "point": {
+   "name": "主旨與寓意：整合全文並抽象化",
+   "formula": "原本的想法 → 個人行動 → 影響他人 → 共同成果 → 普遍道理",
+   "tip": "寓意題的正確答案通常能超越故事中的特定物品或活動，應用在其他相似的生活情境。"
+  },
+  "opts": {
+   "A": "Grace 是主動改變自己習慣的人，而不是等待別人先行動。",
+   "B": "故事證明一個人的行動也可能產生影響，因此不支持只有大型團體才能解決問題。",
+   "C": "正確，完整涵蓋 Grace 的個人行動、對朋友的影響與最後的共同成果。",
+   "D": "自備杯子只是故事中的具體例子，並不是保護環境的唯一方法。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到朋友後來也參與了行動，但忽略 Grace 是第一個做出改變的人。",
+   "B": "如果你選 B，可能是因為你將 Grace 一開始的想法當成故事結論，沒有注意到後來的轉折。",
+   "D": "如果你選 D，可能是因為你掌握了故事中的環保行動，但還沒有將具體行動提升為更普遍的道理。"
+  },
+  "vocab": [
+   [
+    "make a difference",
+    "phr.",
+    "帶來改變；產生影響",
+    "one person could not make a difference 表示一個人無法帶來改變"
+   ],
+   [
+    "instead of",
+    "phr.",
+    "而不是；代替",
+    "instead of using paper cups 表示不使用紙杯，改採其他方式"
+   ],
+   [
+    "encourage",
+    "v.",
+    "鼓勵",
+    "encourage others to make a change 表示鼓勵其他人做出改變"
+   ]
+  ],
+  "memo": "真正的故事寓意不只描述發生了什麼，更要說明這些事情教會我們什麼。",
+  "hints": [
+   "Grace 一開始如何看待一個人的力量？",
+   "她改變自己的習慣後，朋友們有什麼反應？",
+   "試著找出即使不提到紙杯，也能完整表達這個故事道理的選項。"
+  ]
+ },
+ {
+  "id": "prac-r-word-meaning-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-word-meaning"
+  ],
+  "level": 1,
+  "passage": "It was a hot summer afternoon. Lucy and her brother played basketball in the park for two hours. When they got home, Lucy was exhausted. She did not even have enough energy to take a shower. She sat down on the sofa and fell asleep before her mother finished making dinner.",
+  "stem": "What does \"exhausted\" mean in the passage?",
+  "options": {
+   "A": "Very hungry.",
+   "B": "Very tired.",
+   "C": "Very angry.",
+   "D": "Very excited."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "那是一個炎熱的夏日下午。Lucy 和哥哥在公園打了兩個小時的籃球。當他們回到家時，Lucy 已經筋疲力盡了。她甚至沒有足夠的力氣洗澡。她坐在沙發上，在媽媽煮好晚餐前就睡著了。\n題目：文章中的 exhausted 是什麼意思？",
+  "full": "When they got home, Lucy was very tired.",
+  "steps": [
+   "① 先找到 exhausted 所在的句子，確認它用來描述 Lucy 的狀態。",
+   "② 注意 played basketball for two hours、not enough energy 和 fell asleep。",
+   "③ 這題在測利用前後文的行為與狀態推測陌生單字。",
+   "④ Lucy 運動了很久，回家後沒有力氣洗澡，甚至直接睡著，因此 exhausted 表示非常疲累。",
+   "⑤ 文中沒有提到 Lucy 肚子餓、生氣或興奮的證據。"
+  ],
+  "point": {
+   "name": "文中字義推測：行為線索",
+   "formula": "陌生單字 + 前因 + 後續行為 → 推測字義",
+   "tip": "不認識形容詞時，可以觀察人物接下來做了什麼，推測人物的身體或情緒狀態。"
+  },
+  "opts": {
+   "A": "Very hungry 表示非常飢餓，但文章沒有描述 Lucy 想吃東西。",
+   "B": "正確，Very tired 表示非常疲累，符合 Lucy 沒有力氣且直接睡著的情況。",
+   "C": "Very angry 表示非常生氣，文章沒有提到讓 Lucy 生氣的事情。",
+   "D": "Very excited 表示非常興奮，與 Lucy 缺乏體力的狀態不符。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到 dinner，但沒有確認 Lucy 在晚餐前的身體狀態。",
+   "C": "如果你選 C，可能是因為你知道 exhausted 是描述人的形容詞，但還沒有找到足夠的情緒線索。",
+   "D": "如果你選 D，可能是因為你將打籃球的活動與興奮的心情連結起來，卻忽略了運動後的反應。"
+  },
+  "vocab": [
+   [
+    "exhausted",
+    "adj.",
+    "筋疲力盡的",
+    "Lucy was exhausted. 表示 Lucy 非常疲累"
+   ],
+   [
+    "energy",
+    "n.",
+    "精力；體力",
+    "enough energy 表示足夠的體力"
+   ],
+   [
+    "fall asleep",
+    "phr.",
+    "入睡；睡著",
+    "fell asleep 是 fall asleep 的過去式"
+   ]
+  ],
+  "memo": "遇到陌生形容詞，觀察人物的行為，就能推測他的狀態。",
+  "hints": [
+   "exhausted 是用來描述 Lucy 的什麼狀態？",
+   "注意她打了多久的籃球，以及回家後還有沒有力氣。",
+   "哪一種身體狀態最能解釋她坐在沙發上就睡著的行為？"
+  ]
+ },
+ {
+  "id": "prac-r-word-meaning-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-word-meaning"
+  ],
+  "level": 2,
+  "passage": "Our school is collecting things for families in need. Students can make donations by bringing old clothes, books, or toys to the school office. They do not need to buy anything new. The teachers will put everything into boxes and give them to families who cannot afford these things. Even a small gift can help someone.",
+  "stem": "What are \"donations\" in this passage?",
+  "options": {
+   "A": "Things that students borrow from school.",
+   "B": "Things that teachers sell to students.",
+   "C": "Things that people give to help others.",
+   "D": "Things that families buy at a store."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "我們學校正在為有需要的家庭募集物品。學生可以將舊衣服、書籍或玩具帶到學校辦公室，作為捐贈物品。他們不需要購買任何新東西。老師會將所有物品放進箱子，再送給無法負擔這些物品的家庭。即使是一份小小的禮物，也能幫助他人。\n題目：文章中的 donations 指的是什麼？",
+  "full": "Donations are things that people give to help others.",
+  "steps": [
+   "① 找到 donations 所在的句子，確認它與學生帶來的物品有關。",
+   "② 注意 old clothes、books、toys、give 和 families in need。",
+   "③ 這題在測利用列舉的例子與行動目的推測名詞字義。",
+   "④ 學生提供物品，老師再將物品送給有需要的家庭，因此 donations 指的是為了幫助他人而捐贈的物品。",
+   "⑤ 文章描述的是免費提供物品，而不是借用、販售或購買物品。"
+  ],
+  "point": {
+   "name": "文中字義推測：例子與用途",
+   "formula": "陌生名詞 + 具體例子 + 使用目的 → 推測名詞意思",
+   "tip": "陌生名詞後面如果出現多個熟悉的例子，可以找出這些例子的共同特徵。"
+  },
+  "opts": {
+   "A": "Borrow 表示借入，但學生不是向學校借東西。",
+   "B": "Sell 表示販售，文章沒有提到老師向學生收錢。",
+   "C": "正確，這些物品是人們為了幫助他人而提供的。",
+   "D": "Buy 表示購買，但文章明確指出學生不必購買新物品。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到學校與書籍，聯想到向學校借書的情境。",
+   "B": "如果你選 B，可能是因為你注意到老師負責處理物品，但沒有確認老師最後如何處理這些物品。",
+   "D": "如果你選 D，可能是因為你看到 buy 和 afford，卻沒有注意到這些單字所在句子的完整意思。"
+  },
+  "vocab": [
+   [
+    "donation",
+    "n.",
+    "捐贈；捐贈物品",
+    "make donations 表示進行捐贈"
+   ],
+   [
+    "collect",
+    "v.",
+    "收集；募集",
+    "collecting things 表示正在募集物品"
+   ],
+   [
+    "afford",
+    "v.",
+    "負擔得起",
+    "cannot afford these things 表示無法負擔這些物品"
+   ]
+  ],
+  "memo": "陌生名詞旁邊的例子和用途，通常就是推測字義的重要線索。",
+  "hints": [
+   "學生帶了哪些東西到學校？",
+   "老師最後會把這些東西交給誰？",
+   "想想這些物品是透過買賣、借用，還是其他方式提供給別人的。"
+  ]
+ },
+ {
+  "id": "prac-r-word-meaning-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-word-meaning"
+  ],
+  "level": 2,
+  "passage": "Mark: Do you want to join the singing contest with me?\nEmma: I'm reluctant to join. I don't like singing in front of many people, and I'm afraid of making mistakes.\nMark: We can practice together after school. You don't have to decide today.\nEmma: Thanks. Let me think about it for a few days.",
+  "stem": "What does Emma mean when she says she is \"reluctant\" to join?",
+  "options": {
+   "A": "She is ready to join right away.",
+   "B": "She is too busy to join.",
+   "C": "She does not know how to sing.",
+   "D": "She is not very willing to join."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "Mark：你想和我一起參加歌唱比賽嗎？\nEmma：我不太願意參加。我不喜歡在很多人面前唱歌，而且我害怕犯錯。\nMark：我們可以放學後一起練習。你不必今天就決定。\nEmma：謝謝。讓我考慮幾天。\n題目：Emma 說自己 reluctant to join 時，是什麼意思？",
+  "full": "Emma is not very willing to join the singing contest.",
+  "steps": [
+   "① 先找到 reluctant to join，確認 Emma 正在表達對參加比賽的態度。",
+   "② 注意 don't like、afraid of making mistakes 和 think about it。",
+   "③ 這題在測利用對話中的原因與人物態度推測字義。",
+   "④ Emma 害怕在人前唱歌，也不想立刻決定，表示她對參加比賽有所猶豫，不太願意參加。",
+   "⑤ 她沒有立刻答應，也沒有說自己太忙或完全不會唱歌。"
+  ],
+  "point": {
+   "name": "文中字義推測：人物態度",
+   "formula": "陌生形容詞 + 人物說明的原因 + 後續反應 → 推測態度",
+   "tip": "對話中的陌生單字，常常可以透過同一個人接下來說的話理解。"
+  },
+  "opts": {
+   "A": "Right away 表示立刻，但 Emma 希望考慮幾天。",
+   "B": "文章沒有提到 Emma 因為行程太忙而無法參加。",
+   "C": "害怕在人前唱歌不代表完全不會唱歌。",
+   "D": "正確，not very willing 表示不太願意，符合 Emma 猶豫的態度。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到 Mark 的邀請，卻沒有仔細閱讀 Emma 的回答。",
+   "B": "如果你選 B，可能是因為你將不想參加活動理解成沒有時間，但 Emma 提出的原因並不是時間問題。",
+   "C": "如果你選 C，可能是因為你將害怕犯錯與缺乏能力畫上等號，但兩者並不相同。"
+  },
+  "vocab": [
+   [
+    "reluctant",
+    "adj.",
+    "不太願意的；猶豫的",
+    "be reluctant to join 表示不太願意參加"
+   ],
+   [
+    "contest",
+    "n.",
+    "比賽",
+    "singing contest 表示歌唱比賽"
+   ],
+   [
+    "willing",
+    "adj.",
+    "願意的",
+    "be willing to join 表示願意參加"
+   ]
+  ],
+  "memo": "推測人物態度時，要根據他說出的理由，而不是自行猜測原因。",
+  "hints": [
+   "Emma 有沒有立刻接受 Mark 的邀請？",
+   "她提到哪些讓自己感到不安的事情？",
+   "她最後要求多考慮幾天，這反映了什麼樣的態度？"
+  ]
+ },
+ {
+  "id": "prac-r-word-meaning-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "r-word-meaning"
+  ],
+  "level": 3,
+  "passage": "The school cafeteria uses reusable cups instead of paper cups. Reusable things are things that people can use again and again. Students return their cups after lunch, and the cafeteria workers wash them for the next day. This helps the school produce less trash and saves money because it does not need to buy new cups every day.",
+  "stem": "According to the passage, reusable things are things that people can ___ again and again. (Use one word from the passage.)",
+  "answer": "use",
+  "accept": [],
+  "shuffle": false,
+  "tr": "學校餐廳使用可重複使用的杯子，而不是紙杯。可重複使用的物品是人們可以一次又一次使用的東西。學生在午餐後歸還杯子，餐廳工作人員會清洗杯子，供隔天使用。這有助於學校減少垃圾並節省金錢，因為學校不必每天購買新杯子。\n題目：根據文章，可重複使用的物品是人們可以一次又一次做什麼的東西？請從文章中找出一個英文單字填入空格。",
+  "full": "Reusable things are things that people can use again and again.",
+  "steps": [
+   "① 先找到文章中的 reusable，確認題目要理解這個形容詞的意思。",
+   "② 注意 are things that 和 again and again，這些是解釋字義的重要線索。",
+   "③ 這題在測能否利用原文的定義理解陌生單字。",
+   "④ 第二句直接解釋 reusable things 是人們可以反覆使用的物品，因此空格填入 use。",
+   "⑤ 常見錯誤是填入 wash 或 return，這些只是文中的個別動作；填入 using 或 used 則不符合 can 後接原形動詞的規則。"
+  ],
+  "point": {
+   "name": "文中字義推測：直接定義",
+   "formula": "陌生單字 + means / is / are + 解釋內容 → 字義",
+   "tip": "作者有時會在陌生單字後直接提供定義，不一定需要依靠猜測。"
+  },
+  "vocab": [
+   [
+    "reusable",
+    "adj.",
+    "可重複使用的",
+    "reusable cups 表示可重複使用的杯子"
+   ],
+   [
+    "cafeteria",
+    "n.",
+    "自助餐廳；學校餐廳",
+    "school cafeteria 表示學校餐廳"
+   ],
+   [
+    "again and again",
+    "phr.",
+    "一次又一次地",
+    "use again and again 表示反覆使用"
+   ]
+  ],
+  "memo": "遇到陌生單字，先檢查作者是否已經在下一句提供定義。",
+  "hints": [
+   "找到文章中直接解釋 reusable 的句子。",
+   "空格後面的 again and again 表示動作可以重複進行。",
+   "空格前有 can，因此需要填入原形動詞。"
+  ]
+ },
+ {
+  "id": "prac-r-word-meaning-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-word-meaning"
+  ],
+  "level": 4,
+  "passage": "The night market was crowded when we arrived. There were so many people that we could hardly move. However, the small park next to the market was almost empty. Only two people were sitting there. We decided to buy some food at the market and then eat it in the quiet park.",
+  "stem": "Which sentence is NOT correct about the word \"crowded\" in this passage?",
+  "options": {
+   "A": "It means that there are very few people in a place.",
+   "B": "It describes a place with many people.",
+   "C": "The words \"so many people\" help explain its meaning.",
+   "D": "The word \"empty\" in the passage describes an opposite situation."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "當我們抵達時，夜市十分擁擠。那裡的人多到我們幾乎無法移動。然而，夜市旁的小公園幾乎沒有人。只有兩個人坐在那裡。我們決定先在夜市買一些食物，再到安靜的公園享用。\n題目：關於文章中的 crowded，下列哪一個敘述不正確？",
+  "full": "The word \"crowded\" describes a place with many people, not a place with very few people.",
+  "steps": [
+   "① 先觀察題目中的 NOT correct，知道要找出錯誤的字義解釋。",
+   "② 找到 crowded，並注意後面的 so many people、hardly move、However 和 empty。",
+   "③ 這題在測利用同義解釋與反義對比確認單字意思。",
+   "④ 夜市有很多人，而公園幾乎沒有人，兩者形成對比，因此 crowded 表示擁擠的，而不是人很少的。",
+   "⑤ B、C、D 都正確描述了 crowded 的意思或推測字義的線索，因此不能選為本題答案。"
+  ],
+  "point": {
+   "name": "文中字義推測：反義對比",
+   "formula": "陌生單字 + but / however + 相反情況 → 推測字義",
+   "tip": "如果不認識某個單字，可以看看轉折詞後面是否出現熟悉的相反概念。"
+  },
+  "opts": {
+   "A": "正確選項，very few people 表示人很少，與 crowded 的意思相反。",
+   "B": "這個敘述正確，crowded 確實表示一個地方有很多人。",
+   "C": "這個敘述正確，so many people 提供了直接的字義線索。",
+   "D": "這個敘述正確，文章利用 empty 描述與 crowded 相反的情況。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你正確理解了 crowded 的意思，但忽略題目要求選出不正確的敘述。",
+   "C": "如果你選 C，可能是因為你認為 so many people 不是完全相同的單字，但它仍然可以用來解釋字義。",
+   "D": "如果你選 D，可能是因為你還沒有注意到 However 所建立的夜市與公園之間的對比。"
+  },
+  "vocab": [
+   [
+    "crowded",
+    "adj.",
+    "擁擠的",
+    "The night market was crowded. 表示夜市十分擁擠"
+   ],
+   [
+    "empty",
+    "adj.",
+    "空的；沒什麼人的",
+    "almost empty 表示幾乎沒有人"
+   ],
+   [
+    "hardly",
+    "adv.",
+    "幾乎不",
+    "could hardly move 表示幾乎無法移動"
+   ]
+  ],
+  "memo": "轉折詞前後的相反情況，可以幫助我們確認陌生單字的意思。",
+  "hints": [
+   "注意題目要求找出錯誤的敘述。",
+   "比較夜市和公園的人數有什麼不同。",
+   "檢查各選項對 crowded 的解釋是否符合夜市當時的情況。"
+  ]
+ },
+ {
+  "id": "prac-r-word-meaning-06",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-word-meaning"
+  ],
+  "level": 5,
+  "passage": "A small bird flew into our classroom during lunch. Some students wanted to catch it, but our teacher asked everyone to stay quiet. She opened all the windows and waited patiently. After a few minutes, the bird flew outside. Our teacher said that sometimes the best solution to a problem is to give things time instead of acting too quickly.",
+  "stem": "Which sentence uses \"solution\" with the same meaning as in the passage?",
+  "options": {
+   "A": "The solution was on the table, and I drank it with my lunch.",
+   "B": "We found a solution to the noise problem by closing the door.",
+   "C": "My brother's solution was his favorite subject at school.",
+   "D": "The solution arrived at the station and carried two bags."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "午餐時間，一隻小鳥飛進我們的教室。有些學生想抓住牠，但老師請大家保持安靜。她打開所有窗戶，耐心等待。幾分鐘後，小鳥飛了出去。老師說，有時候解決問題的最佳方法是給事情一些時間，而不是太快採取行動。\n題目：下列哪一個句子中的 solution 與文章中的意思相同？",
+  "full": "We found a solution to the noise problem by closing the door.",
+  "steps": [
+   "① 找到 solution 所在的句子，確認它與 a problem 有關。",
+   "② 注意 opened all the windows、waited patiently 和 the bird flew outside。",
+   "③ 這題在測先推測陌生單字的意思，再將字義運用到全新的情境。",
+   "④ 老師透過打開窗戶與耐心等待解決小鳥受困的問題，因此 solution 在這裡表示解決方法；關門處理噪音問題也是相同用法。",
+   "⑤ A 將 solution 用作可飲用的液體，C 將它當成學科，D 則將它當成人物，都不符合文章中的字義。"
+  ],
+  "point": {
+   "name": "文中字義推測：跨情境字義運用",
+   "formula": "原文推測字義 → 用熟悉的詞語代換 → 檢查新情境是否成立",
+   "tip": "理解單字後，可以用 a way to solve a problem 這類簡單的英文解釋代換，檢查新句子是否合理。"
+  },
+  "opts": {
+   "A": "Solution 在其他情境可以表示溶液，但這裡不是文章所使用的解決方法之意。",
+   "B": "正確，關門是處理噪音問題的方法，solution 的意思與原文相同。",
+   "C": "Solution 不是學校的學科名稱，這個用法不符合原文。",
+   "D": "Solution 在原文不是指會抵達車站或攜帶行李的人。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你曾看過 solution 表示溶液，但同一個單字在不同上下文中可能有不同意思。",
+   "C": "如果你選 C，可能是因為你注意到原文發生在學校，卻將單字意思與學校情境直接連結。",
+   "D": "如果你選 D，可能是因為你還沒有確認 solution 在原文指的是方法，而不是執行動作的人。"
+  },
+  "vocab": [
+   [
+    "solution",
+    "n.",
+    "解決方法；溶液",
+    "a solution to a problem 表示解決問題的方法"
+   ],
+   [
+    "patiently",
+    "adv.",
+    "耐心地",
+    "waited patiently 表示耐心地等待"
+   ],
+   [
+    "instead of",
+    "phr.",
+    "而不是；代替",
+    "instead of acting too quickly 表示而不是太快採取行動"
+   ]
+  ],
+  "memo": "真正理解單字的意思，就是能在不同情境中辨認出相同的用法。",
+  "hints": [
+   "老師面對小鳥飛進教室的問題時，採取了什麼做法？",
+   "solution 在原文指的是物品、人物，還是處理事情的方式？",
+   "找出同樣包含一個問題，以及處理該問題的方法的選項。"
+  ]
+ },
+ {
+  "id": "prac-r-cloze-logic-01",
+  "kind": "practice",
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "level": 1,
+  "passage": "Daniel planned to go swimming with his friends on Sunday. However, when he woke up that morning, it was raining heavily, ___ they decided to stay indoors. They went to Daniel's house and played board games together. Although they could not go swimming, they still had a wonderful afternoon and made plans for the following weekend.",
+  "stem": "Which word best completes the blank?",
+  "options": {
+   "A": "but",
+   "B": "or",
+   "C": "so",
+   "D": "because"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "Daniel 原本計畫星期日和朋友去游泳。然而，當他那天早上醒來時，外面正下著大雨，所以他們決定待在室內。他們去了 Daniel 家，一起玩桌遊。雖然他們無法去游泳，但仍然度過了一個愉快的下午，並安排了下個週末的計畫。\n題目：哪一個單字最適合填入空格？",
+  "full": "It was raining heavily, so they decided to stay indoors.",
+  "steps": [
+   "① 先閱讀空格前後的兩個完整子句。",
+   "② 注意 raining heavily 和 decided to stay indoors。",
+   "③ 這題在測克漏字中的因果關係與連接詞選擇。",
+   "④ 下大雨是原因，決定待在室內是結果，因此使用 so 連接兩個子句。",
+   "⑤ But 表示轉折，or 表示選擇，because 則會將空格後面的內容當成原因，不符合本題的因果方向。"
+  ],
+  "point": {
+   "name": "克漏字邏輯：原因與結果",
+   "formula": "原因 + so + 結果",
+   "tip": "選擇 so 或 because 時，先確認哪件事是原因，哪件事是結果。"
+  },
+  "opts": {
+   "A": "But 表示但是，但下雨與待在室內之間主要是因果關係。",
+   "B": "Or 表示或者，兩個子句不是提供不同選擇。",
+   "C": "正確，so 表示所以，連接下大雨的原因與待在室內的結果。",
+   "D": "Because 表示因為，放在這裡會變成他們決定待在室內是下雨的原因。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到文章中原本的游泳計畫有所改變，但空格直接連接的是下雨與待在室內。",
+   "B": "如果你選 B，可能是因為你將不同活動理解成選擇，但空格前後不是在列出兩個活動選項。",
+   "D": "如果你選 D，可能是因為你知道這裡有因果關係，但還沒有確認原因與結果的排列順序。"
+  },
+  "vocab": [
+   [
+    "heavily",
+    "adv.",
+    "大量地；猛烈地",
+    "raining heavily 表示正下著大雨"
+   ],
+   [
+    "indoors",
+    "adv.",
+    "在室內",
+    "stay indoors 表示待在室內"
+   ],
+   [
+    "following",
+    "adj.",
+    "接下來的",
+    "the following weekend 表示接下來的週末"
+   ]
+  ],
+  "memo": "原因在前、結果在後時，可以用 so 連接。",
+  "hints": [
+   "空格前後分別發生了什麼事情？",
+   "是下雨讓他們待在室內，還是待在室內造成下雨？",
+   "找出能夠引出結果的連接詞。"
+  ],
+  "type": "mc"
+ },
+ {
+  "id": "prac-r-cloze-logic-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "level": 2,
+  "passage": "When you buy a school bag, do not choose one just because it looks nice. You should also think about its ___. A good school bag should be able to hold all your textbooks, notebooks, and a water bottle. If the bag is too small, you may have to carry some of your things in your hands.",
+  "stem": "Which word best completes the blank?",
+  "options": {
+   "A": "color",
+   "B": "price",
+   "C": "weight",
+   "D": "size"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "當你購買書包時，不要只因為它看起來漂亮就選擇它。你也應該考慮它的尺寸。一個好的書包應該能裝下你所有的課本、筆記本和一個水壺。如果書包太小，你可能就得用手拿著部分物品。\n題目：哪一個單字最適合填入空格？",
+  "full": "You should also think about its size.",
+  "steps": [
+   "① 先觀察空格前的 its，知道需要填入描述書包某項特徵的名詞。",
+   "② 繼續閱讀空格後面的 hold all your textbooks 和 too small。",
+   "③ 這題在測能否利用後一句的解釋找出克漏字答案。",
+   "④ 後文強調書包必須能裝下所有物品，並說明書包太小會造成不便，因此空格應填入 size。",
+   "⑤ 顏色、價格與重量都是購買書包時可能考慮的因素，但不是後文所解釋的重點。"
+  ],
+  "point": {
+   "name": "克漏字邏輯：後文提供答案",
+   "formula": "空格中的概念 + 後文的具體說明 → 找出共同意思",
+   "tip": "當四個選項在文法上都成立時，下一句往往能幫助你決定唯一符合上下文的答案。"
+  },
+  "opts": {
+   "A": "Color 表示顏色，但後文沒有討論書包的顏色。",
+   "B": "Price 表示價格，但後文沒有提到金錢或預算。",
+   "C": "Weight 表示重量，但後文主要討論能否裝下物品，而不是書包有多重。",
+   "D": "正確，size 表示尺寸，與能裝多少物品及 too small 的描述相符。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到前文的 looks nice，但沒有繼續閱讀作者接下來強調的特徵。",
+   "B": "如果你選 B，可能是因為你根據購物經驗認為價格很重要，但文章後面並沒有討論價格。",
+   "C": "如果你選 C，可能是因為你想到裝很多課本會讓書包變重，但原文特別指出的是書包太小的問題。"
+  },
+  "vocab": [
+   [
+    "size",
+    "n.",
+    "尺寸；大小",
+    "think about its size 表示考慮它的尺寸"
+   ],
+   [
+    "hold",
+    "v.",
+    "容納；裝得下",
+    "hold all your textbooks 表示裝得下所有課本"
+   ],
+   [
+    "carry",
+    "v.",
+    "攜帶；拿著",
+    "carry things in your hands 表示用手拿著物品"
+   ]
+  ],
+  "memo": "克漏字不能只讀空格所在的句子，下一句可能就是答案的解釋。",
+  "hints": [
+   "四個選項都是名詞，單靠文法可以排除答案嗎？",
+   "閱讀空格後面兩句，看看作者在擔心什麼問題。",
+   "哪一項書包特徵與能否裝下所有物品最直接相關？"
+  ]
+ },
+ {
+  "id": "prac-r-cloze-logic-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "level": 2,
+  "passage": "Sophie and her brother both received a plant from their grandmother. Sophie watered her plant every morning and put it near a sunny window. ___ He often forgot to water it and left it in a dark corner of his room. After a month, Sophie's plant was growing well, but her brother's plant had turned brown.",
+  "stem": "Which sentence best completes the passage?",
+  "options": {
+   "A": "Her brother, however, did not take good care of his plant.",
+   "B": "Her brother took care of his plant in the same way.",
+   "C": "Her grandmother bought another plant for Sophie.",
+   "D": "Sophie decided to give her plant to her brother."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "Sophie 和哥哥都從奶奶那裡收到了一株植物。Sophie 每天早上幫植物澆水，並將它放在陽光充足的窗戶附近。然而，她的哥哥並沒有好好照顧自己的植物。他經常忘記澆水，並將植物放在房間陰暗的角落。一個月後，Sophie 的植物生長得很好，但哥哥的植物已經變成褐色。\n題目：哪一個句子最適合填入文章空格？",
+  "full": "Her brother, however, did not take good care of his plant.",
+  "steps": [
+   "① 先閱讀空格前一句，確認目前正在描述 Sophie 照顧植物的方式。",
+   "② 注意空格後的 He、forgot to water it、dark corner，以及最後一句的 but。",
+   "③ 這題在測句子插入時的轉折關係、代名詞指涉與上下文銜接。",
+   "④ 空格需要從 Sophie 的細心照顧轉換到哥哥沒有好好照顧植物的情況，並讓下一句的 He 有明確指涉對象。",
+   "⑤ B 與後文的照顧方式相反，C 突然改變話題且無法銜接 He，D 則加入原文沒有支持的贈送情節。"
+  ],
+  "point": {
+   "name": "克漏字邏輯：句子插入與轉折",
+   "formula": "前文主題 + 插入句的轉折與人物 + 後文解釋 → 完整銜接",
+   "tip": "句子插入題不只要接得上前一句，也要讓後一句的代名詞與內容合理。"
+  },
+  "opts": {
+   "A": "正確，however 建立兩人照顧方式的對比，her brother 也能銜接下一句的 He。",
+   "B": "In the same way 表示以相同方式，但哥哥的照顧方式與 Sophie 不同。",
+   "C": "奶奶購買另一株植物的情節無法解釋哥哥後續的行為。",
+   "D": "文章最後仍分別描述兩人的植物，沒有支持 Sophie 將植物送給哥哥的情節。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你注意到兩人都收到植物，但沒有比較他們後來照顧植物的方式。",
+   "C": "如果你選 C，可能是因為奶奶曾出現在文章開頭，但這個句子無法自然銜接後面的 He。",
+   "D": "如果你選 D，可能是因為你注意到 Sophie 和哥哥都是文章中的人物，但沒有確認贈送植物是否符合後文。"
+  },
+  "vocab": [
+   [
+    "take care of",
+    "phr.",
+    "照顧",
+    "take good care of his plant 表示好好照顧他的植物"
+   ],
+   [
+    "corner",
+    "n.",
+    "角落",
+    "a dark corner 表示陰暗的角落"
+   ],
+   [
+    "turn",
+    "v.",
+    "變成",
+    "had turned brown 表示已經變成褐色"
+   ]
+  ],
+  "memo": "句子插入題要同時通過前文銜接、後文銜接與人物指涉三項檢查。",
+  "hints": [
+   "空格前面主要在描述哪一個人物？",
+   "空格後面的 He 指的是誰？他的行為與前一個人物相同嗎？",
+   "找出能自然轉換人物，並建立兩種照顧方式對比的句子。"
+  ]
+ },
+ {
+  "id": "prac-r-cloze-logic-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "level": 3,
+  "passage": "Julia wanted to finish her science report on Monday, but her computer stopped working that evening. She could not use it to finish her homework. The next morning, she went to the school library early. The library had several computers for students to use, ___ she was able to finish her report before class began.",
+  "stem": "The library had several computers for students to use, ___ she was able to finish her report before class began. (Use one word to introduce the result.)",
+  "answer": "so",
+  "accept": [],
+  "shuffle": false,
+  "tr": "Julia 原本想在星期一完成自然科報告，但她的電腦那天晚上故障了。她無法使用電腦完成作業。隔天早上，她提早去了學校圖書館。圖書館有幾台電腦供學生使用，所以她能在上課前完成報告。\n題目：圖書館有幾台電腦供學生使用，＿＿她能在上課前完成報告。請填入一個用來引出結果的英文單字。",
+  "full": "The library had several computers for students to use, so she was able to finish her report before class began.",
+  "steps": [
+   "① 先閱讀空格前後的子句，找出兩件事情之間的關係。",
+   "② 注意 computers for students to use 和 was able to finish her report。",
+   "③ 這題在測沒有選項時，能否獨立判斷因果關係並選擇適當連接詞。",
+   "④ 圖書館提供電腦是原因，Julia 能夠完成報告是結果，因此填入 so。",
+   "⑤ 常見錯誤是填入 because，造成因果方向顛倒；或填入 therefore，但在本題只有逗號的句型中，therefore 不能直接取代對等連接詞。"
+  ],
+  "point": {
+   "name": "克漏字邏輯：獨立判斷因果",
+   "formula": "完整原因子句, so + 完整結果子句",
+   "tip": "So 可以連接兩個完整子句；therefore 雖然也能表達結果，但標點與句型用法不同。"
+  },
+  "vocab": [
+   [
+    "report",
+    "n.",
+    "報告",
+    "science report 表示自然科報告"
+   ],
+   [
+    "stop working",
+    "phr.",
+    "停止運作；故障",
+    "her computer stopped working 表示她的電腦故障了"
+   ],
+   [
+    "be able to",
+    "phr.",
+    "能夠",
+    "was able to finish 表示當時能夠完成"
+   ]
+  ],
+  "memo": "先判斷因果方向，再確認連接詞是否符合句型與標點。",
+  "hints": [
+   "Julia 原本遇到了什麼問題？",
+   "圖書館提供電腦後，她成功完成了什麼事情？",
+   "需要填入一個能直接連接兩個完整子句，並引出結果的連接詞。"
+  ]
+ },
+ {
+  "id": "prac-r-cloze-logic-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "level": 4,
+  "passage": "Last weekend, Ryan and his sister went camping with their parents. The weather was sunny when they arrived, but it started raining in the evening. They could not cook outside, so they ate sandwiches inside their tent. Their father told funny stories, and everyone laughed. Although the weather was bad, the family still enjoyed their trip.",
+  "stem": "Which sentence is NOT correct in both grammar and context?",
+  "options": {
+   "A": "The weather was sunny at first, but it started raining later.",
+   "B": "They could not cook outside, because they ate sandwiches inside the tent.",
+   "C": "Their father told funny stories, and everyone laughed.",
+   "D": "Although the weather was bad, the family still had a good time."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "上個週末，Ryan 和妹妹與父母一起去露營。他們抵達時天氣晴朗，但傍晚開始下雨。他們無法在戶外煮飯，所以在帳篷裡吃三明治。爸爸講了有趣的故事，大家都笑了。雖然天氣不好，但一家人仍然享受這趟旅程。\n題目：下列哪一個句子未能同時符合文法與文章上下文？",
+  "full": "They could not cook outside, so they ate sandwiches inside the tent.",
+  "steps": [
+   "① 先觀察 NOT correct，知道要找出不符合文法或文章邏輯的句子。",
+   "② 圈出各選項中的 but、because、and 和 although。",
+   "③ 這題在測連接詞是否正確表達上下文的因果、轉折與補充關係。",
+   "④ 無法在戶外煮飯是原因，在帳篷內吃三明治是結果，B 使用 because 顛倒了原文的因果關係。",
+   "⑤ A 正確表達天氣的轉變，C 正確連接兩個相關動作，D 正確表達讓步關係，三者都符合原文。"
+  ],
+  "point": {
+   "name": "克漏字邏輯：辨識錯誤的連接關係",
+   "formula": "so → 結果；because → 原因；but → 轉折；although → 讓步；and → 補充",
+   "tip": "句子即使看起來文法成立，也可能因為連接詞選錯而不符合文章的意思。"
+  },
+  "opts": {
+   "A": "符合原文，but 正確連接晴天與後來下雨的不同情況。",
+   "B": "正確選項，because 讓吃三明治變成無法在戶外煮飯的原因，與原文的因果方向不符。",
+   "C": "符合原文，and 正確連接爸爸講故事與大家笑了的兩個動作。",
+   "D": "符合原文，although 表示雖然，正確表達天氣不好但旅程仍然愉快的情況。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你認為晴天與下雨不能同時成立，但 at first 和 later 表示不同時間。",
+   "C": "如果你選 C，可能是因為你認為講故事與笑聲具有因果關係，但使用 and 連接這兩個相關動作仍然合理。",
+   "D": "如果你選 D，可能是因為你還不熟悉 although 的讓步用法，其實它可以連接不利情況與出乎預期的結果。"
+  },
+  "vocab": [
+   [
+    "tent",
+    "n.",
+    "帳篷",
+    "inside the tent 表示在帳篷裡"
+   ],
+   [
+    "although",
+    "conj.",
+    "雖然；儘管",
+    "Although the weather was bad 表示雖然天氣不好"
+   ],
+   [
+    "at first",
+    "phr.",
+    "起初；一開始",
+    "sunny at first 表示一開始天氣晴朗"
+   ]
+  ],
+  "memo": "判斷連接詞是否正確，不只看文法，也要檢查前後事件的真實邏輯。",
+  "hints": [
+   "題目要求找出不符合文章的句子。",
+   "分別確認每個連接詞表示的關係。",
+   "特別檢查無法煮飯與吃三明治之間，哪一件事是原因、哪一件事是結果。"
+  ]
+ },
+ {
+  "id": "prac-r-cloze-logic-06",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "level": 5,
+  "passage": "Our school library has two different areas for students. Students who need to work quietly can use the reading area; ___. The library used to have only one large room, so students often complained about the noise. Now, with these two areas, students can choose a suitable place for their activities without making it difficult for others to study.",
+  "stem": "Which sentence best completes the passage?",
+  "options": {
+   "A": "students must finish all their homework before entering the library",
+   "B": "students who want to talk should also stay in the reading area",
+   "C": "students who need to discuss projects can use the group study area",
+   "D": "students cannot use either area during the school day"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "我們學校的圖書館有兩個不同的區域供學生使用。需要安靜做事的學生可以使用閱讀區；需要討論專題的學生則可以使用小組學習區。圖書館以前只有一個大房間，所以學生經常抱怨噪音問題。現在，有了這兩個區域，學生可以為自己的活動選擇合適的場所，又不會妨礙其他人讀書。\n題目：哪一個句子最適合填入文章空格？",
+  "full": "Students who need to work quietly can use the reading area; students who need to discuss projects can use the group study area.",
+  "steps": [
+   "① 先觀察空格前的分號，確認空格需要銜接一個完整且相關的子句。",
+   "② 注意 two different areas、work quietly、noise、choose a suitable place 和 without making it difficult for others to study。",
+   "③ 這題在測分號前後的對照關係，以及整篇文章的問題與解決方法。",
+   "④ 前文介紹安靜閱讀的需求，後文說明兩個區域可以減少噪音干擾，因此空格應介紹另一個適合討論的小組學習區。",
+   "⑤ A 突然加入作業規定，B 無法解決閱讀區的噪音問題，D 則與學生可以選擇適合區域的結論矛盾。"
+  ],
+  "point": {
+   "name": "克漏字邏輯：分號與全文對照",
+   "formula": "完整子句 A; 完整子句 B → 相關、並列或對照的資訊",
+   "tip": "分號本身不一定表示轉折，但如果文章正在比較兩種情況，就要找出能與前文形成合理對照的內容。"
+  },
+  "opts": {
+   "A": "文章沒有提到進入圖書館前必須完成作業的規定，也無法解釋第二個區域的用途。",
+   "B": "讓需要交談的學生也留在閱讀區，無法改善文中提到的噪音問題。",
+   "C": "正確，小組學習區與安靜閱讀區形成用途上的對照，也符合減少彼此干擾的目的。",
+   "D": "文章最後指出學生可以選擇適合的區域，並未禁止學生在上課日使用這些區域。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你將圖書館與作業規定連結起來，但這項規定不是文章討論的核心。",
+   "B": "如果你選 B，可能是因為你注意到前文的 reading area，卻忽略文章開頭指出圖書館有兩個不同區域。",
+   "D": "如果你選 D，可能是因為你將減少噪音理解成限制學生使用圖書館，但作者提出的解決方式是區分不同活動的空間。"
+  },
+  "vocab": [
+   [
+    "discuss",
+    "v.",
+    "討論",
+    "discuss projects 表示討論專題"
+   ],
+   [
+    "complain",
+    "v.",
+    "抱怨",
+    "complained about the noise 表示抱怨噪音問題"
+   ],
+   [
+    "suitable",
+    "adj.",
+    "合適的",
+    "a suitable place 表示一個合適的場所"
+   ]
+  ],
+  "memo": "遇到分號與長篇克漏字時，要同時理解前後子句的關係，以及全文想解決的問題。",
+  "hints": [
+   "文章開頭提到圖書館有幾個不同區域？",
+   "第一個區域提供給哪一類學生？以前的圖書館又遇到了什麼問題？",
+   "找出能介紹另一個區域，並有效解釋為什麼兩個區域可以減少彼此干擾的選項。"
+  ]
+ },
+ {
+  "id": "prac-r-visual-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-visual"
+  ],
+  "level": 1,
+  "passage": "Class 802: Favorite After-School Activities\nActivity | Number of Students\nPlaying basketball | 8\nReading books | 6\nListening to music | 12\nPlaying computer games | 9\nDrawing pictures | 5\nTotal | 40\nLast Friday, Mr. Lin asked his forty students about their favorite after-school activities. Each student could choose only one activity. The table above shows the results. Mr. Lin will use this information to plan activities for the class next month.",
+  "stem": "How many students chose listening to music as their favorite after-school activity?",
+  "options": {
+   "A": "Eight.",
+   "B": "Nine.",
+   "C": "Twelve.",
+   "D": "Forty."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "802 班：最喜歡的課後活動\n活動｜學生人數\n打籃球｜8 人\n閱讀書籍｜6 人\n聽音樂｜12 人\n玩電腦遊戲｜9 人\n畫畫｜5 人\n總計｜40 人\n上星期五，林老師詢問班上四十位學生最喜歡的課後活動。每位學生只能選擇一項活動。上方表格顯示調查結果。林老師將使用這些資訊規劃下個月的班級活動。\n題目：有多少位學生選擇聽音樂作為最喜歡的課後活動？",
+  "full": "Twelve students chose listening to music as their favorite after-school activity.",
+  "steps": [
+   "① 先觀察 How many students，知道題目詢問學生人數。",
+   "② 圈出關鍵字 listening to music。",
+   "③ 這題在測能否將題目關鍵字與表格中的活動標籤正確配對。",
+   "④ 找到 Listening to music 這一列，再往右查看 Number of Students 欄位，得到十二人。",
+   "⑤ 八人是選擇打籃球的人數，九人是選擇玩電腦遊戲的人數，四十人則是全班總人數。"
+  ],
+  "point": {
+   "name": "圖表判讀：標籤與數值配對",
+   "formula": "題目關鍵字 → 找到對應列 → 確認欄位 → 讀取數值",
+   "tip": "讀表格時，可以用手指沿著同一列移動，避免不小心讀到上一列或下一列的數字。"
+  },
+  "opts": {
+   "A": "八人是選擇打籃球的學生人數。",
+   "B": "九人是選擇玩電腦遊戲的學生人數。",
+   "C": "正確，Listening to music 對應的學生人數為十二人。",
+   "D": "四十人是參與調查的全班學生總人數。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你讀取了表格中的第一個數字，但沒有確認它對應的活動名稱。",
+   "B": "如果你選 B，可能是因為你找到了正確活動附近的數字，卻不小心讀到下一列。",
+   "D": "如果你選 D，可能是因為你注意到文章中的 forty students，但題目詢問的是選擇特定活動的人數。"
+  },
+  "vocab": [
+   [
+    "activity",
+    "n.",
+    "活動",
+    "after-school activities 表示課後活動"
+   ],
+   [
+    "choose",
+    "v.",
+    "選擇",
+    "chose 是 choose 的過去式"
+   ],
+   [
+    "total",
+    "n.",
+    "總數；總計",
+    "表格中的 Total 表示所有項目的合計"
+   ]
+  ],
+  "memo": "圖表題先找正確標籤，再讀取同一列或同一欄的數值。",
+  "hints": [
+   "題目詢問的是活動名稱，還是學生人數？",
+   "在 Activity 欄位中尋找與題目相同的活動。",
+   "沿著該活動所在的那一列，查看右側的人數欄位。"
+  ]
+ },
+ {
+  "id": "prac-r-visual-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-visual"
+  ],
+  "level": 2,
+  "passage": "Happy Town Swimming Pool\nDay | Opening Hours | Ticket Price\nMonday to Friday | 9 a.m.–8 p.m. | NT$80\nSaturday | 8 a.m.–9 p.m. | NT$120\nSunday | 8 a.m.–6 p.m. | NT$100\nChildren under six can enter for free with an adult. Visitors must leave before closing time. Please bring your own towel and swimming cap. Tickets are available at the front desk. Visitors cannot buy tickets online. The swimming pool is open every day except on special holidays.",
+  "stem": "Mia wants to swim on Sunday at four in the afternoon. How much does she need to pay for one adult ticket?",
+  "options": {
+   "A": "NT$80.",
+   "B": "NT$100.",
+   "C": "NT$120.",
+   "D": "Nothing."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "快樂鎮游泳池\n日期｜開放時間｜門票價格\n星期一至星期五｜上午 9 點至晚上 8 點｜新臺幣 80 元\n星期六｜上午 8 點至晚上 9 點｜新臺幣 120 元\n星期日｜上午 8 點至下午 6 點｜新臺幣 100 元\n未滿六歲的兒童在成人陪同下可以免費入場。訪客必須在關閉時間前離開。請自行攜帶毛巾與泳帽。門票可於服務櫃檯購買。訪客無法在網路上購票。除了特殊假日之外，游泳池每天開放。\n題目：Mia 想在星期日下午四點游泳。她購買一張成人門票需要支付多少錢？",
+  "full": "Mia needs to pay NT$100 for one adult ticket on Sunday.",
+  "steps": [
+   "① 先觀察 How much，知道題目詢問門票價格，而不是開放時間。",
+   "② 圈出 Sunday、four in the afternoon 和 adult ticket。",
+   "③ 這題在測表格中日期、時間、價格與附加條件的整合。",
+   "④ 找到 Sunday 這一列，確認下午四點在開放時間內，再讀取 Ticket Price 欄位的價格。",
+   "⑤ 八十元是平日票價，一百二十元是星期六票價，免費入場則只適用於有成人陪同且未滿六歲的兒童。"
+  ],
+  "point": {
+   "name": "圖表判讀：多欄位資訊整合",
+   "formula": "指定日期 + 確認開放時間 + 核對票種 → 對應價格",
+   "tip": "同一張表格可能包含時間、價格與例外規定，要根據題目要求逐項核對。"
+  },
+  "opts": {
+   "A": "新臺幣八十元是星期一至星期五的門票價格。",
+   "B": "正確，星期日的門票價格為新臺幣一百元，下午四點也在開放時間內。",
+   "C": "新臺幣一百二十元是星期六的門票價格。",
+   "D": "免費入場的規定適用於有成人陪同且未滿六歲的兒童，不適用於成人門票。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到最便宜的付費門票，但沒有核對 Mia 要去的日期。",
+   "C": "如果你選 C，可能是因為你將星期六和星期日的票價混在一起，兩天雖然都是週末，價格卻不同。",
+   "D": "如果你選 D，可能是因為你注意到 for free，卻沒有確認免費入場的年齡限制。"
+  },
+  "vocab": [
+   [
+    "ticket",
+    "n.",
+    "門票；票券",
+    "adult ticket 表示成人門票"
+   ],
+   [
+    "opening hours",
+    "phr.",
+    "開放時間；營業時間",
+    "表格中的 Opening Hours 表示游泳池的開放時段"
+   ],
+   [
+    "adult",
+    "n.",
+    "成年人",
+    "with an adult 表示有成人陪同"
+   ]
+  ],
+  "memo": "讀取票價前，先確認日期、時間及適用對象，避免選到其他條件的價格。",
+  "hints": [
+   "Mia 要去哪一天，而不是哪一天的票價最便宜？",
+   "找到指定日期所在的那一列，確認下午四點是否開放。",
+   "題目要購買成人門票，因此需要檢查免費入場的規定是否適用。"
+  ]
+ },
+ {
+  "id": "prac-r-visual-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-visual"
+  ],
+  "level": 2,
+  "passage": "Sunny Town Map\nNorth is at the top of the map.\n\n             NORTH\n[Library]    [Park]       [Hospital]\n[Bookstore]  [Station]    [Cafe]\n[School]     [Post Office] [Museum]\n             SOUTH\n\nAll nine places are connected by straight streets. You can walk north, south, east, or west from one place to the next. Each move takes about five minutes. Do not walk across the blocks. Jack is standing in front of the station and wants to visit another place in town.",
+  "stem": "Jack walks one block north from the station and then one block east. Where does he arrive?",
+  "options": {
+   "A": "The library.",
+   "B": "The cafe.",
+   "C": "The museum.",
+   "D": "The hospital."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "陽光鎮地圖\n地圖上方為北方。\n\n北排：圖書館｜公園｜醫院\n中排：書店｜車站｜咖啡廳\n南排：學校｜郵局｜博物館\n\n九個地點之間都有筆直的街道相連。你可以向北、向南、向東或向西走到下一個地點。每移動一個街區大約需要五分鐘。請勿斜穿街區。Jack 正站在車站前，想前往鎮上的另一個地點。\n題目：Jack 從車站向北走一個街區，再向東走一個街區。他會抵達哪裡？",
+  "full": "Jack arrives at the hospital after walking one block north and one block east from the station.",
+  "steps": [
+   "① 先找到題目中的出發地點 the station，並確認地圖的北方位於上方。",
+   "② 圈出 one block north、then 和 one block east。",
+   "③ 這題在測地圖方位與依照順序移動的能力。",
+   "④ 從中央的車站向北移動一格抵達公園，再從公園向東移動一格抵達醫院。",
+   "⑤ 圖書館位於車站的西北方，咖啡廳位於車站的正東方，博物館則位於車站的東南方，都不是指定路線的終點。"
+  ],
+  "point": {
+   "name": "地圖判讀：依序移動與方位",
+   "formula": "確認起點 → north 向上 → east 向右 → 確認終點",
+   "tip": "北方朝上的地圖中，上北、下南、左西、右東；每完成一步，就要更新自己所在的位置。"
+  },
+  "opts": {
+   "A": "圖書館需要從車站向北再向西移動。",
+   "B": "咖啡廳在車站的正東方，只向東移動一格就會抵達。",
+   "C": "博物館需要從車站向南再向東移動。",
+   "D": "正確，從車站向北抵達公園，再向東抵達醫院。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你正確完成了向北移動，但將 east 和 west 的方向弄反了。",
+   "B": "如果你選 B，可能是因為你只執行了向東移動的指令，沒有先完成向北移動。",
+   "C": "如果你選 C，可能是因為你將 north 理解成地圖下方，因此第一步就走向了不同的位置。"
+  },
+  "vocab": [
+   [
+    "block",
+    "n.",
+    "街區",
+    "walk one block 表示走一個街區"
+   ],
+   [
+    "north",
+    "adv.",
+    "向北",
+    "walk north 表示向北走"
+   ],
+   [
+    "east",
+    "adv.",
+    "向東",
+    "walk east 表示向東走"
+   ]
+  ],
+  "memo": "地圖路線題要從起點開始，一步一步移動，不能只看最後一個方向。",
+  "hints": [
+   "先在地圖中央找到 Jack 的出發地點。",
+   "地圖上方是北方，因此第一步應該往哪裡移動？",
+   "完成第一步後，從新的位置向右移動一格，再確認地點名稱。"
+  ]
+ },
+ {
+  "id": "prac-r-visual-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "r-visual"
+  ],
+  "level": 3,
+  "passage": "School Club Schedule\nClub | Day | Time | Room\nCooking | Monday | 4:00–5:00 p.m. | Kitchen\nScience | Tuesday | 4:00–5:00 p.m. | Lab\nMusic | Wednesday | 4:30–5:30 p.m. | Hall\nArt | Thursday | 4:00–5:30 p.m. | Studio\nDance | Friday | 4:30–5:30 p.m. | Gym\nAll club activities take place after school. Students can join up to two clubs this term. They must arrive five minutes before each activity begins. Students who cannot come should tell their club teacher before the activity starts.",
+  "stem": "The club that meets on Thursday uses the room called the ___. (Use one word from the table.)",
+  "answer": "Studio",
+  "accept": [
+   "studio"
+  ],
+  "shuffle": false,
+  "tr": "學校社團時間表\n社團｜星期｜時間｜教室\n烹飪社｜星期一｜下午 4 點至 5 點｜廚房\n科學社｜星期二｜下午 4 點至 5 點｜實驗室\n音樂社｜星期三｜下午 4 點 30 分至 5 點 30 分｜大廳\n美術社｜星期四｜下午 4 點至 5 點 30 分｜美術工作室\n舞蹈社｜星期五｜下午 4 點 30 分至 5 點 30 分｜體育館\n所有社團活動都在放學後舉行。學生這學期最多可以參加兩個社團。他們必須在每次活動開始前五分鐘抵達。無法出席的學生應在活動開始前告知社團老師。\n題目：星期四集合的社團使用哪一間教室？請從表格中找出一個英文單字填入空格。",
+  "full": "The club that meets on Thursday uses the room called the Studio.",
+  "steps": [
+   "① 先觀察題目中的 room，知道空格需要填入教室名稱，而不是社團名稱。",
+   "② 找出關鍵字 Thursday 和 Room。",
+   "③ 這題在測沒有選項時，能否獨立完成表格的跨欄位資訊定位。",
+   "④ 在 Day 欄位找到 Thursday，確認該列是美術社，再沿著同一列找到 Room 欄位的 Studio。",
+   "⑤ 常見錯誤是填入 Art，混淆社團名稱與教室名稱；或填入 Hall、Gym，讀到其他社團的教室。"
+  ],
+  "point": {
+   "name": "圖表判讀：跨欄位資訊擷取",
+   "formula": "指定條件所在欄位 → 確認正確列 → 移動至目標欄位 → 填入資訊",
+   "tip": "題目提供的關鍵字不一定出現在表格的第一欄，可以先從最明確的日期或時間開始找。"
+  },
+  "vocab": [
+   [
+    "studio",
+    "n.",
+    "工作室；畫室",
+    "表格中的 Studio 是美術社使用的教室"
+   ],
+   [
+    "schedule",
+    "n.",
+    "時間表；行程表",
+    "club schedule 表示社團時間表"
+   ],
+   [
+    "term",
+    "n.",
+    "學期",
+    "this term 表示這個學期"
+   ]
+  ],
+  "memo": "先用已知條件鎖定正確的列，再從題目要求的欄位找答案。",
+  "hints": [
+   "題目提供了星期幾作為查找條件？",
+   "在 Day 欄位找到指定日期後，保持在同一列。",
+   "題目詢問教室，因此不要填入 Club 或 Time 欄位的資訊。"
+  ]
+ },
+ {
+  "id": "prac-r-visual-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-visual"
+  ],
+  "level": 4,
+  "passage": "River Town Street Map\nNorth is at the top, and east is on the right.\n\n                   NORTH\n[Flower Shop]     | Oak Street | [Police Station]\n================ Lake Road =================\n[Supermarket]     | Oak Street | [Bus Stop]\n                   SOUTH\n\nLake Road runs from west to east. Oak Street runs from north to south. The two streets meet in the center of the map. Each of the four places is on a different corner of this crossing. Visitors can use the street signs to find their way around.",
+  "stem": "Which sentence is NOT correct according to the map?",
+  "options": {
+   "A": "The supermarket is on the southeast corner of Lake Road and Oak Street.",
+   "B": "The flower shop is on the northwest corner of Lake Road and Oak Street.",
+   "C": "The police station is on the northeast corner of Lake Road and Oak Street.",
+   "D": "The bus stop is on the southeast corner of Lake Road and Oak Street."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "河畔鎮街道地圖\n地圖上方為北方，右方為東方。\n\n西北區：花店｜東北區：警察局\n東西向道路：Lake Road\n南北向道路：Oak Street\n西南區：超市｜東南區：公車站\n\nLake Road 是一條東西向道路。Oak Street 是一條南北向道路。兩條道路在地圖中央交會。四個地點分別位於這個十字路口的不同角落。訪客可以利用街道路標辨認方向。\n題目：根據地圖，下列哪一個敘述不正確？",
+  "full": "The supermarket is on the southwest corner of Lake Road and Oak Street.",
+  "steps": [
+   "① 先觀察 NOT correct，知道題目要求找出方位描述錯誤的句子。",
+   "② 找到 Lake Road 和 Oak Street 的交叉路口，並圈出各選項的方位詞。",
+   "③ 這題在測十字路口的四個角落與八大方位中的斜向方位。",
+   "④ 超市位於交叉路口的左下方，也就是西南方 southwest，而不是東南方 southeast，因此 A 的描述錯誤。",
+   "⑤ 花店位於左上方的西北角，警察局位於右上方的東北角，公車站位於右下方的東南角，因此 B、C、D 都符合地圖。"
+  ],
+  "point": {
+   "name": "地圖判讀：交叉路口與八大方位",
+   "formula": "northwest = 左上；northeast = 右上；southwest = 左下；southeast = 右下",
+   "tip": "斜向方位由兩個方向組成，例如 southwest 是 south 加上 west，也就是南方與西方之間的位置。"
+  },
+  "opts": {
+   "A": "正確選項，超市實際位於西南角 southwest corner，而不是東南角。",
+   "B": "符合地圖，花店位於交叉路口左上方的西北角。",
+   "C": "符合地圖，警察局位於交叉路口右上方的東北角。",
+   "D": "符合地圖，公車站位於交叉路口右下方的東南角。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你正確辨認了花店的方位，但忘記題目要求找出不正確的敘述。",
+   "C": "如果你選 C，可能是因為你將 northeast 的 east 理解成左方，但在這張地圖中東方位於右側。",
+   "D": "如果你選 D，可能是因為你將 southeast 和 southwest 混淆了，或沒有留意題目中的 NOT。"
+  },
+  "vocab": [
+   [
+    "corner",
+    "n.",
+    "角落；街角",
+    "on the corner of two streets 表示位於兩條街道交會的街角"
+   ],
+   [
+    "southwest",
+    "n.",
+    "西南方",
+    "the southwest corner 表示西南角"
+   ],
+   [
+    "crossing",
+    "n.",
+    "交叉路口",
+    "the four corners of this crossing 表示這個交叉路口的四個角落"
+   ]
+  ],
+  "memo": "判斷街角方位時，以交叉路口為中心，先看上下，再看左右。",
+  "hints": [
+   "題目要求選出正確的方位描述，還是錯誤的方位描述？",
+   "以兩條道路的交會處為中心，確認四個地點分別在哪個角落。",
+   "將每個方位詞拆成兩個方向，檢查它們是否與地圖上的上下、左右位置一致。"
+  ]
+ },
+ {
+  "id": "prac-r-visual-06",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "r-visual"
+  ],
+  "level": 5,
+  "passage": "Happy Gift Shop: Water Bottles\nModel | Color | Picture | Price | Size\nA | Blue | Dolphin | NT$250 | 500 ml\nB | Green | Rabbit | NT$280 | 750 ml\nC | Blue | Panda | NT$320 | 750 ml\nD | Yellow | Dolphin | NT$290 | 750 ml\nEmily wants to buy a birthday gift for her younger brother. He loves sea animals and needs a water bottle that can hold at least 700 ml of water. Emily has only NT$300 to spend. Her brother likes blue best, but other colors are also fine.",
+  "stem": "Which water bottle should Emily buy for her brother?",
+  "options": {
+   "A": "Model A, the blue bottle with a dolphin.",
+   "B": "Model B, the green bottle with a rabbit.",
+   "C": "Model C, the blue bottle with a panda.",
+   "D": "Model D, the yellow bottle with a dolphin."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "快樂禮品店：水壺\n款式｜顏色｜圖案｜價格｜容量\nA｜藍色｜海豚｜新臺幣 250 元｜500 毫升\nB｜綠色｜兔子｜新臺幣 280 元｜750 毫升\nC｜藍色｜貓熊｜新臺幣 320 元｜750 毫升\nD｜黃色｜海豚｜新臺幣 290 元｜750 毫升\nEmily 想買一份生日禮物送給弟弟。弟弟喜歡海洋動物，而且需要一個至少能裝 700 毫升水的水壺。Emily 只有新臺幣 300 元的預算。弟弟最喜歡藍色，但其他顏色也可以接受。\n題目：Emily 應該購買哪一款水壺送給弟弟？",
+  "full": "Emily should buy Model D, the yellow bottle with a dolphin, because it meets her brother's needs and fits her budget.",
+  "steps": [
+   "① 先閱讀表格下方的情境，了解 Emily 購買水壺時需要考慮的條件。",
+   "② 圈出 sea animals、at least 700 ml、only NT$300，以及 other colors are also fine。",
+   "③ 這題在測圖表與文字資訊的整合，以及必要條件與個人偏好的區分。",
+   "④ 弟弟喜歡海洋動物，需要至少 700 毫升的容量，Emily 的預算上限是新臺幣 300 元；D 有海豚圖案、容量 750 毫升、價格 290 元，且黃色是可以接受的顏色。",
+   "⑤ A 雖然是藍色且有海豚圖案，但容量不足；B 的兔子不是海洋動物；C 不僅超出預算，貓熊也不是海洋動物。"
+  ],
+  "point": {
+   "name": "圖表判讀：多重條件與偏好整合",
+   "formula": "必要條件全部符合 + 個人偏好可彈性調整 → 選出最合適的項目",
+   "tip": "At least 表示至少，only 表示限制；likes best 表示最喜歡，但不一定是不可更改的必要條件。"
+  },
+  "opts": {
+   "A": "有海豚圖案且價格符合預算，但容量只有 500 毫升，未達弟弟的需求。",
+   "B": "容量與價格都符合條件，但兔子不是弟弟喜歡的海洋動物。",
+   "C": "雖然是弟弟最喜歡的藍色，容量也足夠，但價格超過預算，且貓熊不是海洋動物。",
+   "D": "正確，海豚圖案、750 毫升容量與新臺幣 290 元的價格都符合需求，黃色也在可接受的範圍內。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你優先注意到弟弟最喜歡的藍色與海豚圖案，但沒有確認至少 700 毫升的容量要求。",
+   "B": "如果你選 B，可能是因為你成功核對了容量與價格，卻漏掉弟弟對海洋動物圖案的喜好。",
+   "C": "如果你選 C，可能是因為你認為最喜歡的顏色與足夠的容量最重要，但沒有同時核對預算與圖案條件。"
+  },
+  "vocab": [
+   [
+    "at least",
+    "phr.",
+    "至少",
+    "at least 700 ml 表示容量不得少於 700 毫升"
+   ],
+   [
+    "dolphin",
+    "n.",
+    "海豚",
+    "a bottle with a dolphin 表示有海豚圖案的水壺"
+   ],
+   [
+    "budget",
+    "n.",
+    "預算",
+    "fit one's budget 表示符合某人的預算"
+   ]
+  ],
+  "memo": "多條件圖表題先檢查不可違反的限制，再考慮可以彈性調整的個人偏好。",
+  "hints": [
+   "先列出 Emily 的預算、弟弟需要的容量，以及他喜歡的圖案類型。",
+   "注意 at least 和 only 分別代表最低需求與最高限制。",
+   "藍色是弟弟最喜歡的顏色，但一定要選藍色嗎？逐一檢查四款水壺的所有條件。"
+  ]
+ }
+]

@@ -1,0 +1,303 @@
+[
+ {
+  "id": "g-be-do",
+  "name": "be 動詞與助動詞 do",
+  "en": "Be Verbs vs. Do",
+  "group": "grammar",
+  "summary": "句子有一般動詞用 do/does/did，沒有一般動詞用 be 動詞；省略句用助動詞代替重複的動詞。",
+  "originals": [
+   "orig-0004",
+   "orig-0005",
+   "orig-0007",
+   "orig-0017",
+   "orig-0067",
+   "orig-0080"
+  ]
+ },
+ {
+  "id": "g-sv-agree",
+  "name": "主詞與動詞一致",
+  "en": "Subject–Verb Agreement",
+  "group": "grammar",
+  "summary": "找出真正的主詞，判斷單複數，再決定動詞形式（everyone 當單數、A and B 當複數）。",
+  "originals": [
+   "orig-0004",
+   "orig-0006",
+   "orig-0010",
+   "orig-0017",
+   "orig-0024",
+   "orig-0048",
+   "orig-0052",
+   "orig-0067"
+  ]
+ },
+ {
+  "id": "g-past",
+  "name": "過去簡單式",
+  "en": "Simple Past",
+  "group": "grammar",
+  "summary": "看到 last night、yesterday、ago 等過去時間，用過去式；be 動詞過去式 was / were。",
+  "originals": [
+   "orig-0006",
+   "orig-0007",
+   "orig-0079",
+   "orig-0080"
+  ]
+ },
+ {
+  "id": "g-future",
+  "name": "未來式",
+  "en": "Future: will / be going to",
+  "group": "grammar",
+  "summary": "will + 原形動詞；be going to + 原形動詞；兩種寫法不能混用。",
+  "originals": [
+   "orig-0010",
+   "orig-0050"
+  ]
+ },
+ {
+  "id": "g-progressive",
+  "name": "現在進行式",
+  "en": "Present Progressive",
+  "group": "grammar",
+  "summary": "be 動詞 + V-ing 表示「正在做」；Listen! / Look! 是常見線索。",
+  "originals": [
+   "orig-0048",
+   "orig-0051"
+  ]
+ },
+ {
+  "id": "g-verb-pattern",
+  "name": "動詞句型",
+  "en": "Verb Patterns",
+  "group": "grammar",
+  "summary": "spend 時間 + V-ing、Why not + 原形、enjoy + V-ing 等固定句型。",
+  "originals": [
+   "orig-0008",
+   "orig-0081",
+   "orig-0083"
+  ]
+ },
+ {
+  "id": "g-conjunction",
+  "name": "連接詞與轉承詞",
+  "en": "Conjunctions & Linking Words",
+  "group": "grammar",
+  "summary": "because 接原因、so / therefore 接結果、but / however 表示轉折、until 表示直到。",
+  "originals": [
+   "orig-0041",
+   "orig-0068",
+   "orig-0082"
+  ]
+ },
+ {
+  "id": "g-preposition",
+  "name": "介系詞",
+  "en": "Prepositions",
+  "group": "grammar",
+  "summary": "時間 at / on / in、位置 between / across from、like 當「像…一樣」。",
+  "originals": [
+   "orig-0016",
+   "orig-0039",
+   "orig-0071",
+   "orig-0074"
+  ]
+ },
+ {
+  "id": "g-wh-question",
+  "name": "疑問詞",
+  "en": "Wh- Questions",
+  "group": "grammar",
+  "summary": "看回答的資訊類型來選疑問詞：人 who、事物 what、地點 where、方式 how。",
+  "originals": [
+   "orig-0069"
+  ]
+ },
+ {
+  "id": "g-possessive",
+  "name": "所有格",
+  "en": "Possessives",
+  "group": "grammar",
+  "summary": "its（它的）vs. it's（it is）；共同擁有只在最後一個名詞加 's。",
+  "originals": [
+   "orig-0015",
+   "orig-0031"
+  ]
+ },
+ {
+  "id": "g-other",
+  "name": "another / other / the other",
+  "en": "Another, Other, The Other",
+  "group": "grammar",
+  "summary": "another 是「另一個（不限定）」；the other 是「兩個中的另一個」；others 是「其他的（複數）」。",
+  "originals": [
+   "orig-0038"
+  ]
+ },
+ {
+  "id": "g-superlative",
+  "name": "比較級與最高級",
+  "en": "Comparatives & Superlatives",
+  "group": "grammar",
+  "summary": "the + 最高級 + in / of 範圍；描述大樓、人用 tall，山用 high。",
+  "originals": [
+   "orig-0036"
+  ]
+ },
+ {
+  "id": "g-adverb",
+  "name": "頻率副詞與副詞片語",
+  "en": "Adverbs of Frequency",
+  "group": "grammar",
+  "summary": "頻率副詞的位置、次數的寫法（once a week、every two weeks）、no longer 不再。",
+  "originals": [
+   "orig-0005",
+   "orig-0042",
+   "orig-0066"
+  ]
+ },
+ {
+  "id": "g-plural",
+  "name": "名詞複數",
+  "en": "Plural Nouns",
+  "group": "grammar",
+  "summary": "many + 複數名詞；sheep、fish、deer 單複數同形。",
+  "originals": [
+   "orig-0014"
+  ]
+ },
+ {
+  "id": "g-response",
+  "name": "問答與簡答",
+  "en": "Responses & Short Answers",
+  "group": "grammar",
+  "summary": "簡答要用代名詞，Yes / No 要和後面的補充說明一致。",
+  "originals": [
+   "orig-0040"
+  ]
+ },
+ {
+  "id": "v-context",
+  "name": "依上下文選字",
+  "en": "Words in Context",
+  "group": "vocabulary",
+  "summary": "先找句子裡的線索字，再選出最合理、最常見的字；小心長得很像的形近字。",
+  "originals": [
+   "orig-0001",
+   "orig-0002",
+   "orig-0011",
+   "orig-0013",
+   "orig-0018",
+   "orig-0025",
+   "orig-0035",
+   "orig-0053",
+   "orig-0054",
+   "orig-0061",
+   "orig-0075",
+   "orig-0078"
+  ]
+ },
+ {
+  "id": "v-collocation",
+  "name": "固定搭配與片語",
+  "en": "Collocations & Phrases",
+  "group": "vocabulary",
+  "summary": "英文有固定的字詞組合：heavy rain、be crazy about、follow the steps、sea level。",
+  "originals": [
+   "orig-0021",
+   "orig-0029",
+   "orig-0033",
+   "orig-0034",
+   "orig-0037",
+   "orig-0055",
+   "orig-0062",
+   "orig-0076",
+   "orig-0077"
+  ]
+ },
+ {
+  "id": "v-numbers-time",
+  "name": "數字、時間與日期",
+  "en": "Numbers, Time & Dates",
+  "group": "vocabulary",
+  "summary": "數字拼字（forty、ninety、fifty-three）、報時（quarter past two）、the next day。",
+  "originals": [
+   "orig-0032",
+   "orig-0045",
+   "orig-0046"
+  ]
+ },
+ {
+  "id": "r-detail",
+  "name": "閱讀細節題",
+  "en": "Reading for Details",
+  "group": "reading",
+  "summary": "用題目關鍵字回到文章定位，核對人物、時間、地點與動作。",
+  "originals": [
+   "orig-0019",
+   "orig-0026",
+   "orig-0043",
+   "orig-0056",
+   "orig-0058",
+   "orig-0059",
+   "orig-0060",
+   "orig-0064",
+   "orig-0065",
+   "orig-0084"
+  ]
+ },
+ {
+  "id": "r-main-idea",
+  "name": "主旨與寓意",
+  "en": "Main Idea & Message",
+  "group": "reading",
+  "summary": "主旨要能涵蓋整篇文章的重點與轉折，而不是只講一個細節。",
+  "originals": [
+   "orig-0020",
+   "orig-0047",
+   "orig-0057",
+   "orig-0063"
+  ]
+ },
+ {
+  "id": "r-word-meaning",
+  "name": "文中字義推測",
+  "en": "Guessing Word Meaning",
+  "group": "reading",
+  "summary": "找到單字所在的句子，用前後文推測意思，再用自己的話代換。",
+  "originals": [
+   "orig-0003",
+   "orig-0072"
+  ]
+ },
+ {
+  "id": "r-cloze-logic",
+  "name": "克漏字上下文邏輯",
+  "en": "Cloze: Context Logic",
+  "group": "reading",
+  "summary": "空格要前後一起讀，看因果（so）、轉折（but）與後一句的解釋。",
+  "originals": [
+   "orig-0009",
+   "orig-0022",
+   "orig-0023",
+   "orig-0028",
+   "orig-0029",
+   "orig-0030",
+   "orig-0049",
+   "orig-0070"
+  ]
+ },
+ {
+  "id": "r-visual",
+  "name": "圖表與地圖判讀",
+  "en": "Charts, Tables & Maps",
+  "group": "reading",
+  "summary": "先把題目關鍵字對應到圖表標籤，地圖題一步一步畫路線、判斷方位。",
+  "originals": [
+   "orig-0012",
+   "orig-0027",
+   "orig-0044",
+   "orig-0073"
+  ]
+ }
+]

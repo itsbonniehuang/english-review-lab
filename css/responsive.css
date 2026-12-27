@@ -1,0 +1,82 @@
+@media (max-width: 1180px) {
+  .quick { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stat:nth-child(4) { border-left: 0; }
+  .stat:nth-child(n + 4) { border-top: 1px solid var(--line); }
+}
+
+@media (max-width: 960px) {
+  :root { --sidebar: 76px; }
+  .sidebar { padding: 16px 8px; align-items: center; }
+  .brand { padding: 4px 0 14px; align-items: center; }
+  .brand b { font-size: 0.8rem; text-align: center; }
+  .brand span { display: none; }
+  .nav a { flex-direction: column; gap: 2px; font-size: 0.7rem; padding: 8px 4px; text-align: center; width: 64px; }
+  .nav a small { display: none; }
+  .sidebar-foot { display: none; }
+  .main { padding: 28px 24px 56px; }
+  .grid.cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+  .sidebar { display: none; }
+  .main { margin-left: 0; padding: 18px 16px calc(86px + env(safe-area-inset-bottom)); }
+  h1 { font-size: 1.35rem; }
+  .bottom-nav {
+    display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    background: var(--card); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom);
+  }
+  .bottom-nav a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 58px; font-size: 0.7rem; color: var(--muted); text-decoration: none; }
+  .bottom-nav a[aria-current='page'] { color: var(--primary); font-weight: 600; }
+  .bottom-nav svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .grid.cols-2, .grid.cols-3 { grid-template-columns: minmax(0, 1fr); }
+  .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quick a.lead { grid-column: 1 / -1; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat { border-left: 1px solid var(--line); border-top: 1px solid var(--line); padding: 12px 14px; }
+  .stat:nth-child(odd) { border-left: 0; }
+  .stat:nth-child(-n + 2) { border-top: 0; }
+  .stat:nth-child(4) { border-left: 1px solid var(--line); }
+  .stat .v { font-size: 1.35rem; }
+  .panel { padding: 16px; }
+  .concept-row { grid-template-columns: minmax(0, 1fr) 84px; }
+  .concept-row .chip-col { display: none; }
+  .passage { padding: 14px 16px; }
+  .opt { padding: 10px 12px; gap: 10px; }
+  .quiz-actions { position: sticky; bottom: calc(58px + env(safe-area-inset-bottom)); background: var(--bg); padding: 10px 0; margin: 0 -16px; padding-left: 16px; padding-right: 16px; border-top: 1px solid var(--line); z-index: 5; }
+  .quiz-actions .btn { flex: 1; }
+  .quiz-actions .left, .quiz-actions .right { flex: 1; }
+  .compare { grid-template-columns: minmax(0, 1fr); }
+  .toast-wrap { bottom: calc(76px + env(safe-area-inset-bottom)); }
+  .word-item { grid-template-columns: minmax(0, 1fr); }
+
+  /* bottom sheet dictionary */
+  .dict-pop.sheet {
+    left: 0 !important; right: 0; top: auto !important; bottom: 0; width: 100%; max-height: 72vh;
+    border-radius: 18px 18px 0 0; padding: 10px 18px calc(18px + env(safe-area-inset-bottom)); animation: sheet 0.22s ease-out;
+  }
+  .dict-pop.sheet .sheet-handle { display: block; width: 40px; height: 4px; border-radius: 4px; background: var(--line); margin: 0 auto 10px; }
+  @keyframes sheet { from { transform: translateY(30px); opacity: 0; } to { transform: none; opacity: 1; } }
+}
+
+@media (max-width: 400px) {
+  .seg span { padding: 6px 11px; font-size: 0.88rem; }
+  .quick a { padding: 12px; min-height: 78px; }
+}
+
+@media print {
+  .sidebar, .bottom-nav, .quiz-actions, .ex-actions { display: none !important; }
+  .main { margin: 0; padding: 0; }
+}
+
+/* Explanation word table: one card per word on phones instead of four squeezed columns. */
+@media (max-width: 600px) {
+  .vocab-tbl thead { display: none; }
+  .vocab-tbl, .vocab-tbl tbody, .vocab-tbl tr, .vocab-tbl td { display: block; width: 100%; }
+  .vocab-tbl tr { padding: 10px 12px; border-bottom: 1px solid var(--border, #E2E8F0); }
+  .vocab-tbl td { border: 0; padding: 2px 0; }
+  .vocab-tbl td:nth-child(1) { display: inline; font-weight: 700; }
+  .vocab-tbl td:nth-child(2) { display: inline; margin-left: 8px; color: var(--muted, #64748B); font-size: .85em; }
+  .vocab-tbl td:nth-child(3) { margin-top: 4px; }
+  .vocab-tbl td:nth-child(4) { color: var(--muted, #64748B); font-size: .9em; }
+}

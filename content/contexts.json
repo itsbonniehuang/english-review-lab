@@ -1,0 +1,959 @@
+[
+ {
+  "id": "ctx-jennifer",
+  "title": "Reading｜Jennifer's Phone Call",
+  "blocks": [
+   {
+    "t": "note",
+    "text": "(On the phone)"
+   },
+   {
+    "t": "line",
+    "who": "Jennifer",
+    "text": "Mom, I miss you and Dad so much, and I can't stop thinking about going back home."
+   },
+   {
+    "t": "line",
+    "who": "Mom",
+    "text": "Why? Is there something wrong?"
+   },
+   {
+    "t": "line",
+    "who": "Jennifer",
+    "text": "Not really. I feel lonely. Mr. Lee is a nice man. But my life is just the same every day, feeding him, changing his diapers, giving him a bath, listening to his stories, cleaning the house and washing clothes when he does not need me, and taking him to the park."
+   },
+   {
+    "t": "line",
+    "who": "Mom",
+    "text": "Don't you make friends with others from the Philippines?"
+   },
+   {
+    "t": "line",
+    "who": "Jennifer",
+    "text": "No. I work 24/7, 365/year. Taking care of a 90-year-old sick man, I can't have a day off. His children do visit him once a week, but only for a few minutes. They don't even care if he has enough to eat or clean clothes to wear. They leave all the [[responsibilities]] to me."
+   },
+   {
+    "t": "line",
+    "who": "Mom",
+    "text": "Poor man. He must be very sad."
+   },
+   {
+    "t": "line",
+    "who": "Jennifer",
+    "text": "Yes, and I feel sorry for him. That's why I still stay. But I really don't want a life like this."
+   },
+   {
+    "t": "line",
+    "who": "Mom",
+    "text": "Then come back to us when you finish the contract. Before that, try to stay kind."
+   }
+  ],
+  "zh": [
+   "（電話中）Jennifer 告訴媽媽，她很想念爸媽，一直想回家。她覺得很寂寞：李先生人很好，但她每天的生活都一樣——餵他吃飯、幫他換尿布、幫他洗澡、聽他說故事，在他不需要她時打掃房子、洗衣服，還帶他去公園。",
+   "媽媽問她有沒有和其他來自菲律賓的人交朋友。Jennifer 說沒有，她全年無休地工作，照顧一位 90 歲的病人，沒辦法休假。李先生的孩子雖然每週會來看他一次，但只待幾分鐘，甚至不在乎他有沒有吃飽、有沒有乾淨的衣服穿，把所有的「責任」都丟給她。",
+   "媽媽說這個老先生很可憐。Jennifer 說她也替他難過，所以還留下來，但她真的不想過這樣的生活。媽媽要她合約結束就回家，在那之前要繼續保持善良。"
+  ]
+ },
+ {
+  "id": "ctx-aunt-alice",
+  "title": "Cloze｜Dear Aunt Alice",
+  "blocks": [
+   {
+    "t": "note",
+    "text": "December 10, 2025"
+   },
+   {
+    "t": "p",
+    "text": "Dear Aunt Alice,"
+   },
+   {
+    "t": "p",
+    "text": "Thank you so much for the scarf you sent me for my birthday. I like it very much __21__ it's warm and colorful. It has been really __22__ recently, so I __23__ it to school every day. I __24__ fourteen years old next month. Mom and Dad __25__ going to have a big birthday party for me. I hope you will be back from Japan then, so you can come to my party, too."
+   },
+   {
+    "t": "p",
+    "text": "Thanks again for the scarf."
+   },
+   {
+    "t": "p",
+    "text": "Love,\nLisa"
+   }
+  ],
+  "zh": [
+   "親愛的 Alice 阿姨：非常謝謝您寄給我的生日圍巾。我很喜歡它，因為它溫暖又色彩繽紛。最近天氣真的很（冷），所以我每天都戴著它上學。我下個月就要滿十四歲了，爸媽打算幫我辦一場盛大的生日派對。希望您那時已經從日本回來，就能一起來參加我的派對。再次謝謝您送的圍巾。愛您的 Lisa"
+  ]
+ },
+ {
+  "id": "ctx-pets",
+  "title": "Cloze｜Keeping Pets",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "__26__ can bring joy and companionship to our lives. Many people like to keep pets such as dogs, cats, birds, or fish. Pets can provide comfort, entertainment, and even help us stay __27__. Taking __28__ of pets needs responsibility and love. They need to be fed, __29__, and given attention. It's important to provide a __30__ and comfortable living environment for them. Owning a pet can be a rewarding experience, but it's vital to consider our lifestyle and the pet's needs before bringing them into our homes."
+   }
+  ],
+  "zh": [
+   "養寵物能為生活帶來快樂與陪伴。許多人喜歡養狗、貓、鳥或魚等寵物。寵物能給我們安慰、娛樂，甚至幫助我們保持活躍。照顧寵物需要責任感和愛：牠們需要被餵食、被（梳理打扮），也需要被關心。為牠們提供安全又舒適的生活環境很重要。養寵物可以是很有收穫的經驗，但在把牠們帶回家之前，一定要先考慮自己的生活方式和寵物的需求。"
+  ]
+ },
+ {
+  "id": "ctx-pie-transport",
+  "title": "Reading｜How Do Students Go to School?",
+  "blocks": [
+   {
+    "t": "note",
+    "text": "There are 30 students in John's class. The pie chart shows how they go to school. (Ss = students)"
+   },
+   {
+    "t": "table",
+    "head": [
+     "How",
+     "Number of students"
+    ],
+    "rows": [
+     [
+      "by scooter",
+      "11 Ss"
+     ],
+     [
+      "by car",
+      "? Ss"
+     ],
+     [
+      "by bike",
+      "4 Ss"
+     ],
+     [
+      "on foot (walk)",
+      "9 Ss"
+     ]
+    ]
+   }
+  ],
+  "zh": [
+   "圓餅圖顯示 John 班上 30 位同學上學的方式：騎（坐）機車 11 人、坐汽車人數未知、騎腳踏車 4 人、走路 9 人。原題是圓餅圖搭配插圖，這裡改以表格呈現相同資訊。"
+  ]
+ },
+ {
+  "id": "ctx-bob-letter",
+  "title": "Reading｜A Letter from Bob",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Hi! Ted,"
+   },
+   {
+    "t": "p",
+    "text": "How are you doing? I moved to a new house in New Taipei City last month. My new school is big and nice. I made some good friends here."
+   },
+   {
+    "t": "p",
+    "text": "Last Saturday was Sports Day. I was very excited and went to school early in the morning. My class joined a relay race. I was the last runner. In the race, I ran as fast as I could. At last, we won first prize! After the race, we had some hot dogs and soda. It was a wonderful day!"
+   },
+   {
+    "t": "p",
+    "text": "But not everyone won on Sports Day. My friend Amy cried because she lost to Gina in the long jump event. Sports Day is not just about winning, but about enjoying the games and trying your best. I can't wait for the next Sports Day!"
+   },
+   {
+    "t": "p",
+    "text": "Your friend,\nBob"
+   }
+  ],
+  "zh": [
+   "嗨，Ted：你好嗎？我上個月搬到新北市的新家。我的新學校又大又漂亮，我在這裡交了一些好朋友。",
+   "上週六是運動會。我很興奮，一大早就到學校。我們班參加了接力賽，我是最後一棒。比賽中我盡全力跑，最後我們得了第一名！比賽後我們吃了熱狗、喝了汽水，真是美好的一天！",
+   "但不是每個人都在運動會上獲勝。我的朋友 Amy 在跳遠項目輸給 Gina，所以哭了。運動會不只是為了贏，而是享受比賽、盡力而為。我等不及下一次運動會了！你的朋友 Bob"
+  ]
+ },
+ {
+  "id": "ctx-andy-cook",
+  "title": "Cloze｜Andy and the Cook",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Andy's father died when he was only six. He lived with his mom in a small town. Andy's life changed after his mom __31__. They didn't have money to see a doctor, so Andy went to a drugstore to steal some medicine for his mom. Unluckily, the owner of the drugstore caught him on the spot. However, a cook __32__. Besides, he also gave Andy a bowl of soup for his mom. The cook's help meant a lot to Andy, and he __33__ to study harder and help others."
+   },
+   {
+    "t": "p",
+    "text": "Thirty years later, one day the cook was hurt in an accident. His daughter, Melisa, brought him to the hospital right away. They had to pay a lot for the medical cost. The next morning, Melisa found an envelope on her dad's bed. She opened it and a letter in it said, \"Your dad already __34__ his medical cost thirty years ago.\" Finally, Melisa didn't have to worry about the medical cost. She understood that __35__."
+   }
+  ],
+  "zh": [
+   "Andy 六歲時父親就過世了，他和媽媽住在小鎮上。媽媽生病後，Andy 的生活改變了。他們沒錢看醫生，Andy 就到藥局想偷藥給媽媽，不幸被老闆當場抓到。然而，一位廚師幫他付了錢，還送了一碗湯給 Andy 的媽媽。廚師的幫助對 Andy 意義重大，他下定決心要更努力讀書、幫助別人。",
+   "三十年後，那位廚師在一場意外中受傷，女兒 Melisa 立刻送他到醫院，醫藥費很高。隔天早上，Melisa 在爸爸床上發現一個信封，信上寫著：「你爸爸三十年前就已經付清他的醫藥費了。」Melisa 終於不必擔心醫藥費，她明白了「（施比受更有福）」的道理。"
+  ]
+ },
+ {
+  "id": "ctx-strawberry",
+  "title": "Cloze｜Strawberry Season",
+  "blocks": [
+   {
+    "t": "line",
+    "who": "Tina",
+    "text": "It's the strawberry season. Thousands of tourists visit strawberry farms in Dahu during the season every year, and they are __36__ about the sweet taste! __37__ is the best time to pick strawberries, William?"
+   },
+   {
+    "t": "line",
+    "who": "William",
+    "text": "The strawberry season begins in December and ends in April. If you go strawberry picking in March, you __38__ a better chance of picking the sweetest ones of the year."
+   },
+   {
+    "t": "line",
+    "who": "Tina",
+    "text": "Great! How do you pick strawberries with a better flavor?"
+   },
+   {
+    "t": "line",
+    "who": "William",
+    "text": "Remember, it's all about __39__. Be sure to pick redder strawberries. If the berries are too white or yellow, don't pick them. __40__ Believe me. You won't like the taste."
+   },
+   {
+    "t": "line",
+    "who": "Tina",
+    "text": "I got it."
+   }
+  ],
+  "zh": [
+   "Tina：現在是草莓季，每年都有成千上萬的遊客到大湖的草莓園，他們都（瘋狂喜愛）草莓的甜味！William，什麼時候是採草莓最好的時間？",
+   "William：草莓季從十二月開始、四月結束。如果你三月去採，比較有機會採到一年中最甜的草莓。Tina：太好了！要怎麼挑出風味比較好的草莓？",
+   "William：記住，關鍵在於（顏色）。一定要挑比較紅的草莓；如果太白或太黃，就不要摘，（它們還沒熟，不適合吃）。相信我，你不會喜歡那個味道的。Tina：我懂了。"
+  ]
+ },
+ {
+  "id": "ctx-toothpaste",
+  "title": "Reading｜Keeping Teeth Healthy",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Long time ago, people didn't use toothpaste to clean their teeth until a hundred years ago. Before that, people cleaned their teeth with lemon juice or honey."
+   },
+   {
+    "t": "p",
+    "text": "In fact, to keep your teeth healthy, you need to brush them at least twice a day. You have to do that after you have breakfast and before you go to bed. It is also a good idea for you to brush your teeth right after you eat lunch or any sweet snacks."
+   },
+   {
+    "t": "p",
+    "text": "It's important to visit the dentist two times a year, too. The dentist checks for the problems to keep your teeth healthy. Finally, you have to be careful about your meals. Eating healthy food also helps keep your teeth healthy."
+   }
+  ],
+  "zh": [
+   "很久以前，人們並不用牙膏刷牙，直到大約一百年前才開始使用。在那之前，人們用檸檬汁或蜂蜜清潔牙齒。",
+   "事實上，想保持牙齒健康，每天至少要刷兩次牙：吃完早餐後和睡覺前。吃完午餐或甜食後馬上刷牙也是好主意。",
+   "一年看兩次牙醫也很重要，牙醫會檢查問題、幫助保持牙齒健康。最後，要注意飲食，吃健康的食物也有助於牙齒健康。"
+  ]
+ },
+ {
+  "id": "ctx-happy-city",
+  "title": "Reading｜Cathy and the Map of Happy City",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Cathy is a thirteen-year-old girl, living in Happy City with her family. She is old enough to buy things for herself. She will buy a bottle of milk, a shampoo, and some cookies this Saturday. There is a famous supermarket, Grain, in the city. It sells inexpensive things, so Cathy wants to buy them there. Because she has never been there by herself, she asks her elder sister, Alice, whether she can go with her."
+   },
+   {
+    "t": "line",
+    "who": "Cathy",
+    "text": "Have you ever been to Grain?"
+   },
+   {
+    "t": "line",
+    "who": "Alice",
+    "text": "Yes, I usually go shopping there every Monday evening, Thursday evening, and Saturday morning."
+   },
+   {
+    "t": "line",
+    "who": "Cathy",
+    "text": "Wow! Could you tell me how to get there?"
+   },
+   {
+    "t": "line",
+    "who": "Alice",
+    "text": "Sure! I will show you a city map. You can get there on foot. Here you are."
+   },
+   {
+    "t": "note",
+    "text": "(Alice is showing Cathy how to read the map of Happy City. Below is the map.)"
+   },
+   {
+    "t": "map",
+    "caption": "Map of Happy City (north is up). Streets run north–south between the blocks; roads run east–west.",
+    "cols": [
+     "",
+     "First Street",
+     "",
+     "Second Street",
+     "",
+     "Third Street",
+     "",
+     "Fourth Street",
+     ""
+    ],
+    "rows": [
+     {
+      "road": "Park Road"
+     },
+     {
+      "cells": [
+       "Shop",
+       "|",
+       "Bus Station",
+       "|",
+       "Meat Shop",
+       "|",
+       "Post Office",
+       "|",
+       "Supermarket"
+      ]
+     },
+     {
+      "road": "Oak Road"
+     },
+     {
+      "cells": [
+       "David's House",
+       "|",
+       "Bakery",
+       "|",
+       "Drugstore",
+       "|",
+       "Elementary School",
+       "|",
+       "Department Store"
+      ]
+     },
+     {
+      "road": "Maple Road"
+     },
+     {
+      "cells": [
+       "Connie's House",
+       "|",
+       "Grocery Store",
+       "|",
+       "Shop",
+       "|",
+       "Bookstore",
+       "|",
+       "House"
+      ]
+     },
+     {
+      "road": "Hill Road"
+     },
+     {
+      "cells": [
+       "Mary's House",
+       "|",
+       "Cathy's House",
+       "|",
+       "Senior High School",
+       "|",
+       "Building",
+       "|",
+       "Junior High School"
+      ]
+     }
+    ]
+   }
+  ],
+  "zh": [
+   "Cathy 是住在快樂市的十三歲女孩，已經大到可以自己買東西了。這週六她要買一瓶牛奶、一瓶洗髮精和一些餅乾。市區有一家有名的超市叫 Grain，東西很便宜，所以她想去那裡買。因為她從沒自己去過，就問姊姊 Alice 能不能陪她去。",
+   "Cathy 問姊姊有沒有去過 Grain；Alice 說她通常每週一晚上、週四晚上和週六早上去那裡購物。Cathy 請姊姊告訴她怎麼走，Alice 拿出城市地圖，說走路就能到。",
+   "（地圖說明：原題為插圖地圖，本站改以表格呈現；街道 Street 為南北向，道路 Road 為東西向。部分插圖小店無法從照片確認店名，以 Shop／House 標示，不影響作答。）"
+  ]
+ },
+ {
+  "id": "ctx-molly-rex",
+  "title": "Cloze｜Molly and Rex Get Sick",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "One morning, Molly and Rex both woke up with a sore throat and a runny nose. __4__ but they faced it differently. Molly went for water and vitamins, but her husband, Rex, made a phone call to his doctor for an appointment. Americans like Molly usually don't think being sick should slow them down. They often don't __5__ to rest and to get well. If Americans get sick in Taiwan, their Chinese friends will tell them to go see a doctor. The Americans may say, \"I'm not that sick. Don't worry about me.\" In the U.S., very sick or injured people go to hospitals; people __6__ usually go to a doctor's office. Americans more often turn to vitamins to help them get well."
+   }
+  ],
+  "zh": [
+   "某天早上，Molly 和 Rex 都喉嚨痛、流鼻水。（他們有一樣的問題，）但處理方式不同：Molly 喝水、吃維他命，她的先生 Rex 則打電話給醫生預約看診。像 Molly 這樣的美國人通常不覺得生病應該讓自己慢下來，他們常常不會（請假）休息養病。美國人在臺灣生病時，華人朋友會叫他們去看醫生，他們可能會說：「我沒那麼嚴重，別擔心我。」在美國，病得很重或受傷的人才去醫院；（問題比較不嚴重的人）通常去診所。美國人比較常靠維他命幫助自己康復。"
+  ]
+ },
+ {
+  "id": "ctx-wendy-jessie",
+  "title": "Reading｜Where Is Jessie?",
+  "blocks": [
+   {
+    "t": "note",
+    "text": "(On the phone)"
+   },
+   {
+    "t": "line",
+    "who": "Wendy",
+    "text": "Where are you, Jessie?"
+   },
+   {
+    "t": "line",
+    "who": "Jessie",
+    "text": "I'm in front of the library."
+   },
+   {
+    "t": "line",
+    "who": "Wendy",
+    "text": "We should meet at Bistro Restaurant at 11 a.m. Did you forget?"
+   },
+   {
+    "t": "line",
+    "who": "Jessie",
+    "text": "Yeah, but I can't find the way to the restaurant."
+   },
+   {
+    "t": "line",
+    "who": "Wendy",
+    "text": "The restaurant is across from the gym."
+   },
+   {
+    "t": "line",
+    "who": "Jessie",
+    "text": "OK! See you in five minutes."
+   },
+   {
+    "t": "line",
+    "who": "Wendy",
+    "text": "Five minutes? The library is far from the gym!"
+   },
+   {
+    "t": "line",
+    "who": "Jessie",
+    "text": "It's OK. Taxi!"
+   }
+  ],
+  "zh": [
+   "（電話中）Wendy 問 Jessie 在哪裡，Jessie 說她在圖書館前面。Wendy 提醒她們約好早上 11 點在 Bistro 餐廳見面，問她是不是忘了。Jessie 說沒忘，但找不到去餐廳的路。Wendy 說餐廳在體育館對面。Jessie 說五分鐘後見；Wendy 驚訝地說圖書館離體育館很遠耶！Jessie 說沒關係，然後喊：「計程車！」"
+  ]
+ },
+ {
+  "id": "ctx-school-symbol",
+  "title": "Reading｜Our School Symbol",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "1,200 Happy Junior High School students are choosing an animal to be the symbol of their school. Here are their votes."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Animal",
+     "Votes"
+    ],
+    "rows": [
+     [
+      "lion",
+      "35%"
+     ],
+     [
+      "koala",
+      "23%"
+     ],
+     [
+      "tiger",
+      "22%"
+     ],
+     [
+      "bear",
+      "10%"
+     ],
+     [
+      "monkey",
+      "5%"
+     ],
+     [
+      "elephant",
+      "5%"
+     ]
+    ]
+   },
+   {
+    "t": "line",
+    "who": "Tiffany",
+    "text": "Hey, Sara."
+   },
+   {
+    "t": "line",
+    "who": "Sara",
+    "text": "Hi, Tiffany. Look at my schoolbag."
+   },
+   {
+    "t": "line",
+    "who": "Tiffany",
+    "text": "Isn't it our school symbol?"
+   },
+   {
+    "t": "line",
+    "who": "Sara",
+    "text": "Yes, it is. It's so cool."
+   },
+   {
+    "t": "line",
+    "who": "Tiffany",
+    "text": "Sorry. I don't like it."
+   },
+   {
+    "t": "line",
+    "who": "Sara",
+    "text": "It's OK."
+   }
+  ],
+  "zh": [
+   "快樂國中的 1,200 位學生正在票選一種動物當學校的代表標誌，投票結果為：獅子 35%、無尾熊 23%、老虎 22%、熊 10%、猴子 5%、大象 5%（原題為圓餅圖）。",
+   "Sara 要 Tiffany 看她的書包，Tiffany 問：「這不是我們學校的標誌嗎？」Sara 說是，很酷。Tiffany 說抱歉，她不喜歡。Sara 說沒關係。"
+  ]
+ },
+ {
+  "id": "ctx-eli",
+  "title": "Cloze｜Eli Becomes a New Man",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Eli's job is __31__ in a library. He is __32__ years old. He loves eating yummy food and playing the violin. __33__. But he was a totally different person two years ago. Eli was fat and very unhappy. He felt blue all the time. But after he met a special woman one day, he became a new man. Because of her, __34__. Though he is still fat, he is an out-going person now."
+   }
+  ],
+  "zh": [
+   "Eli 的工作是在圖書館（整理書籍）。他（五十三）歲，喜歡吃美食和拉小提琴，（對生活非常滿意）。但兩年前的他完全是另一個人：又胖又不快樂，總是很憂鬱。直到有一天他遇見一位特別的女士，整個人煥然一新。因為她，（他不再像以前那麼難過）。雖然他還是胖胖的，但現在是個外向開朗的人。"
+  ]
+ },
+ {
+  "id": "ctx-annie",
+  "title": "Cloze｜Annie's Birthday",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Today is Annie's birthday. Annie's friends, Mia, Lisa, and Bill __36__ the gifts here and there at a restaurant. If you look carefully, you can __37__ a beautiful hat __38__ the chairs and a blue doll under the table. __39__. Annie lost the doll three days ago, and one of them found it. Annie __40__ very happy about that. Also, there's a __41__ on the table, and a big strawberry cake is in it. They can't wait to have fun at the party."
+   }
+  ],
+  "zh": [
+   "今天是 Annie 的生日。她的朋友 Mia、Lisa 和 Bill（正在）餐廳裡把禮物藏在各處。仔細看，你會看到椅子（之間）有一頂漂亮的帽子，桌子底下有一個藍色娃娃。（那是一個舊玩具。）Annie 三天前弄丟了那個娃娃，是其中一位朋友找到的。Annie（將會）對此非常開心。另外，桌上有一個（盒子），裡面有一個大大的草莓蛋糕。他們等不及要在派對上好好玩了。"
+  ]
+ },
+ {
+  "id": "ctx-stacy",
+  "title": "Reading｜Dear Dr. Emily",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Dear Dr. Emily,"
+   },
+   {
+    "t": "p",
+    "text": "I want to keep my mom out of my social life. This morning, I opened Instagram and saw a \"follow\" request from my mom! I don't want my mother to follow me on Instagram, but I'm afraid she'll be angry or hurt if I don't accept her request. I have nothing to hide from her. I just want my personal space. Instagram is a place where my friends and I can share photos and experiences without adults looking over our shoulders. How should I tell my mother about it?"
+   },
+   {
+    "t": "p",
+    "text": "Sincerely,\nStacy (15 years old)"
+   },
+   {
+    "t": "p",
+    "text": "Dear Stacy,"
+   },
+   {
+    "t": "p",
+    "text": "Before keeping your mom off your Instagram account, maybe you can think about what you are posting first. Are you sharing pictures that your mom would be worried about? If yes, then maybe you should think twice about what you're sharing. Tell your mom how you feel. Also, remember that nothing you post online is private."
+   },
+   {
+    "t": "p",
+    "text": "Yours truly,\nEmily"
+   }
+  ],
+  "zh": [
+   "親愛的 Emily 醫師：我想讓媽媽遠離我的社交生活。今天早上我打開 Instagram，看到媽媽傳來的「追蹤」請求！我不想讓媽媽在 Instagram 上追蹤我，但又怕不接受她會生氣或難過。我沒有什麼要瞞她的，我只是想要自己的空間。Instagram 是我和朋友分享照片與經驗、不被大人盯著看的地方。我該怎麼跟媽媽說呢？Stacy（15 歲）",
+   "親愛的 Stacy：在把媽媽擋在你的 Instagram 外之前，也許你可以先想想自己發了什麼。你分享的照片會讓媽媽擔心嗎？如果會，也許你該再三考慮要分享什麼。把你的感受告訴媽媽。另外，要記得：你在網路上發布的任何東西都不是私密的。Emily"
+  ]
+ },
+ {
+  "id": "ctx-joestar",
+  "title": "Reading｜Christmas Eve at the Joestars'",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "It's a beautiful Christmas Eve. The Joestar family is home. In the living room, Mr. Joestar is cleaning the floor around the Christmas tree. His father, Sir Jonathan, and his son, George II are decorating the Christmas tree. In the kitchen, Mrs. Joestar is cooking a Christmas turkey dinner with her daughter, Lisa. Lisa's grandma is talking on the phone in her bedroom. She's talking to an old friend. Everyone in the family is having a great time together."
+   }
+  ],
+  "zh": [
+   "這是一個美好的平安夜，Joestar 一家人都在家。客廳裡，Joestar 先生正在打掃聖誕樹周圍的地板；他的父親 Jonathan 爵士和他的兒子 George 二世正在裝飾聖誕樹。廚房裡，Joestar 太太正和女兒 Lisa 一起煮聖誕火雞大餐。Lisa 的奶奶在她的臥室裡講電話，正在和一位老朋友聊天。全家人一起度過愉快的時光。"
+  ]
+ },
+ {
+  "id": "ctx-james",
+  "title": "Reading｜James's Harry Potter Party",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "James has always loved parties. Tonight, he's hosting one based on his favorite movie and book characters, Harry Potter and his friends. He has, of course, seen every movie and read every book. Honestly, he prefers the books to the movies, because there are so much more details in the books. You can't fit everything into a two-hour film! But just reading and watching isn't enough for him. He loves to dress up like his favorite character. No, it isn't Harry, the boy wizard. It's Dumbledore, head of the school of Hogwarts. His outfit is pretty good. It even has a fake white beard, long and flowing, and a black hat."
+   },
+   {
+    "t": "p",
+    "text": "At his party, everyone needs to wear a costume of their favorite character. There will be many Harrys and Hermiones, of course. That's fine, because there will be a costume contest. Everyone will vote for the best costume. There will also be Harry Potter snacks, like wizard cookies. If the weather is nice, they may play a game of Quidditch outside. For James, this party is even better than Christmas or his birthday!"
+   }
+  ],
+  "zh": [
+   "James 一直很喜歡派對。今晚他要舉辦一場以他最愛的電影和書中角色——哈利波特和他的朋友們——為主題的派對。他當然看過每一部電影、讀過每一本書。老實說，他比較喜歡書，因為書裡有更多細節，兩小時的電影放不下所有內容！但光是讀和看對他來說還不夠，他喜歡打扮成最喜歡的角色。不，不是男孩巫師哈利，而是霍格華茲的校長鄧不利多。他的服裝很不錯，甚至有一把長長飄逸的白色假鬍子和一頂黑帽子。",
+   "在派對上，每個人都要穿上自己最愛角色的服裝。當然會有很多哈利和妙麗，不過沒關係，因為會有變裝比賽，大家會投票選出最佳服裝。還會有哈利波特主題點心，例如巫師餅乾。如果天氣好，他們可能會到外面玩魁地奇。對 James 來說，這場派對甚至比聖誕節或他的生日還棒！"
+  ]
+ },
+ {
+  "id": "ctx-sandy-tom",
+  "title": "Dialogue｜A TV Show",
+  "blocks": [
+   {
+    "t": "line",
+    "who": "Sandy",
+    "text": "__21__ is that on TV? It looks fun."
+   },
+   {
+    "t": "line",
+    "who": "Tom",
+    "text": "It's a show about a school. Look at that boy!"
+   },
+   {
+    "t": "line",
+    "who": "Sandy",
+    "text": "He is very tall. And are __22__ girls his friends?"
+   },
+   {
+    "t": "line",
+    "who": "Tom",
+    "text": "Yes. They are in the same class."
+   },
+   {
+    "t": "line",
+    "who": "Sandy",
+    "text": "What are __23__?"
+   },
+   {
+    "t": "line",
+    "who": "Tom",
+    "text": "The tall girl is Mary, and the short one is Tina."
+   },
+   {
+    "t": "line",
+    "who": "Sandy",
+    "text": "__24__"
+   },
+   {
+    "t": "line",
+    "who": "Tom",
+    "text": "No, they are students in the show, but they are famous singers in real life."
+   }
+  ],
+  "zh": [
+   "Sandy：電視上那是（什麼）？看起來很好玩。Tom：那是一個關於學校的節目。你看那個男生！Sandy：他好高。那些女生是他的朋友嗎？Tom：是啊，他們同班。Sandy：她們叫什麼名字？Tom：高的女生是 Mary，矮的是 Tina。Sandy：她們是老師嗎？Tom：不是，她們在節目裡是學生，但在現實生活中是知名歌手。"
+  ]
+ },
+ {
+  "id": "ctx-goodall",
+  "title": "Cloze｜Jane Goodall",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Jane Goodall was a famous __28__. She loved animals very much. When she was young, she went to Africa to study chimpanzees. She watched them __29__ many years. She found that chimpanzees are very smart. They have feelings __30__ people. Jane told the world, \"We must protect all wild animals.\" Jane died __31__ October 1, 2025. She was 91 years old. Many people thanked her because she was a great leader. Today, her work still helps us. She shows us how to love nature and take care of our world."
+   }
+  ],
+  "zh": [
+   "珍古德是一位著名的（科學家）。她非常喜愛動物，年輕時就到非洲研究黑猩猩，觀察牠們長達許多年。她發現黑猩猩非常聰明，（像）人類一樣有感情。珍古德告訴全世界：「我們必須保護所有野生動物。」她在 2025 年 10 月 1 日過世，享年 91 歲。許多人感謝她，因為她是一位偉大的領導者。直到今天，她的研究仍在幫助我們，教我們如何熱愛自然、照顧我們的世界。"
+  ]
+ },
+ {
+  "id": "ctx-library",
+  "title": "Reading｜The School Library",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "The School Library — Summer Vacation 7/1 (Mon.) ~ 9/1 (Sun.)"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Date",
+     "Opening Hours"
+    ],
+    "rows": [
+     [
+      "7/1 (Mon.) ~ 8/30 (Fri.)",
+      "Monday to Friday: 08:00~17:00"
+     ],
+     [
+      "7/19 (Fri.), 7/26 (Fri.), 8/23 (Fri.)",
+      "The Library is closed because of [[book inventory]]. Return all the books to the Library before these days."
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "text": "◆ The Library is closed on weekends.\n◆ Please return your books to the book drop when the library is closed.\n◆ From September second (Mon.), the opening hours are back to normal."
+   }
+  ],
+  "zh": [
+   "學校圖書館暑假公告（7/1 週一～9/1 週日）：7/1～8/30 週一到週五開放 08:00～17:00。7/19、7/26、8/23（皆為週五）因「書籍盤點」閉館，請在這些日子之前把所有書還回圖書館。",
+   "週末不開放。閉館時請把書放進還書箱（book drop）。從 9 月 2 日（週一）起恢復正常開放時間。"
+  ]
+ },
+ {
+  "id": "ctx-park-map",
+  "title": "Reading｜Park Road and Green Street",
+  "blocks": [
+   {
+    "t": "note",
+    "text": "Look at the map and answer the questions. (North is up.)"
+   },
+   {
+    "t": "map",
+    "caption": "Park Road runs east–west at the top. Green Street runs north–south. ★ = You are here (at the south end of Green Street).",
+    "cols": [
+     "West of Green Street",
+     "Green Street",
+     "East of Green Street"
+    ],
+    "rows": [
+     {
+      "road": "Park Road"
+     },
+     {
+      "cells": [
+       "Library",
+       "|",
+       "Bakery"
+      ]
+     },
+     {
+      "cells": [
+       "School",
+       "|",
+       "Flower Shop"
+      ]
+     },
+     {
+      "cells": [
+       "",
+       "★ You are here",
+       ""
+      ]
+     }
+    ]
+   }
+  ],
+  "zh": [
+   "看地圖回答問題（上方為北）。Park Road 是東西向的路，位在地圖上方；Green Street 是南北向的街。Green Street 西側由北到南是圖書館、學校；東側由北到南是麵包店、花店。★「你在這裡」位在 Green Street 的南端。（原題為插圖地圖，本站改以表格呈現。）"
+  ]
+ },
+ {
+  "id": "ctx-potluck",
+  "title": "Cloze｜Potluck Parties",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Dinner parties aren't easy. You need to prepare all the food __31__ yourself. Why not __32__ yourself some trouble and throw a potluck? That way others can bring the food! However, you may want to do some planning, __33__ suggesting which dishes your guests bring."
+   },
+   {
+    "t": "p",
+    "text": "They're called potlucks because long ago people kept their leftovers in pots. __34__ guests who ate from these pots tried the \"luck of the pot.\""
+   },
+   {
+    "t": "p",
+    "text": "Now, potlucks are fun parties where guests spend a lot of time __35__ and trying new food. They're fun, exciting, and best of all—they're easy!"
+   }
+  ],
+  "zh": [
+   "辦晚餐派對並不容易，你得自己準備所有食物。何不（省去）自己的麻煩，辦一場百樂餐（每人帶一道菜的聚餐）呢？這樣別人就能帶食物來！不過，你可能還是要做些規劃，（像是）建議客人帶哪些菜。",
+   "它們叫做 potluck，是因為很久以前人們把剩菜放在鍋子（pot）裡，（因此）吃這些鍋裡食物的客人就是在試「鍋子的運氣」。",
+   "現在，百樂餐是有趣的派對，客人會花很多時間（準備）並嘗試新食物。它們有趣、刺激，最棒的是——很簡單！"
+  ]
+ },
+ {
+  "id": "ctx-nyc",
+  "title": "Reading｜A Trip to New York City",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Every year, my family take a trip to a different country. This year, we decided to visit the USA. We got to New York City yesterday, February 3rd. After we checked in at the hotel, we went to Times Square. There are many theaters in and around Times Square, and we saw a musical, The Lion King, there. Then we rode bicycles to the Brooklyn Bridge. We saw many beautiful things on the way. I will never forget this wonderful day."
+   },
+   {
+    "t": "p",
+    "text": "Tomorrow, we are going to have a museum day. In the morning, we will visit the Met. There are many wonderful works of art there, and I really want to see Monet's and Picasso's paintings. In the afternoon, we will go to the American Museum of Natural History. It was the setting for the successful movie, Night at the Museum. Maybe my legs will feel sore after I walk around these places all day, but I will learn a lot for sure."
+   }
+  ],
+  "zh": [
+   "我家每年都會到不同的國家旅行，今年我們決定去美國。我們昨天（2 月 3 日）抵達紐約市，在飯店辦好入住後就去了時代廣場。時代廣場及周邊有很多劇院，我們在那裡看了音樂劇《獅子王》，接著騎腳踏車到布魯克林大橋，沿途看到許多美麗的景色。我永遠不會忘記這美好的一天。",
+   "明天我們要過一個「博物館日」。早上要去大都會藝術博物館，那裡有很多精彩的藝術作品，我很想看莫內和畢卡索的畫。下午要去美國自然史博物館，它是賣座電影《博物館驚魂夜》的拍攝場景。逛了一整天之後，我的腿可能會很痠，但一定會學到很多。"
+  ]
+ },
+ {
+  "id": "ctx-uncle-sam",
+  "title": "Cloze｜Uncle Sam's Farm",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Uncle Sam was a teacher before, but he started to own a farm ten years ago. He is very __1__ fruit. Now his farm is __2__ in his country. There are many kinds of fruits on the farm. Of all the fruits, apples are __3__ fruit on his farm. They always have __4__ quality and are also the most expensive fruit there. People can also buy the fruit online or visit the farm in person. They are also welcome to grow their own food there. Uncle Sam will have free seeds and tools for them. People can go and experience picking fruit __5__."
+   },
+   {
+    "t": "note",
+    "text": "kind 種類　quality 品質　seed 種子　tool 工具　pick 採摘\n（本題庫只收錄第 5 題；第 1–4 題的選項在原始截圖中看不到。）"
+   }
+  ],
+  "zh": [
+   "Sam 叔叔以前是老師，十年前開始經營一座農場。他非常（喜愛／懂）水果，現在他的農場在國內（很有名）。農場上有很多種水果，其中蘋果是他農場上（最受歡迎的）水果，品質總是（最好的），也是那裡最貴的水果。人們也可以在網路上買水果，或親自到農場參觀，也歡迎大家在那裡種自己的作物。Sam 叔叔會免費提供種子和工具。大家可以去（親自）體驗採水果。"
+  ]
+ },
+ {
+  "id": "ctx-peter",
+  "title": "Reading｜Peter and Lucky",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "It's eleven at night. Peter's family is sleeping. Peter is in his room, but he isn't sleeping. He is playing games on the cellphone under his big blanket on the bed. Shh... Who is at the door? Uh no, the person is opening the door. Peter is quiet under the blanket now. Is this Mom? It's scary for Peter. If Mom knows he is still awake and playing games, he will be in big trouble! The person is walking to his bed. Then it jumps on him! It's Peter's pet dog, Lucky. Peter is happy to see Lucky in his room, not his mother! Today is Lucky's birthday, but its birthday cake was small. Now, it comes to Peter's room for a hotdog."
+   }
+  ],
+  "zh": [
+   "現在是晚上十一點，Peter 的家人都在睡覺。Peter 在房間裡，但他沒有睡，他躲在床上的大棉被底下用手機玩遊戲。噓……門口是誰？糟了，那個人正在開門。Peter 在棉被下一動也不敢動。是媽媽嗎？Peter 好害怕，如果媽媽知道他還沒睡、還在玩遊戲，他就慘了！那個人走向他的床，接著撲到他身上！原來是 Peter 的寵物狗 Lucky。Peter 很高興進房間的是 Lucky，不是媽媽！今天是 Lucky 的生日，但牠的生日蛋糕很小，所以現在牠來 Peter 的房間要一根熱狗。"
+  ]
+ },
+ {
+  "id": "ctx-sandy-pets",
+  "title": "Reading｜Sandy's Pets",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "I am Sandy. I love animals and have two pet cats and a dog in my house. They are just like my family. Lily is a small three-year-old cat. She has beautiful gray and white long hair, and her eyes are blue. Her sister, Nana, is two years old. Nana is also a small cute cat. She has black and white short hair. She looks like a cow. Nana and Lily have the same eye color. Nana hurt one of her eyes one year ago, so she can't walk well now. The two girls often play together. Their brother, Tony, is eight years old! He has brown eyes. He has black, brown, and white short hair. Tony is very tall. He's very kind to his little sisters. Every night, I take them to the park for a walk. Tony and Nana like it, but Lily only wants to stay at home. By the way, I am going to have other pets the day after tomorrow. Tony will like these two new family members very much because they come from the same family."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Information in the table",
+     "A",
+     "B",
+     "C"
+    ],
+    "rows": [
+     [
+      "white hair / play together",
+      "●",
+      "●",
+      ""
+     ],
+     [
+      "short hair / black and white hair",
+      "●",
+      "●",
+      ""
+     ],
+     [
+      "love to go outside",
+      "●",
+      "●",
+      ""
+     ],
+     [
+      "size: small / eye color: blue",
+      "",
+      "●",
+      "●"
+     ],
+     [
+      "eye color: ____",
+      "●",
+      "",
+      ""
+     ],
+     [
+      "see things with one eye",
+      "",
+      "●",
+      ""
+     ],
+     [
+      "long hair",
+      "",
+      "",
+      "●"
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "text": "表格依原題重新排版：● 表示這一格的資訊屬於 A、B 或 C；同一列有兩個 ● 代表兩者共有的特徵。"
+   }
+  ],
+  "zh": [
+   "我是 Sandy。我很愛動物，家裡養了兩隻貓和一隻狗，牠們就像我的家人。Lily 是一隻三歲的小貓，有一身漂亮的灰白色長毛，眼睛是藍色的。她的妹妹 Nana 兩歲，也是一隻嬌小可愛的貓，有黑白相間的短毛，看起來像一頭乳牛。Nana 和 Lily 的眼睛顏色一樣。Nana 一年前傷了一隻眼睛，所以現在走路不太穩。兩個女生常常一起玩。牠們的哥哥 Tony 已經八歲了！他有棕色的眼睛和黑、棕、白三色的短毛。Tony 很高大，對妹妹們很溫柔。我每天晚上都帶牠們去公園散步，Tony 和 Nana 很喜歡，但 Lily 只想待在家。對了，後天我會再養其他寵物。Tony 會很喜歡這兩位新家人，因為他們來自同一個家族。"
+  ]
+ },
+ {
+  "id": "ctx-bus",
+  "title": "Reading｜City Bus Timetable in December",
+  "blocks": [
+   {
+    "t": "table",
+    "head": [
+     "Stop",
+     "No. 1",
+     "No. 251",
+     "No. 306",
+     "No. 655"
+    ],
+    "rows": [
+     [
+      "Main Station",
+      "06:30",
+      "08:30",
+      "12:30",
+      "14:30"
+     ],
+     [
+      "Jackson High School",
+      "X",
+      "08:45",
+      "12:45",
+      "14:45"
+     ],
+     [
+      "City Museum",
+      "07:15",
+      "09:15",
+      "X",
+      "15:15"
+     ],
+     [
+      "City Zoo",
+      "07:45",
+      "X",
+      "13:45",
+      "15:45"
+     ],
+     [
+      "City Park",
+      "08:00",
+      "10:00",
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "text": "※ On December 5, there isn't any bus to City Zoo. City Zoo is closed that day because of the concert.\n※ On December 24, there isn't any bus because of the Christmas party.\n※ On December 31, there is a special bus for people going to the New Year Party. Time: 16:30 from Main Station. The New Year Party is at City Park."
+   }
+  ],
+  "zh": [
+   "十二月市區公車時刻表（X 表示不停靠）。",
+   "12 月 5 日沒有公車開往市立動物園，因為那天有演唱會，動物園休園。12 月 24 日因為聖誕派對，全天沒有公車。12 月 31 日有一班載乘客去跨年派對的特別車，16:30 從總站出發；跨年派對在市立公園。"
+  ]
+ },
+ {
+  "id": "ctx-kelly",
+  "title": "Reading｜Kelly's Mother",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Kelly's mother is hard on her. She can't say or do anything wrong. All she can do at home is study even on weekends or holidays."
+   }
+  ],
+  "zh": [
+   "Kelly 的媽媽對她很嚴格。她不能說錯話或做錯事，就算是週末或假日，在家也只能讀書。"
+  ]
+ }
+]

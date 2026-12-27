@@ -1,0 +1,1661 @@
+[
+ {
+  "id": "orig-0022",
+  "source": {
+   "paper": "第七回",
+   "section": "克漏字",
+   "no": 39
+  },
+  "ctx": "ctx-strawberry",
+  "type": "mc",
+  "stem": "(39)",
+  "options": {
+   "A": "shape",
+   "B": "color",
+   "C": "size",
+   "D": "taste"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "topics": [
+   "food"
+  ],
+  "level": 2,
+  "tr": "記住，重點全在於顏色。",
+  "full": "Remember, it's all about color. Be sure to pick redder strawberries.",
+  "steps": [
+   "空格句：it's all about ___（重點全在於…）。",
+   "看空格「後面」的解釋：Be sure to pick redder strawberries.（要挑比較紅的）",
+   "再下一句：If the berries are too white or yellow, don't pick them.",
+   "red、white、yellow 都是顏色 → 重點是 color。",
+   "taste 雖然是最後的目的，但後文說明的方法全部都在講顏色。"
+  ],
+  "point": {
+   "name": "克漏字：答案藏在後一句",
+   "formula": "總述（空格）→ 後面舉例說明",
+   "tip": "看到 it's all about ___，往後找「具體做法」，再回推空格。"
+  },
+  "opts": {
+   "A": "shape 形狀：後文沒有談形狀。",
+   "B": "color 顏色：後文 redder、white、yellow 都在講顏色，正確。",
+   "C": "size 大小：後文沒有談大小。",
+   "D": "taste 味道：挑草莓是為了好味道，但後文說明的判斷方法是顏色，不是嚐味道。"
+  },
+  "err": {
+   "A": "如果你選 shape，可能沒有讀到空格後面的兩句說明。",
+   "C": "如果你選 size，可能想到「大顆比較好」，但文章沒有這樣說，要以文章內容為準。",
+   "D": "如果你選 taste，可能是因為前一句問的是 a better flavor（更好的風味），這個連結很合理！但 William 回答的是「怎麼挑」：看顏色。"
+  },
+  "vocab": [
+   [
+    "color",
+    "n.",
+    "顏色",
+    "it's all about color"
+   ],
+   [
+    "redder",
+    "adj.",
+    "比較紅的（red 的比較級）",
+    "pick redder strawberries"
+   ],
+   [
+    "flavor",
+    "n.",
+    "風味",
+    "a better flavor"
+   ],
+   [
+    "pick",
+    "v.",
+    "採摘；挑選",
+    "pick strawberries 採草莓"
+   ]
+  ],
+  "memo": "空格是總結，答案常在下一句的例子裡。",
+  "hints": [
+   "空格後面一句提到要挑什麼樣的草莓？",
+   "red、white、yellow 屬於哪一類的字？",
+   "哪個選項能總結這些字？"
+  ]
+ },
+ {
+  "id": "orig-0023",
+  "source": {
+   "paper": "第七回",
+   "section": "克漏字",
+   "no": 40
+  },
+  "ctx": "ctx-strawberry",
+  "type": "mc",
+  "stem": "(40)",
+  "options": {
+   "A": "They are not ready for you to eat.",
+   "B": "They will cost a lot.",
+   "C": "They are too big for strawberry cakes.",
+   "D": "They don't like white."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "topics": [
+   "food"
+  ],
+  "level": 3,
+  "tr": "它們還沒準備好讓你吃（還沒成熟）。",
+  "full": "If the berries are too white or yellow, don't pick them. They are not ready for you to eat. Believe me. You won't like the taste.",
+  "steps": [
+   "前一句：如果草莓太白或太黃，就不要摘。",
+   "後一句：相信我，你不會喜歡那個味道。",
+   "空格要說明「為什麼不要摘白色或黃色的草莓」。",
+   "白、黃的草莓代表還沒熟 → 還不適合吃，所以味道不好。",
+   "They are not ready for you to eat. 正好連接前後句。"
+  ],
+  "point": {
+   "name": "句子插入題：前後都要接得上",
+   "formula": "前句（不要摘）+ 空格（原因）+ 後句（味道不好）",
+   "tip": "把選項放進空格後，從前一句讀到後一句，看是否通順。"
+  },
+  "opts": {
+   "A": "They are not ready for you to eat. 還沒熟、還不能吃：說明不摘的原因，也連接「味道不好」，正確。",
+   "B": "They will cost a lot. 它們會很貴：和顏色、味道無關。",
+   "C": "They are too big for strawberry cakes. 太大不適合做蛋糕：文章沒提到做蛋糕。",
+   "D": "They don't like white. 它們不喜歡白色：草莓沒有喜好，不合邏輯。"
+  },
+  "err": {
+   "B": "如果你選 B，可能把這題想成購物情境，但前後句都在講「熟不熟、好不好吃」。",
+   "C": "如果你選 C，文章沒有提到草莓蛋糕，選項帶入了文章沒有的資訊。",
+   "D": "如果你選 D，可能看到 white 就覺得相關，但「草莓不喜歡白色」在邏輯上說不通。"
+  },
+  "vocab": [
+   [
+    "ready",
+    "adj.",
+    "準備好的；（水果）成熟可吃的",
+    "not ready for you to eat"
+   ],
+   [
+    "berry",
+    "n.",
+    "莓果",
+    "the berries 指草莓"
+   ],
+   [
+    "believe",
+    "v.",
+    "相信",
+    "Believe me. 相信我。"
+   ]
+  ],
+  "memo": "插入句要「承上啟下」：前一句的原因、後一句的鋪陳。",
+  "hints": [
+   "前一句說不要摘什麼樣的草莓？",
+   "後一句說你不會喜歡什麼？",
+   "哪個選項能說明「為什麼」？"
+  ]
+ },
+ {
+  "id": "orig-0024",
+  "source": {
+   "paper": "第七回",
+   "section": "文法與對話",
+   "no": 26
+  },
+  "type": "mc",
+  "stem": "Everyone in my family ___ the new pet, Kitty. She's a cute cat.",
+  "options": {
+   "A": "like",
+   "B": "are like",
+   "C": "likes",
+   "D": "is like"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "g-sv-agree"
+  ],
+  "topics": [
+   "family",
+   "animals"
+  ],
+  "level": 2,
+  "tr": "我家裡的每個人都喜歡新寵物 Kitty。她是一隻可愛的貓。",
+  "full": "Everyone in my family likes the new pet, Kitty.",
+  "steps": [
+   "找主詞：Everyone in my family。",
+   "in my family 只是修飾語，真正的主詞是 Everyone。",
+   "everyone、everybody、someone 都當「單數」。",
+   "單數主詞 + 現在簡單式 → 動詞加 s → likes。",
+   "are like、is like 是「像…」的意思，不是「喜歡」。"
+  ],
+  "point": {
+   "name": "everyone 當單數",
+   "formula": "Everyone / Everybody / Someone / Nobody + V-s",
+   "tip": "雖然 everyone 指很多人，但文法上看作單數：Everyone is here."
+  },
+  "opts": {
+   "A": "like：主詞 everyone 是單數，要加 s。",
+   "B": "are like：be like 是「像…一樣」，句意錯；而且 everyone 不用 are。",
+   "C": "likes：單數主詞 + V-s，正確。",
+   "D": "is like：「每個人都像新寵物」意思不對。"
+  },
+  "err": {
+   "A": "如果你選 like，可能是因為 everyone「感覺上」是很多人。這是很自然的想法！但文法上 everyone 要當單數，所以動詞加 s。",
+   "B": "如果你選 are like，要小心：like 當動詞是「喜歡」，be like 的 like 是介系詞「像」。",
+   "D": "如果你選 is like，你已經知道 everyone 是單數，很好！但 is like 意思是「像」，這裡要的是「喜歡」→ likes。"
+  },
+  "vocab": [
+   [
+    "everyone",
+    "pron.",
+    "每個人（當單數）",
+    "Everyone in my family"
+   ],
+   [
+    "pet",
+    "n.",
+    "寵物",
+    "the new pet"
+   ],
+   [
+    "cute",
+    "adj.",
+    "可愛的",
+    "a cute cat"
+   ]
+  ],
+  "memo": "Everyone 看起來很多人，用起來是一個人：Everyone likes…",
+  "hints": [
+   "這句的主詞是哪個字？",
+   "everyone 在文法上是單數還是複數？",
+   "「喜歡」是 like，不是 be like。"
+  ]
+ },
+ {
+  "id": "orig-0025",
+  "source": {
+   "paper": "第七回",
+   "section": "字彙",
+   "no": 15
+  },
+  "type": "mc",
+  "stem": "The sun is going down. What a beautiful ___!",
+  "options": {
+   "A": "sunrise",
+   "B": "sunset",
+   "C": "pencil",
+   "D": "topic"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "nature"
+  ],
+  "level": 1,
+  "tr": "太陽正在下山。好美的夕陽啊！",
+  "full": "The sun is going down. What a beautiful sunset!",
+  "steps": [
+   "關鍵字：The sun is going down.（太陽正在下山）",
+   "太陽下山 = 日落 = sunset。",
+   "sunrise 是日出（太陽升起）。",
+   "pencil、topic 和太陽無關。",
+   "所以答案是 sunset。"
+  ],
+  "point": {
+   "name": "sunrise vs. sunset",
+   "formula": "sun + rise（升起）= 日出；sun + set（落下）= 日落",
+   "tip": "go down = set（落下）；come up = rise（升起）。"
+  },
+  "opts": {
+   "A": "sunrise 日出：太陽升起，和 going down 相反。",
+   "B": "sunset 日落：太陽下山，正確。",
+   "C": "pencil 鉛筆：和句意無關。",
+   "D": "topic 主題：和句意無關。"
+  },
+  "err": {
+   "A": "如果你選 sunrise，代表你知道答案跟太陽有關，很好！只要分清楚：rise 是升起、set 是落下，going down 是「落下」。",
+   "C": "如果你選 pencil，可能沒讀懂第一句的 The sun is going down。",
+   "D": "如果你選 topic，可能沒讀懂第一句的意思。"
+  },
+  "vocab": [
+   [
+    "sunset",
+    "n.",
+    "日落；夕陽",
+    "What a beautiful sunset!"
+   ],
+   [
+    "sunrise",
+    "n.",
+    "日出",
+    "太陽升起"
+   ],
+   [
+    "go down",
+    "phr.",
+    "（太陽）落下",
+    "The sun is going down."
+   ]
+  ],
+  "memo": "sun 下去 set（日落），sun 起來 rise（日出）。",
+  "hints": [
+   "The sun is going down 是什麼意思？",
+   "太陽下山叫什麼？",
+   "rise 是升起、set 是落下。"
+  ]
+ },
+ {
+  "id": "orig-0026",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "閱讀測驗",
+   "no": 13
+  },
+  "ctx": "ctx-toothpaste",
+  "type": "mc",
+  "stem": "What do we use to clean teeth now?",
+  "options": {
+   "A": "juice",
+   "B": "water",
+   "C": "toothpaste",
+   "D": "honey"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "health"
+  ],
+  "level": 1,
+  "tr": "我們現在用什麼來清潔牙齒？",
+  "full": "People didn't use toothpaste to clean their teeth until a hundred years ago. → 現在用 toothpaste。",
+  "steps": [
+   "題目關鍵字：now（現在）。",
+   "文章第一段：人們直到一百年前才開始用牙膏（toothpaste）。",
+   "Before that（在那之前），人們用 lemon juice（檸檬汁）或 honey（蜂蜜）。",
+   "所以「以前」用果汁或蜂蜜，「現在」用牙膏。",
+   "題目問現在 → toothpaste。"
+  ],
+  "point": {
+   "name": "細節題：分清楚「以前」和「現在」",
+   "formula": "not … until + 時間 = 直到…才…",
+   "tip": "didn't use toothpaste until a hundred years ago = 一百年前才開始用牙膏。"
+  },
+  "opts": {
+   "A": "juice 果汁：是「以前」的方法（lemon juice）。",
+   "B": "water 水：文章沒有提到。",
+   "C": "toothpaste 牙膏：一百年前開始使用，到現在都用，正確。",
+   "D": "honey 蜂蜜：也是「以前」的方法。"
+  },
+  "err": {
+   "A": "如果你選 juice，可能看到文章有 lemon juice 就選了。要注意那是 Before that（在那之前）的方法。",
+   "B": "如果你選 water，雖然生活中刷牙會用水，但閱讀題要以文章內容為準。",
+   "D": "如果你選 honey，也是把「以前的方法」當成現在的方法了。"
+  },
+  "vocab": [
+   [
+    "toothpaste",
+    "n.",
+    "牙膏",
+    "use toothpaste"
+   ],
+   [
+    "until",
+    "prep./conj.",
+    "直到",
+    "not … until 直到…才…"
+   ],
+   [
+    "honey",
+    "n.",
+    "蜂蜜",
+    "以前用來清潔牙齒"
+   ]
+  ],
+  "memo": "not … until = 直到…才開始。",
+  "hints": [
+   "題目問的是「以前」還是「現在」？",
+   "文章說人們從什麼時候開始用牙膏？",
+   "Before that 指的是哪一個時期？"
+  ]
+ },
+ {
+  "id": "orig-0027",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "閱讀測驗",
+   "no": 11
+  },
+  "ctx": "ctx-happy-city",
+  "type": "mc",
+  "stem": "Cathy just left her house. If Cathy goes along Hill Road, turns left at Third Street, and keeps going straight for two blocks to get there. Which place may Cathy want to go?",
+  "options": {
+   "A": "David's House.",
+   "B": "Meat Shop.",
+   "C": "A junior high school.",
+   "D": "Bakery."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "r-visual"
+  ],
+  "topics": [
+   "directions"
+  ],
+  "level": 3,
+  "tr": "Cathy 剛離開家。如果她沿著 Hill Road 走，在 Third Street 左轉，再直走兩個街區，她可能想去哪裡？",
+  "full": "Cathy may want to go to the Meat Shop.",
+  "steps": [
+   "先在地圖找到起點：Cathy's House 在 Hill Road 旁（最下排、第二格）。",
+   "沿著 Hill Road 往東走到 Third Street。",
+   "在 Third Street 左轉 → 往北走。",
+   "直走兩個街區：經過 Maple Road、Oak Road 那兩段，到達最上排。",
+   "Third Street 旁、最上排的店家是 Meat Shop（還有 Post Office，但不在選項中）。"
+  ],
+  "point": {
+   "name": "地圖題：一步一步畫路線",
+   "formula": "起點 → 沿著（along）→ 轉彎（turn left/right at）→ 直走（go straight for … blocks）",
+   "tip": "轉彎時想像自己「面向前進方向」：往東走時左轉 = 往北。"
+  },
+  "opts": {
+   "A": "David's House：在 First Street 附近，不在路線上。",
+   "B": "Meat Shop：沿路線走到 Third Street 北端，正確。",
+   "C": "A junior high school：在 Hill Road 東邊最遠處，不需要左轉。",
+   "D": "Bakery：在 Second Street 附近，不在 Third Street 上。"
+  },
+  "err": {
+   "A": "如果你選 David's House，可能在地圖上往西走了。從 Cathy 家要往 Third Street 的方向（東）走。",
+   "C": "如果你選 junior high school，可能一直沿著 Hill Road 走沒有轉彎，或轉彎的方向弄錯了。",
+   "D": "如果你選 Bakery，可能是在 Second Street 就轉彎了，記得題目說的是 Third Street。"
+  },
+  "vocab": [
+   [
+    "along",
+    "prep.",
+    "沿著",
+    "go along Hill Road"
+   ],
+   [
+    "turn left",
+    "phr.",
+    "左轉",
+    "turn left at Third Street"
+   ],
+   [
+    "block",
+    "n.",
+    "街區",
+    "two blocks 兩個街區"
+   ],
+   [
+    "straight",
+    "adv.",
+    "直直地",
+    "keep going straight 繼續直走"
+   ]
+  ],
+  "memo": "地圖題用手指走一遍：起點、沿著、轉彎、幾個街區。",
+  "hints": [
+   "先找到 Cathy's House 在哪裡。",
+   "沿著 Hill Road 走到 Third Street，左轉是往哪個方向？",
+   "往北走兩個街區後，旁邊有哪些店？"
+  ]
+ },
+ {
+  "id": "orig-0028",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "閱讀測驗",
+   "no": 4
+  },
+  "ctx": "ctx-molly-rex",
+  "type": "mc",
+  "stem": "(4)",
+  "options": {
+   "A": "Both of them had to stay home and rest",
+   "B": "They went to the doctor together",
+   "C": "Rex spent more money on medicine",
+   "D": "They had the same problem"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "topics": [
+   "health"
+  ],
+  "level": 3,
+  "tr": "他們有一樣的問題，但面對的方式不同。",
+  "full": "They had the same problem but they faced it differently.",
+  "steps": [
+   "前一句：Molly 和 Rex 都喉嚨痛、流鼻水。",
+   "空格後面：but they faced it differently（但他們面對的方式不同）。",
+   "but 表示前後相反：前面要說「相同」，後面才說「不同」。",
+   "it 指的是空格中提到的「問題」→ the same problem。",
+   "後文說 Molly 喝水吃維他命，Rex 打給醫生，所以不是一起去看醫生，也不是兩人都在家休息。"
+  ],
+  "point": {
+   "name": "but 前後語意相反",
+   "formula": "相同的情況 + but + 不同的處理方式",
+   "tip": "空格後面的代名詞 it 要能指回空格裡的名詞。"
+  },
+  "opts": {
+   "A": "Both of them had to stay home and rest：後文說兩人做法不同，不是一起在家休息。",
+   "B": "They went to the doctor together：只有 Rex 打電話預約醫生。",
+   "C": "Rex spent more money on medicine：文章沒有比較花多少錢。",
+   "D": "They had the same problem：和 but they faced it differently 形成對比，it 指 problem，正確。"
+  },
+  "err": {
+   "A": "如果你選 A，可能看到後文提到 rest（休息），但文章說美國人「通常不休息」，而且兩人做法不同。",
+   "B": "如果你選 B，可能看到 doctor 這個字，但只有 Rex 預約醫生，Molly 沒有。",
+   "C": "如果你選 C，文章沒有提到誰花比較多錢。"
+  },
+  "vocab": [
+   [
+    "sore throat",
+    "n.",
+    "喉嚨痛",
+    "woke up with a sore throat"
+   ],
+   [
+    "runny nose",
+    "n.",
+    "流鼻水",
+    "a runny nose"
+   ],
+   [
+    "face",
+    "v.",
+    "面對",
+    "faced it differently"
+   ],
+   [
+    "differently",
+    "adv.",
+    "不同地",
+    "面對方式不同"
+   ]
+  ],
+  "memo": "but 前面說「一樣」，後面才會說「不一樣」。",
+  "hints": [
+   "空格後面的連接詞是什麼？",
+   "but 前後的意思通常是相同還是相反？",
+   "it 指的是什麼？"
+  ]
+ },
+ {
+  "id": "orig-0029",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "閱讀測驗",
+   "no": 5
+  },
+  "ctx": "ctx-molly-rex",
+  "type": "mc",
+  "stem": "(5)",
+  "options": {
+   "A": "have a fever",
+   "B": "try their very best",
+   "C": "take time off work",
+   "D": "get busy as a bee"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "r-cloze-logic",
+   "v-collocation"
+  ],
+  "topics": [
+   "health",
+   "work"
+  ],
+  "level": 3,
+  "tr": "他們常常不會請假休息、養好身體。",
+  "full": "They often don't take time off work to rest and to get well.",
+  "steps": [
+   "前一句：像 Molly 這樣的美國人覺得「生病不應該讓自己慢下來」。",
+   "空格句：They often don't ___ to rest and to get well.",
+   "既然不想慢下來，他們就「不會請假」去休息。",
+   "take time off work = 請假、暫時不上班。",
+   "have a fever（發燒）、get busy（變忙）放進去都不合邏輯。"
+  ],
+  "point": {
+   "name": "take time off",
+   "formula": "take (time) off (work/school) + to V",
+   "tip": "take a day off 請一天假；take time off work 暫時不工作。"
+  },
+  "opts": {
+   "A": "have a fever 發燒：「他們常常不發燒來休息」不合理。",
+   "B": "try their very best 盡全力：「不盡全力去休息」意思奇怪。",
+   "C": "take time off work 請假：不請假休息，符合前一句「不想慢下來」，正確。",
+   "D": "get busy as a bee 像蜜蜂一樣忙：「不變忙來休息」不合邏輯。"
+  },
+  "err": {
+   "A": "如果你選 have a fever，可能因為文章在講生病，就選了和生病有關的詞。但要把選項放回句子檢查是否通順。",
+   "B": "如果你選 try their very best，可能想到美國人很努力工作，方向接近！但「不盡力去休息」說不通。",
+   "D": "如果你選 get busy as a bee，可能想到「不讓生病拖慢自己」，但放進 don't ___ to rest 句子會矛盾。"
+  },
+  "vocab": [
+   [
+    "take time off work",
+    "phr.",
+    "請假；暫停工作",
+    "don't take time off work"
+   ],
+   [
+    "get well",
+    "phr.",
+    "康復",
+    "to rest and to get well"
+   ],
+   [
+    "slow … down",
+    "phr.",
+    "使…慢下來",
+    "being sick should slow them down"
+   ]
+  ],
+  "memo": "take time off = 請假休息。",
+  "hints": [
+   "前一句說美國人怎麼看待生病？",
+   "空格後面的目的是 to rest（為了休息）。",
+   "想休息，通常要先做什麼？"
+  ]
+ },
+ {
+  "id": "orig-0030",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "閱讀測驗",
+   "no": 6
+  },
+  "ctx": "ctx-molly-rex",
+  "type": "mc",
+  "stem": "(6)",
+  "options": {
+   "A": "with less serious problems",
+   "B": "when they catch a bad cold",
+   "C": "taking good care of themselves",
+   "D": "with no money"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "topics": [
+   "health"
+  ],
+  "level": 3,
+  "tr": "在美國，病得很重或受傷的人會去醫院；問題比較不嚴重的人通常去診所。",
+  "full": "In the U.S., very sick or injured people go to hospitals; people with less serious problems usually go to a doctor's office.",
+  "steps": [
+   "分號（;）前後是對比：very sick or injured people → hospitals。",
+   "後半句：people ___ → a doctor's office（診所）。",
+   "前面是「很嚴重的人」，後面應該是「沒那麼嚴重的人」。",
+   "with less serious problems = 問題比較不嚴重的。",
+   "when they catch a bad cold（得了重感冒）反而是「嚴重」，不形成對比。"
+  ],
+  "point": {
+   "name": "分號前後的對比",
+   "formula": "A 類人 → A 地方；B 類人 → B 地方",
+   "tip": "very sick（很嚴重）↔ less serious（較不嚴重）。"
+  },
+  "opts": {
+   "A": "with less serious problems 問題較不嚴重的：和前面的 very sick 形成對比，正確。",
+   "B": "when they catch a bad cold 得了重感冒時：bad cold 表示嚴重，不是對比。",
+   "C": "taking good care of themselves 好好照顧自己的：和看醫生的地點沒有對比關係。",
+   "D": "with no money 沒有錢的：文章沒有提到錢的問題。"
+  },
+  "err": {
+   "B": "如果你選 B，可能想到感冒是常見小病，但 bad cold 強調「很嚴重」，就和 very sick 沒有對比了。",
+   "C": "如果你選 C，可能想到 Molly 自己吃維他命照顧自己，但這句在比較「病情輕重」和「去哪裡看病」。",
+   "D": "如果你選 D，文章沒有提到錢，不能帶入自己的推測。"
+  },
+  "vocab": [
+   [
+    "serious",
+    "adj.",
+    "嚴重的",
+    "less serious problems 較不嚴重的問題"
+   ],
+   [
+    "injured",
+    "adj.",
+    "受傷的",
+    "very sick or injured people"
+   ],
+   [
+    "doctor's office",
+    "n.",
+    "診所",
+    "go to a doctor's office"
+   ]
+  ],
+  "memo": "分號像天平：一邊很嚴重 → 醫院，一邊不嚴重 → 診所。",
+  "hints": [
+   "分號前面說誰去醫院？",
+   "後半句的人去的是診所，和醫院相比是比較嚴重還是比較輕微？",
+   "找出和 very sick 相反的描述。"
+  ]
+ },
+ {
+  "id": "orig-0031",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "文法選擇",
+   "no": 12
+  },
+  "type": "mc",
+  "stem": "___ a cute cat. ___ eyes are big and blue.",
+  "options": {
+   "A": "It's; Their",
+   "B": "Its; Their",
+   "C": "It's; It's",
+   "D": "It's; Its"
+  },
+  "answer": "D",
+  "shuffle": false,
+  "concepts": [
+   "g-possessive"
+  ],
+  "topics": [
+   "animals"
+  ],
+  "level": 2,
+  "tr": "牠是一隻可愛的貓。牠的眼睛又大又藍。",
+  "full": "It's a cute cat. Its eyes are big and blue.",
+  "steps": [
+   "第一格：後面是 a cute cat（名詞），需要「主詞 + be 動詞」→ It's = It is。",
+   "第二格：___ eyes，需要「所有格」表示「牠的眼睛」。",
+   "it 的所有格是 its（沒有一撇）。",
+   "It's 一定等於 It is 或 It has，不是所有格。",
+   "eyes 是複數，但「擁有者」是一隻貓（單數），所以不用 Their。"
+  ],
+  "point": {
+   "name": "its vs. it's",
+   "formula": "it's = it is / it has；its = 它的（所有格）",
+   "tip": "所有格代名詞都沒有一撇：his、her、its、their。"
+  },
+  "opts": {
+   "A": "It's; Their：Their 是「他們的」，但擁有者只有一隻貓。",
+   "B": "Its; Their：第一格要 It is，不能用所有格 Its。",
+   "C": "It's; It's：第二格 It is eyes 不成立。",
+   "D": "It's; Its：It is a cute cat. Its eyes…，正確。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是看到 eyes 是複數就用 Their。要注意：所有格看的是「擁有者」，不是被擁有的東西。一隻貓 → its。",
+   "B": "如果你選 B，可能把 its 和 it's 位置弄反了。可以把 it's 展開成 it is 檢查看看。",
+   "C": "如果你選 C，第二格展開會變成 It is eyes are…，句子不成立。"
+  },
+  "vocab": [
+   [
+    "its",
+    "det.",
+    "它的；牠的",
+    "Its eyes 牠的眼睛"
+   ],
+   [
+    "it's",
+    "contr.",
+    "= it is / it has",
+    "It's a cute cat."
+   ],
+   [
+    "blue",
+    "adj.",
+    "藍色的",
+    "big and blue"
+   ]
+  ],
+  "memo": "it's 展開是 it is；所有格 its 沒有一撇。",
+  "hints": [
+   "第一格後面接的是名詞，需要主詞和 be 動詞嗎？",
+   "第二格是「牠的眼睛」，需要所有格。",
+   "把 it's 展開成 it is，放進第二格看看通不通。"
+  ]
+ },
+ {
+  "id": "orig-0032",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "閱讀試題：單題",
+   "no": 1
+  },
+  "type": "mc",
+  "stem": "Look at the picture. What time is it now?\n(Picture: a clock. The long hand points to 3. The short hand is just past 2.)",
+  "options": {
+   "A": "Ten past three.",
+   "B": "Quarter past two.",
+   "C": "Two fifty.",
+   "D": "Quarter before two."
+  },
+  "answer": "B",
+  "shuffle": false,
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "topics": [
+   "time"
+  ],
+  "level": 2,
+  "tr": "看圖。現在幾點？（圖：時鐘的長針指向 3，短針剛過 2。）",
+  "full": "It's quarter past two. (2:15)",
+  "steps": [
+   "先看短針（時針）：剛過 2 → 現在是兩點多。",
+   "再看長針（分針）：指向 3 → 15 分。",
+   "所以時間是 2:15。",
+   "15 分鐘 = a quarter（四分之一小時）；past = 過了。",
+   "quarter past two = 兩點過十五分。"
+  ],
+  "point": {
+   "name": "英文報時：past / to",
+   "formula": "分鐘 + past + 小時（過了幾分）；分鐘 + to/before + 小時（差幾分）",
+   "tip": "quarter = 15 分鐘；half = 30 分鐘。2:15 = quarter past two；1:45 = quarter to/before two。"
+  },
+  "opts": {
+   "A": "Ten past three（3:10）：把長針、短針看反了。",
+   "B": "Quarter past two（2:15）：短針過 2、長針指 3，正確。",
+   "C": "Two fifty（2:50）：長針要指 10 才是 50 分。",
+   "D": "Quarter before two（1:45）：還沒到兩點，但短針已經過 2。"
+  },
+  "err": {
+   "A": "如果你選 Ten past three，可能把長針（分針）看成時針。記得：短針看「幾點」，長針看「幾分」。",
+   "C": "如果你選 Two fifty，可能看出是兩點多，很好！但長針指 3 是 15 分，不是 50 分。",
+   "D": "如果你選 Quarter before two，代表你會用 quarter 報時，只是要分清楚 past（過了）和 before/to（還差）。"
+  },
+  "vocab": [
+   [
+    "quarter",
+    "n.",
+    "四分之一；一刻鐘（15 分鐘）",
+    "quarter past two"
+   ],
+   [
+    "past",
+    "prep.",
+    "超過（時間）",
+    "ten past three 三點十分"
+   ],
+   [
+    "before",
+    "prep.",
+    "在…之前",
+    "quarter before two 差一刻兩點"
+   ]
+  ],
+  "memo": "短針幾點、長針幾分；15 分是 quarter。",
+  "hints": [
+   "先看短針，現在是幾點多？",
+   "長針指向 3，代表幾分？",
+   "15 分鐘的英文說法是什麼？"
+  ]
+ },
+ {
+  "id": "orig-0033",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "字彙選擇",
+   "no": 15
+  },
+  "type": "mc",
+  "stem": "We live in ___ with our neighbors. We never have a fight against each other.",
+  "options": {
+   "A": "place",
+   "B": "point",
+   "C": "prince",
+   "D": "peace"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "v-collocation"
+  ],
+  "topics": [
+   "family",
+   "values"
+  ],
+  "level": 2,
+  "tr": "我們和鄰居和平相處。我們從來不吵架。",
+  "full": "We live in peace with our neighbors.",
+  "steps": [
+   "關鍵線索：We never have a fight against each other.（我們從不吵架）",
+   "從不吵架 → 和平相處。",
+   "固定搭配：live in peace with + 人 = 與…和平相處。",
+   "place、point、prince 和 peace 拼字很像，但意思不合。",
+   "所以答案是 peace。"
+  ],
+  "point": {
+   "name": "live in peace with",
+   "formula": "live in peace with + 人",
+   "tip": "peace（和平）和 piece（一片）發音相同，拼字不同。"
+  },
+  "opts": {
+   "A": "place 地方：live in place 不是這個意思。",
+   "B": "point 點：live in point 不成立。",
+   "C": "prince 王子：和句意無關。",
+   "D": "peace 和平：live in peace with 與…和平相處，正確。"
+  },
+  "err": {
+   "A": "如果你選 place，可能是因為 live in 後面常接地點（live in Taipei），這個連結很合理！但這裡後面有 with our neighbors 和「從不吵架」，要表達的是「和平」。",
+   "B": "如果你選 point，可能是被 p 開頭的形近字干擾。",
+   "C": "如果你選 prince，可能是被拼字相似的字干擾，prince 是王子。"
+  },
+  "vocab": [
+   [
+    "peace",
+    "n.",
+    "和平",
+    "live in peace 和平相處"
+   ],
+   [
+    "neighbor",
+    "n.",
+    "鄰居",
+    "our neighbors"
+   ],
+   [
+    "fight",
+    "n.",
+    "打架；吵架",
+    "have a fight"
+   ]
+  ],
+  "memo": "never fight → live in peace。",
+  "hints": [
+   "第二句說他們和鄰居怎麼樣？",
+   "從不吵架的關係是什麼樣的關係？",
+   "live in ___ with 是一個固定搭配。"
+  ]
+ },
+ {
+  "id": "orig-0034",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 2
+  },
+  "type": "mc",
+  "stem": "John always starts working on his projects first thing in the morning because he believes that \"the early bird catches the ___.\" He knows getting a head start gives him an advantage.",
+  "options": {
+   "A": "insect",
+   "B": "spider",
+   "C": "grasshopper",
+   "D": "worm"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "v-collocation"
+  ],
+  "topics": [
+   "values"
+  ],
+  "level": 2,
+  "tr": "John 總是一早就開始做他的專案，因為他相信「早起的鳥兒有蟲吃」。他知道搶先開始能帶給他優勢。",
+  "full": "The early bird catches the worm.",
+  "steps": [
+   "引號中的句子是一句英文諺語。",
+   "The early bird catches the worm. = 早起的鳥兒有蟲吃。",
+   "後一句 getting a head start gives him an advantage（搶先開始帶來優勢）也在說明這句諺語。",
+   "諺語是固定說法，不能隨意換字。",
+   "雖然 insect、spider、grasshopper 也可能被鳥吃，但諺語固定用 worm。"
+  ],
+  "point": {
+   "name": "英文諺語",
+   "formula": "The early bird catches the worm.",
+   "tip": "諺語的字是固定的，要整句記下來。"
+  },
+  "opts": {
+   "A": "insect 昆蟲：意思接近，但不是諺語的固定用字。",
+   "B": "spider 蜘蛛：不是諺語的固定用字。",
+   "C": "grasshopper 蚱蜢：不是諺語的固定用字。",
+   "D": "worm 蟲（蠕蟲）：諺語的固定用字，正確。"
+  },
+  "err": {
+   "A": "如果你選 insect，代表你理解了這句話的意思（鳥吃蟲），很好！只是諺語有固定說法，要記住是 worm。",
+   "B": "如果你選 spider，可能是從「鳥會吃的東西」去推，但諺語的字是固定的。",
+   "C": "如果你選 grasshopper，也是從意思去推，建議把整句諺語背下來。"
+  },
+  "vocab": [
+   [
+    "early bird",
+    "n.",
+    "早起的鳥；早起的人",
+    "the early bird"
+   ],
+   [
+    "worm",
+    "n.",
+    "蟲（蚯蚓類）",
+    "catches the worm"
+   ],
+   [
+    "head start",
+    "n.",
+    "搶先起步的優勢",
+    "getting a head start"
+   ],
+   [
+    "advantage",
+    "n.",
+    "優勢",
+    "gives him an advantage"
+   ]
+  ],
+  "memo": "The early bird catches the worm. 早起的鳥兒有蟲吃。",
+  "hints": [
+   "引號中的句子是一句諺語。",
+   "中文有一句意思相同的諺語：早起的鳥兒有＿吃。",
+   "諺語中的字是固定的。"
+  ]
+ },
+ {
+  "id": "orig-0035",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 4
+  },
+  "type": "mc",
+  "stem": "Lily: I can't ___ with all the noise in the classroom.\nVictor: Maybe you should try studying in the library.",
+  "options": {
+   "A": "celebrate",
+   "B": "concentrate",
+   "C": "decorate",
+   "D": "enjoy"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "school"
+  ],
+  "level": 3,
+  "tr": "Lily：教室裡這麼吵，我沒辦法專心。Victor：也許你可以試試在圖書館讀書。",
+  "full": "I can't concentrate with all the noise in the classroom.",
+  "steps": [
+   "關鍵線索：with all the noise（有這麼多噪音）。",
+   "Victor 的建議：去圖書館讀書（圖書館很安靜）。",
+   "太吵會讓人無法「專心」→ concentrate。",
+   "celebrate、decorate 和 concentrate 字尾都是 -ate，但意思不同。",
+   "enjoy 是及物動詞，後面通常要接受詞，can't enjoy with… 不自然。"
+  ],
+  "point": {
+   "name": "-ate 結尾的形近動詞",
+   "formula": "concentrate 專心；celebrate 慶祝；decorate 裝飾",
+   "tip": "concentrate on + 事情 = 專心於…"
+  },
+  "opts": {
+   "A": "celebrate 慶祝：吵鬧不會讓人「不能慶祝」。",
+   "B": "concentrate 專心：噪音讓人無法專心，正確。",
+   "C": "decorate 裝飾：和噪音無關。",
+   "D": "enjoy 享受：enjoy 後面要接受詞（enjoy the music），而且和建議「去圖書館讀書」接不上。"
+  },
+  "err": {
+   "A": "如果你選 celebrate，可能是被 -ate 結尾的形近字干擾。",
+   "C": "如果你選 decorate，可能也是被形近字干擾，decorate 是「裝飾」。",
+   "D": "如果你選 enjoy，可能想到「太吵無法享受」，但 Victor 建議的是「去圖書館讀書」，可見 Lily 是想要專心讀書。"
+  },
+  "vocab": [
+   [
+    "concentrate",
+    "v.",
+    "專心",
+    "can't concentrate 無法專心"
+   ],
+   [
+    "noise",
+    "n.",
+    "噪音",
+    "all the noise"
+   ],
+   [
+    "library",
+    "n.",
+    "圖書館",
+    "studying in the library"
+   ]
+  ],
+  "memo": "太吵 → can't concentrate；想專心 → 去圖書館。",
+  "hints": [
+   "Lily 遇到什麼問題？",
+   "Victor 建議她去哪裡讀書？為什麼？",
+   "太吵的時候，我們沒辦法做什麼？"
+  ]
+ },
+ {
+  "id": "orig-0036",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 5
+  },
+  "type": "mc",
+  "stem": "When foreign friends come to Taiwan for the first time, it's common for us to take them to visit Taipei 101, the ___ building in Taiwan.",
+  "options": {
+   "A": "highest",
+   "B": "tallest",
+   "C": "lowest",
+   "D": "shortest"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "g-superlative"
+  ],
+  "topics": [
+   "travel",
+   "Taiwan"
+  ],
+  "level": 3,
+  "tr": "外國朋友第一次來臺灣時，我們常帶他們去參觀臺灣最高的建築——臺北 101。",
+  "full": "Taipei 101, the tallest building in Taiwan.",
+  "steps": [
+   "the ___ building in Taiwan → 「在臺灣最…的建築」→ 最高級。",
+   "臺北 101 很高，先刪掉 lowest、shortest。",
+   "tall 和 high 都有「高」的意思，要分辨用法。",
+   "描述「建築物、人、樹」這類從地面往上長的東西，英文習慣用 tall → the tallest building。",
+   "high 常用來描述「離地面的高度」或山：a high mountain、high in the sky。"
+  ],
+  "point": {
+   "name": "tall vs. high",
+   "formula": "tall：人、建築、樹（又高又細、從底部量起）；high：山、牆、天花板、位置高",
+   "tip": "the tallest building（最高的大樓）、the highest mountain（最高的山）。"
+  },
+  "opts": {
+   "A": "highest：high 可以描述高度，但建築物「本身的高度」更常用 tall；考題的最佳答案是 tallest。",
+   "B": "tallest：描述大樓最常用 tall，正確。",
+   "C": "lowest：臺北 101 不是最低的。",
+   "D": "shortest：臺北 101 不是最矮的。"
+  },
+  "err": {
+   "A": "如果你選 highest，代表你知道要用最高級，而且抓到「高」的意思，這已經對了一大半！只差 tall 和 high 的搭配：大樓、人用 tall，山用 high。",
+   "C": "如果你選 lowest，可能不確定 101 的特色，101 以「高」聞名。",
+   "D": "如果你選 shortest，可能把 short（矮的）和 tall 搞混了。"
+  },
+  "vocab": [
+   [
+    "tall",
+    "adj.",
+    "高的（人、建築）",
+    "the tallest building"
+   ],
+   [
+    "foreign",
+    "adj.",
+    "外國的",
+    "foreign friends"
+   ],
+   [
+    "common",
+    "adj.",
+    "常見的",
+    "it's common for us to…"
+   ],
+   [
+    "building",
+    "n.",
+    "建築物",
+    "Taipei 101 is a building."
+   ]
+  ],
+  "memo": "高樓用 tall，高山用 high。",
+  "hints": [
+   "the ___ building in Taiwan 要用比較級還是最高級？",
+   "臺北 101 是高還是矮？",
+   "描述大樓的高度，英文習慣用 tall 還是 high？"
+  ]
+ },
+ {
+  "id": "orig-0037",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 9
+  },
+  "type": "mc",
+  "stem": "Abby: Sarah doesn't have good sleeping ___. She stays up late every night.\nBrian: No wonder she feels tired in the morning.",
+  "options": {
+   "A": "habits",
+   "B": "friends",
+   "C": "skills",
+   "D": "hobbies"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "v-collocation"
+  ],
+  "topics": [
+   "health",
+   "daily-life"
+  ],
+  "level": 3,
+  "tr": "Abby：Sarah 的睡眠習慣不好，她每天晚上都熬夜。Brian：難怪她早上覺得很累。",
+  "full": "Sarah doesn't have good sleeping habits.",
+  "steps": [
+   "關鍵線索：She stays up late every night.（每天熬夜）",
+   "every night 表示「每天都這樣做」→ 習慣。",
+   "sleeping habits = 睡眠習慣。",
+   "skills 是「技能」，hobbies 是「嗜好」，都不能描述熬夜這件事。",
+   "所以答案是 habits。"
+  ],
+  "point": {
+   "name": "habit 習慣",
+   "formula": "good / bad + 名詞 habits（sleeping habits、eating habits）",
+   "tip": "habit 是「經常、重複做的事」；hobby 是「喜歡在空閒時做的事」。"
+  },
+  "opts": {
+   "A": "habits 習慣：每天熬夜 = 不好的睡眠習慣，正確。",
+   "B": "friends 朋友：sleeping friends 意思不合。",
+   "C": "skills 技能：睡覺不是一種技能。",
+   "D": "hobbies 嗜好：熬夜不是嗜好，而且 sleeping hobbies 不自然。"
+  },
+  "err": {
+   "B": "如果你選 friends，可能沒有連結到後一句的「每天熬夜」。",
+   "C": "如果你選 skills，可能覺得「睡得好」是一種能力，但英文描述作息時用 habits。",
+   "D": "如果你選 hobbies，habit 和 hobby 長得很像，要分清楚：habit 習慣、hobby 嗜好。"
+  },
+  "vocab": [
+   [
+    "habit",
+    "n.",
+    "習慣",
+    "sleeping habits 睡眠習慣"
+   ],
+   [
+    "stay up late",
+    "phr.",
+    "熬夜",
+    "She stays up late every night."
+   ],
+   [
+    "no wonder",
+    "phr.",
+    "難怪",
+    "No wonder she feels tired."
+   ],
+   [
+    "tired",
+    "adj.",
+    "疲累的",
+    "feels tired in the morning"
+   ]
+  ],
+  "memo": "每天都做 → habit；有空喜歡做 → hobby。",
+  "hints": [
+   "Sarah 每天晚上都做什麼？",
+   "「每天都這樣做」的行為叫做什麼？",
+   "小心 habit 和 hobby。"
+  ]
+ },
+ {
+  "id": "orig-0038",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 12
+  },
+  "type": "mc",
+  "stem": "To say is one thing, and to do is ___. Henry always talks about doing something, but he never actually takes the steps to make it happen.",
+  "options": {
+   "A": "others",
+   "B": "other",
+   "C": "another",
+   "D": "the other"
+  },
+  "answer": "C",
+  "shuffle": false,
+  "concepts": [
+   "g-other"
+  ],
+  "topics": [
+   "values"
+  ],
+  "level": 4,
+  "tr": "說是一回事，做又是另一回事。Henry 總是說要做某件事，卻從來沒有真正採取行動去實現。",
+  "full": "To say is one thing, and to do is another.",
+  "steps": [
+   "前半句用 one thing（一件事），後半句要接「另一件事」。",
+   "固定句型：A is one thing, and B is another. = A 是一回事，B 又是另一回事。",
+   "another = another thing（另一個，單數，不限定）。",
+   "the other 用在「只有兩個」時指剩下那一個；這個句型習慣用 another。",
+   "others 是複數、other 不能單獨當名詞用。"
+  ],
+  "point": {
+   "name": "one … another",
+   "formula": "A is one thing, and B is another.",
+   "tip": "another 後面可省略名詞（another thing）；other 當形容詞要接名詞（other things）。"
+  },
+  "opts": {
+   "A": "others：是複數「其他的人或東西」，和 one thing（單數）不對應。",
+   "B": "other：不能單獨當名詞使用，要說 other things。",
+   "C": "another：固定句型 one thing … another，正確。",
+   "D": "the other：用在範圍固定為兩個時；此句型的慣用答案是 another。"
+  },
+  "err": {
+   "A": "如果你選 others，可能想到「其他的」，但 others 是複數，前面是 one thing（單數）。",
+   "B": "如果你選 other，要記得 other 通常要接名詞，不單獨使用。",
+   "D": "如果你選 the other，代表你懂「一個…另一個」的概念，很好！the other 是用在「兩個中的另一個」（例如兩隻手）。這句是固定說法 one thing … another，表示「另外一回事」。"
+  },
+  "vocab": [
+   [
+    "another",
+    "pron.",
+    "另一個",
+    "to do is another"
+   ],
+   [
+    "actually",
+    "adv.",
+    "實際上；真正地",
+    "never actually takes the steps"
+   ],
+   [
+    "take steps",
+    "phr.",
+    "採取行動",
+    "takes the steps to make it happen"
+   ],
+   [
+    "happen",
+    "v.",
+    "發生",
+    "make it happen 讓它實現"
+   ]
+  ],
+  "memo": "說是一回事（one thing），做是另一回事（another）。",
+  "hints": [
+   "前半句出現了 one thing。",
+   "後面要說「另一件事」，而且是單數。",
+   "這是一個固定句型：A is one thing, and B is ___."
+  ]
+ },
+ {
+  "id": "orig-0039",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 13
+  },
+  "type": "mc",
+  "stem": "Beverly eats lots of snacks ___ meals. That's why she is often too full to eat anything at mealtimes.",
+  "options": {
+   "A": "between",
+   "B": "after",
+   "C": "from",
+   "D": "during"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "g-preposition"
+  ],
+  "topics": [
+   "food",
+   "health"
+  ],
+  "level": 3,
+  "tr": "Beverly 在兩餐之間吃很多零食。這就是為什麼她吃飯時間常常太飽而吃不下任何東西。",
+  "full": "Beverly eats lots of snacks between meals.",
+  "steps": [
+   "第二句說明結果：到了用餐時間太飽，吃不下。",
+   "所以她吃零食的時間一定在「用餐之前、兩餐之間」。",
+   "between meals = 在兩餐之間（meals 是複數）。",
+   "during meals 是「在用餐時」，那她吃零食時就已經在吃飯了，不會「到用餐時間才吃不下」。",
+   "after meals 是「飯後」，不會影響正餐。"
+  ],
+  "point": {
+   "name": "between 在兩者之間",
+   "formula": "between + 複數名詞 / between A and B",
+   "tip": "between meals 兩餐之間；between classes 下課時間。"
+  },
+  "opts": {
+   "A": "between：在兩餐之間吃零食，所以正餐吃不下，正確。",
+   "B": "after：飯後吃零食不會讓她正餐吃不下。",
+   "C": "from：from meals 不成立，from 通常要搭配 to（from … to …）。",
+   "D": "during：用餐時吃零食，和「到用餐時吃不下」邏輯不合。"
+  },
+  "err": {
+   "B": "如果你選 after，可能沒有連結到第二句的結果：吃零食讓她「吃飯時間」吃不下。",
+   "C": "如果你選 from，要注意 from 通常要和 to 一起表示範圍。",
+   "D": "如果你選 during，可能想到「吃飯時也吃零食」，但這樣就不會是「到吃飯時太飽」了。要把前後句的時間順序想清楚。"
+  },
+  "vocab": [
+   [
+    "snack",
+    "n.",
+    "零食；點心",
+    "lots of snacks"
+   ],
+   [
+    "meal",
+    "n.",
+    "一餐",
+    "between meals 兩餐之間"
+   ],
+   [
+    "mealtime",
+    "n.",
+    "用餐時間",
+    "at mealtimes"
+   ],
+   [
+    "full",
+    "adj.",
+    "飽的",
+    "too full to eat 太飽而吃不下"
+   ]
+  ],
+  "memo": "零食吃在 between meals，正餐就吃不下。",
+  "hints": [
+   "第二句說了什麼結果？",
+   "她是在什麼時候吃零食，才會讓正餐吃不下？",
+   "meals 是複數，哪個介系詞可以表示「兩者之間」？"
+  ]
+ },
+ {
+  "id": "orig-0040",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 15
+  },
+  "type": "mc",
+  "stem": "Alice: Is our new teacher from Australia?\nBianca: ___",
+  "options": {
+   "A": "Yes, she is. She's from the USA.",
+   "B": "Yes, she is. She is come from Australia.",
+   "C": "No, she's not. She's from the USA.",
+   "D": "No, we're not. We're from Taiwan."
+  },
+  "answer": "C",
+  "shuffle": false,
+  "concepts": [
+   "g-response"
+  ],
+  "topics": [
+   "school",
+   "countries"
+  ],
+  "level": 2,
+  "tr": "Alice：我們的新老師是從澳洲來的嗎？Bianca：不，她不是。她來自美國。",
+  "full": "No, she's not. She's from the USA.",
+  "steps": [
+   "問句用 Is our new teacher…？主詞是 our new teacher（她）。",
+   "回答要用 she 和 is：Yes, she is. / No, she's not.",
+   "檢查前後是否一致：A 說 Yes 卻說來自美國，自相矛盾。",
+   "B 的 She is come 文法錯誤（be 動詞和 come 不能放在一起）。",
+   "D 回答的是 we（我們），主詞不對。所以答案是 C。"
+  ],
+  "point": {
+   "name": "Yes/No 簡答與前後一致",
+   "formula": "Is + 主詞…? → Yes, 代名詞 + is. / No, 代名詞 + isn't (is not).",
+   "tip": "簡答的主詞要換成代名詞，而且後面的補充說明要和 Yes/No 一致。"
+  },
+  "opts": {
+   "A": "Yes, she is. She's from the USA.：說「是」卻又說來自美國，前後矛盾。",
+   "B": "Yes, she is. She is come from Australia.：She is come 文法錯誤，應為 She comes from Australia. 或 She is from Australia.",
+   "C": "No, she's not. She's from the USA.：否定回答並補充正確資訊，正確。",
+   "D": "No, we're not. We're from Taiwan.：問的是老師，不是「我們」。"
+  },
+  "err": {
+   "A": "如果你選 A，可能只看了 Yes, she is. 的文法正確，沒有檢查後面那句是否矛盾。",
+   "B": "如果你選 B，代表你注意到 Yes 和 Australia 一致，很好！但 She is come 文法錯誤：be 動詞（is）和一般動詞（come）不能直接放在一起。",
+   "D": "如果你選 D，可能沒有注意到問句的主詞是 our new teacher（她），不是我們。"
+  },
+  "vocab": [
+   [
+    "Australia",
+    "n.",
+    "澳洲",
+    "from Australia"
+   ],
+   [
+    "be from",
+    "phr.",
+    "來自",
+    "She's from the USA."
+   ],
+   [
+    "come from",
+    "phr.",
+    "來自",
+    "She comes from Australia."
+   ]
+  ],
+  "memo": "be from = come from，但不能說 be come from。",
+  "hints": [
+   "問句的主詞是誰？",
+   "Yes/No 和後面的補充說明有沒有互相矛盾？",
+   "be 動詞和 come 可以放在一起嗎？"
+  ]
+ },
+ {
+  "id": "orig-0041",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 16
+  },
+  "type": "mc",
+  "stem": "We should wait here ___ the rain stops. It's too dangerous to leave now.",
+  "options": {
+   "A": "until",
+   "B": "after",
+   "C": "before",
+   "D": "during"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "g-conjunction"
+  ],
+  "topics": [
+   "weather"
+  ],
+  "level": 3,
+  "tr": "我們應該在這裡等到雨停。現在離開太危險了。",
+  "full": "We should wait here until the rain stops.",
+  "steps": [
+   "動詞是 wait（等待）——等待是一段持續的動作。",
+   "持續到什麼時候？到雨停為止 → until（直到）。",
+   "wait until… = 一直等到…。",
+   "after 是「在…之後」：「雨停之後在這裡等」不合理。",
+   "during 是介系詞，後面要接名詞，不能接句子 the rain stops。"
+  ],
+  "point": {
+   "name": "until 直到",
+   "formula": "持續性動作 + until + 子句/時間",
+   "tip": "wait until、stay until、keep … until。注意 until 子句用現在式表示未來：until the rain stops。"
+  },
+  "opts": {
+   "A": "until：一直等到雨停，正確。",
+   "B": "after：雨停之後才在這裡等，不合理。",
+   "C": "before：在雨停之前等，但「等」的終點不清楚，也和「現在離開太危險」不太接。",
+   "D": "during：是介系詞，不能接子句；during the rain 才行。"
+  },
+  "err": {
+   "B": "如果你選 after，可能想到「雨停之後再走」，這個想法完全正確！只是句子的動詞是 wait（等），要說「等到雨停」，所以用 until。",
+   "C": "如果你選 before，要再想想 wait 的終點是什麼時候。",
+   "D": "如果你選 during，要記得 during 是介系詞，後面接名詞（during the rain），不能接句子。"
+  },
+  "vocab": [
+   [
+    "until",
+    "conj.",
+    "直到",
+    "wait here until the rain stops"
+   ],
+   [
+    "dangerous",
+    "adj.",
+    "危險的",
+    "It's too dangerous."
+   ],
+   [
+    "leave",
+    "v.",
+    "離開",
+    "to leave now"
+   ]
+  ],
+  "memo": "wait until = 一直等到。",
+  "hints": [
+   "句子的主要動作是什麼？",
+   "等待要持續到什麼時候？",
+   "哪個字表示「直到」？"
+  ]
+ },
+ {
+  "id": "orig-0042",
+  "source": {
+   "paper": "第五回",
+   "section": "單選題",
+   "no": 20
+  },
+  "type": "mc",
+  "stem": "Jane: Is your room clean?\nPeter: Of course. I clean it ___.",
+  "options": {
+   "A": "once weeks",
+   "B": "every three week",
+   "C": "three time a week",
+   "D": "every two weeks"
+  },
+  "answer": "D",
+  "shuffle": false,
+  "concepts": [
+   "g-adverb"
+  ],
+  "topics": [
+   "home"
+  ],
+  "level": 3,
+  "tr": "Jane：你的房間乾淨嗎？Peter：當然，我每兩週打掃一次。",
+  "full": "I clean it every two weeks.",
+  "steps": [
+   "這題考「頻率」的正確寫法，四個選項只有一個完全正確。",
+   "every + 數字 + 複數名詞：every two weeks（每兩週）。",
+   "B every three week：three 後面要用複數 weeks。",
+   "A once weeks：應為 once a week（一週一次）。",
+   "C three time a week：次數的 time 要用複數 times → three times a week。"
+  ],
+  "point": {
+   "name": "頻率的寫法",
+   "formula": "once / twice / three times + a + 時間單位；every + 數字 + 複數名詞",
+   "tip": "once a week 一週一次；twice a month 一個月兩次；every two days 每兩天。"
+  },
+  "opts": {
+   "A": "once weeks：應為 once a week。",
+   "B": "every three week：應為 every three weeks。",
+   "C": "three time a week：應為 three times a week。",
+   "D": "every two weeks：每兩週，寫法正確。"
+  },
+  "err": {
+   "A": "如果你選 A，要記得「一週一次」是 once a week，後面是 a + 單數。",
+   "B": "如果你選 B，代表你知道 every 可以接數字表示頻率，很好！只是數字大於 1 時，後面的名詞要用複數：every three weeks。",
+   "C": "如果你選 C，意思是對的（一週三次）！只差 time 要加 s：three times a week。"
+  },
+  "vocab": [
+   [
+    "once",
+    "adv.",
+    "一次",
+    "once a week"
+   ],
+   [
+    "every",
+    "det.",
+    "每",
+    "every two weeks 每兩週"
+   ],
+   [
+    "of course",
+    "phr.",
+    "當然",
+    "Of course."
+   ]
+  ],
+  "memo": "three times a week；every two weeks — 數字後面記得加 s。",
+  "hints": [
+   "這題要找出唯一寫法完全正確的頻率說法。",
+   "「次數」的 time 超過一次要怎麼寫？",
+   "every + 數字 + 單數還是複數？"
+  ]
+ }
+]

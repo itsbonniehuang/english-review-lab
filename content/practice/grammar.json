@@ -1,0 +1,5826 @@
+[
+ {
+  "id": "prac-g-be-do-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-be-do"
+  ],
+  "level": 1,
+  "stem": "___ your sister afraid of spiders?",
+  "options": {
+   "A": "Does",
+   "B": "Is",
+   "C": "Do",
+   "D": "Are"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "你的姊姊（妹妹）害怕蜘蛛嗎？",
+  "full": "Is your sister afraid of spiders?",
+  "steps": [
+   "① 先觀察主詞 your sister 和後面的 afraid of spiders。",
+   "② 關鍵字是 afraid，意思是「害怕的」，屬於形容詞。",
+   "③ 本題在測 be 動詞與助動詞 do 的使用時機。",
+   "④ afraid 是形容詞，需要搭配 be 動詞；your sister 是第三人稱單數，因此使用 Is。",
+   "⑤ Does 和 Do 用於含有一般動詞的問句；Are 不適合搭配單數主詞 your sister。"
+  ],
+  "point": {
+   "name": "be 動詞與形容詞",
+   "formula": "Am / Is / Are + 主詞 + 形容詞 ...?",
+   "tip": "描述人的狀態或感受時，形容詞前通常需要 be 動詞。"
+  },
+  "opts": {
+   "A": "Does：助動詞，後面需要搭配原形的一般動詞，但 afraid 是形容詞。",
+   "B": "Is：正確，單數主詞 your sister 搭配形容詞 afraid 時使用 Is。",
+   "C": "Do：不適合形容詞問句，也不符合第三人稱單數主詞。",
+   "D": "Are：是 be 動詞，但不符合本題的單數主詞。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為注意到 sister 是第三人稱單數，但還需要確認後面是不是一般動詞。",
+   "C": "如果你選 C，可能是因為習慣用 Do 開頭形成問句，可以再觀察 afraid 的詞性。",
+   "D": "如果你選 D，可能是因為已經知道這裡需要 be 動詞，只需要再確認主詞的單複數。"
+  },
+  "vocab": [
+   [
+    "afraid",
+    "adj.",
+    "害怕的",
+    "be afraid of 表示害怕某人或某物"
+   ],
+   [
+    "spider",
+    "n.",
+    "蜘蛛",
+    "spiders 是複數形式"
+   ],
+   [
+    "sister",
+    "n.",
+    "姊姊；妹妹",
+    "your sister 是第三人稱單數主詞"
+   ]
+  ],
+  "memo": "形容詞不是一般動詞，描述狀態時要使用適當的 be 動詞。",
+  "hints": [
+   "先看看 afraid 是動詞還是形容詞。",
+   "形容詞前面通常需要哪一類動詞？",
+   "your sister 可以用 she 代替，想想 she 搭配哪一個 be 動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-be-do-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-be-do"
+  ],
+  "level": 2,
+  "stem": "A: ___ your classmates bring their own lunch to school yesterday?\nB: Yes, they did.",
+  "options": {
+   "A": "Were",
+   "B": "Does",
+   "C": "Are",
+   "D": "Did"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "A：你的同學昨天有自己帶午餐到學校嗎？\nB：有，他們有。",
+  "full": "A: Did your classmates bring their own lunch to school yesterday?\nB: Yes, they did.",
+  "steps": [
+   "① 先觀察問句中的動詞 bring 和主詞 your classmates。",
+   "② 關鍵字 yesterday 表示昨天，回答中的 did 也是重要線索。",
+   "③ 本題在測過去簡單式的一般動詞問句。",
+   "④ bring 是一般動詞，且動作發生在過去，因此使用助動詞 Did，後面的 bring 保持原形。",
+   "⑤ Were 和 Are 不適用於本題的一般動詞問句；Does 則是現在簡單式的助動詞。"
+  ],
+  "point": {
+   "name": "過去簡單式的一般動詞問句",
+   "formula": "Did + 主詞 + 原形動詞 ...?",
+   "tip": "Did 已經表示過去，後面的一般動詞不需要再變成過去式。"
+  },
+  "opts": {
+   "A": "Were：雖然是過去式，但不能直接用來形成 bring 的過去簡單式問句。",
+   "B": "Does：用於現在簡單式的第三人稱單數問句。",
+   "C": "Are：是現在式 be 動詞，不符合本題的時態與句型。",
+   "D": "Did：正確，符合 yesterday 和一般動詞 bring 的使用規則。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為注意到過去時間與複數主詞，但還需要區分 be 動詞和一般動詞。",
+   "B": "如果你選 B，可能是因為知道一般動詞問句需要助動詞，但忽略了 yesterday。",
+   "C": "如果你選 C，可能是因為注意到 classmates 是複數，但還需要確認句子的動詞與時態。"
+  },
+  "vocab": [
+   [
+    "classmate",
+    "n.",
+    "同班同學",
+    "classmates 表示多位同班同學"
+   ],
+   [
+    "bring",
+    "v.",
+    "帶來；攜帶",
+    "bring lunch to school 表示帶午餐到學校"
+   ],
+   [
+    "own",
+    "adj.",
+    "自己的",
+    "their own lunch 表示他們自己的午餐"
+   ]
+  ],
+  "memo": "過去發生的一般動詞動作，問句使用 Did 加原形動詞。",
+  "hints": [
+   "找出句子中表示時間的單字。",
+   "bring 是一般動詞，不是形容詞。",
+   "觀察 B 的回答使用了哪一類助動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-be-do-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-be-do"
+  ],
+  "level": 2,
+  "stem": "A: I usually read comic books before bed.\nB: My cousin ___, too.",
+  "options": {
+   "A": "does",
+   "B": "is",
+   "C": "do",
+   "D": "did"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "A：我通常在睡前看漫畫。\nB：我的表親也是。",
+  "full": "A: I usually read comic books before bed.\nB: My cousin does, too.",
+  "steps": [
+   "① 先觀察 A 說了什麼，以及 B 想省略哪些重複的內容。",
+   "② 關鍵字 usually 表示習慣，too 表示「也」。",
+   "③ 本題在測現在簡單式中使用助動詞代替重複的一般動詞片語。",
+   "④ 前句的動詞是 read，B 的主詞 my cousin 是第三人稱單數，因此使用 does 代替 read comic books before bed。",
+   "⑤ is 不能代替一般動詞 read；do 不符合單數主詞；did 則不符合現在的習慣。"
+  ],
+  "point": {
+   "name": "助動詞代替重複的一般動詞",
+   "formula": "第三人稱單數主詞 + does, too.",
+   "tip": "省略重複內容時，助動詞仍然要配合自己句子的主詞與時態。"
+  },
+  "opts": {
+   "A": "does：正確，可以代替前句的一般動詞片語，且符合單數主詞。",
+   "B": "is：只能用於適合 be 動詞的省略句，不能代替本題的 read。",
+   "C": "do：可以代替現在簡單式的一般動詞，但不符合 my cousin。",
+   "D": "did：表示過去，不符合本題描述的日常習慣。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為知道 my cousin 可以搭配 is，但還需要確認前句使用的是哪一類動詞。",
+   "C": "如果你選 C，可能是因為已經掌握助動詞省略的概念，只需要再注意 B 的主詞是單數。",
+   "D": "如果你選 D，可能是因為知道 did 可以代替一般動詞，但還需要確認前句的時態。"
+  },
+  "vocab": [
+   [
+    "comic book",
+    "n.",
+    "漫畫書",
+    "read comic books 表示閱讀漫畫"
+   ],
+   [
+    "cousin",
+    "n.",
+    "堂親；表親",
+    "my cousin 是第三人稱單數"
+   ],
+   [
+    "usually",
+    "adv.",
+    "通常",
+    "表示經常發生的習慣"
+   ]
+  ],
+  "memo": "用助動詞省略重複動作時，要同時確認動詞類型、主詞和時態。",
+  "hints": [
+   "B 想表達自己的表親也有相同的習慣。",
+   "前一句的主要動詞是 read，屬於一般動詞。",
+   "將 my cousin 換成 he 或 she，再思考適合的現在式助動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-be-do-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-be-do"
+  ],
+  "level": 3,
+  "stem": "My grandparents live in the country, but my uncle ___. He lives in the city. (do，否定式)",
+  "answer": "doesn't",
+  "accept": [
+   "does not"
+  ],
+  "shuffle": false,
+  "tr": "我的祖父母住在鄉下，但我的叔叔不是。他住在城市裡。",
+  "full": "My grandparents live in the country, but my uncle doesn't. He lives in the city.",
+  "steps": [
+   "① 先觀察前半句的動詞 live，以及 but 後面的主詞 my uncle。",
+   "② 關鍵字 but 表示轉折，後一句 He lives in the city 說明叔叔住在不同的地方。",
+   "③ 本題在測現在簡單式的否定助動詞省略。",
+   "④ my uncle 是第三人稱單數，因此使用 doesn't 代替 doesn't live in the country。",
+   "⑤ 常見錯誤是使用 don't、isn't 或 didn't，分別忽略了主詞、動詞類型或時態。"
+  ],
+  "point": {
+   "name": "否定助動詞的省略用法",
+   "formula": "第三人稱單數主詞 + doesn't.",
+   "tip": "doesn't 可以單獨出現在句尾，代替前面已經提過的一般動詞片語。"
+  },
+  "vocab": [
+   [
+    "grandparent",
+    "n.",
+    "祖父母；外祖父母",
+    "grandparents 是複數形式"
+   ],
+   [
+    "country",
+    "n.",
+    "鄉下；國家",
+    "in the country 在本題表示住在鄉下"
+   ],
+   [
+    "city",
+    "n.",
+    "城市",
+    "in the city 表示在城市裡"
+   ]
+  ],
+  "memo": "省略一般動詞的否定句，仍然要保留符合主詞與時態的否定助動詞。",
+  "hints": [
+   "叔叔和祖父母住在不同的地方，因此空格需要否定形式。",
+   "前半句的 live 是一般動詞，且使用現在簡單式。",
+   "my uncle 是第三人稱單數，請將適合的助動詞改成否定形式。"
+  ]
+ },
+ {
+  "id": "prac-g-be-do-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-be-do"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "Are those flowers expensive?",
+   "B": "Did you wash the dishes after dinner?",
+   "C": "Does your mother tired after work?",
+   "D": "My brother enjoys music, and I do, too."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：那些花很貴嗎？\nB：你晚餐後有洗碗嗎？\nC：你的媽媽下班後會累嗎？\nD：我的哥哥（弟弟）喜歡音樂，我也是。",
+  "full": "Is your mother tired after work?",
+  "steps": [
+   "① 先逐一觀察四個句子中的主要動詞或形容詞。",
+   "② 關鍵字 expensive 和 tired 都是形容詞，而 wash 和 enjoy 是一般動詞。",
+   "③ 本題在測能否辨識 be 動詞與助動詞 do 的錯誤使用。",
+   "④ C 的 tired 是形容詞，應該使用 Is，而不是 Does，因此 C 是錯誤句子。",
+   "⑤ A 正確使用 Are；B 正確使用 Did 加原形動詞；D 正確使用 do 代替重複的一般動詞片語。"
+  ],
+  "point": {
+   "name": "辨識 be 動詞與 do 的使用錯誤",
+   "formula": "Be + 主詞 + 形容詞 ...? / Do、Does、Did + 主詞 + 原形動詞 ...?",
+   "tip": "找錯題要先判斷句子是否正確，再確認題目要求選正確還是錯誤的句子。"
+  },
+  "opts": {
+   "A": "句子正確，複數主詞 those flowers 搭配 Are 和形容詞 expensive。",
+   "B": "句子正確，Did 後面使用原形動詞 wash。",
+   "C": "句子錯誤，tired 是形容詞，應改為 Is your mother tired after work?",
+   "D": "句子正確，do 可以代替 enjoy music，且符合主詞 I。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為不確定形容詞 expensive 前面能否使用 be 動詞，可以再確認 those flowers 的單複數。",
+   "B": "如果你選 B，可能是因為認為過去式問句中的 wash 也需要變成 washed，但 Did 後面應使用原形動詞。",
+   "D": "如果你選 D，可能是因為覺得 do 後面缺少動詞，但在省略重複內容時，do 可以單獨使用。"
+  },
+  "vocab": [
+   [
+    "expensive",
+    "adj.",
+    "昂貴的",
+    "用來描述花的價格"
+   ],
+   [
+    "tired",
+    "adj.",
+    "疲倦的",
+    "be tired 表示感到疲倦"
+   ],
+   [
+    "dish",
+    "n.",
+    "盤子；碗盤",
+    "wash the dishes 表示洗碗"
+   ]
+  ],
+  "memo": "找錯時先分辨形容詞和一般動詞，再檢查句首動詞是否正確。",
+  "hints": [
+   "題目中的 NOT 表示要找出錯誤的句子。",
+   "找出四個句子中的形容詞與一般動詞。",
+   "檢查是否有句子使用 do 或 does，後面卻只有形容詞而沒有一般動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-be-do-06",
+  "kind": "practice",
+  "type": "order",
+  "concepts": [
+   "g-be-do"
+  ],
+  "level": 5,
+  "stem": "將下列字塊重組成完整句子：那些孩子昨天早上在圖書館嗎？",
+  "answer": "Were those children at the library yesterday morning?",
+  "accept": [
+   "Were those children yesterday morning at the library?"
+  ],
+  "tokens": [
+   "at the library",
+   "those children",
+   "yesterday morning?",
+   "Were"
+  ],
+  "shuffle": false,
+  "tr": "那些孩子昨天早上在圖書館嗎？",
+  "full": "Were those children at the library yesterday morning?",
+  "steps": [
+   "① 先觀察中文句意，判斷這是一個詢問過去所在位置的問句。",
+   "② 關鍵字 yesterday morning 表示昨天早上，those children 是複數主詞。",
+   "③ 本題在測過去式 be 動詞問句與英文語序。",
+   "④ 詢問過去的位置時使用過去式 be 動詞，複數主詞搭配 Were，再接主詞、地點與時間。",
+   "⑤ 常見錯誤是把主詞放在 Were 前面、使用 Was，或加入不必要的助動詞 Did。"
+  ],
+  "point": {
+   "name": "過去式 be 動詞問句",
+   "formula": "Was / Were + 主詞 + 地點 + 過去時間?",
+   "tip": "詢問某人過去在哪裡時，可以直接將過去式 be 動詞移到句首。"
+  },
+  "vocab": [
+   [
+    "child",
+    "n.",
+    "孩子",
+    "children 是 child 的不規則複數"
+   ],
+   [
+    "library",
+    "n.",
+    "圖書館",
+    "at the library 表示在圖書館"
+   ],
+   [
+    "yesterday",
+    "adv.",
+    "昨天",
+    "yesterday morning 表示昨天早上"
+   ]
+  ],
+  "memo": "過去的位置問句使用 Was 或 Were 開頭，不需要另外加入 Did。",
+  "hints": [
+   "這是一個問句，先找出可以放在句首的動詞。",
+   "找出代表「那些孩子」的主詞字塊。",
+   "一般英文問句可以先交代地點，再交代時間。"
+  ]
+ },
+ {
+  "id": "prac-g-sv-agree-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-sv-agree"
+  ],
+  "level": 1,
+  "stem": "My aunt ___ fresh fruit at the market every Sunday.",
+  "options": {
+   "A": "buy",
+   "B": "buying",
+   "C": "buys",
+   "D": "bought"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "我的阿姨每個星期日都在市場買新鮮水果。",
+  "full": "My aunt buys fresh fruit at the market every Sunday.",
+  "steps": [
+   "① 先找出句子的主詞 my aunt。",
+   "② 關鍵字 every Sunday 表示每個星期日，是固定的習慣。",
+   "③ 本題在測現在簡單式的第三人稱單數動詞變化。",
+   "④ my aunt 可以用 she 代替，因此一般動詞 buy 要加上 s，變成 buys。",
+   "⑤ buy 不符合第三人稱單數；buying 缺少 be 動詞；bought 是過去式，不符合本題預設的現在習慣語境。"
+  ],
+  "point": {
+   "name": "第三人稱單數動詞變化",
+   "formula": "He / She / It + 一般動詞-s / -es.",
+   "tip": "現在簡單式的肯定句中，第三人稱單數主詞後的一般動詞需要適當變化。"
+  },
+  "opts": {
+   "A": "buy：原形動詞，不符合現在簡單式的第三人稱單數主詞。",
+   "B": "buying：現在分詞，不能單獨作為本句的主要動詞。",
+   "C": "buys：正確，符合單數主詞和現在簡單式的句型。",
+   "D": "bought：buy 的過去式，本題沒有提供過去的時間背景。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得 buy 的原形，但忘記第三人稱單數主詞後的動詞需要變化。",
+   "B": "如果你選 B，可能是因為想到正在進行的動作，但 every Sunday 表示固定習慣。",
+   "D": "如果你選 D，可能是因為熟悉 buy 的過去式，但本題主要描述的是日常習慣。"
+  },
+  "vocab": [
+   [
+    "aunt",
+    "n.",
+    "阿姨；姑姑；伯母；嬸嬸",
+    "my aunt 是第三人稱單數"
+   ],
+   [
+    "fresh",
+    "adj.",
+    "新鮮的",
+    "fresh fruit 表示新鮮水果"
+   ],
+   [
+    "market",
+    "n.",
+    "市場",
+    "at the market 表示在市場"
+   ]
+  ],
+  "memo": "現在簡單式遇到第三人稱單數主詞，肯定句的一般動詞記得加 s 或 es。",
+  "hints": [
+   "先找出是誰在買水果。",
+   "every Sunday 表示固定的日常習慣。",
+   "將 my aunt 換成 she，想想 buy 需要做什麼變化。"
+  ]
+ },
+ {
+  "id": "prac-g-sv-agree-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-sv-agree"
+  ],
+  "level": 2,
+  "stem": "Look! The boy and his little sister ___ making a snowman in the yard.",
+  "options": {
+   "A": "are",
+   "B": "is",
+   "C": "am",
+   "D": "does"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "你看！那個男孩和他的妹妹正在院子裡堆雪人。",
+  "full": "Look! The boy and his little sister are making a snowman in the yard.",
+  "steps": [
+   "① 先找出完整主詞 the boy and his little sister。",
+   "② 關鍵字 and 連接兩個人，Look 和 making 表示動作正在進行。",
+   "③ 本題在測複合主詞與現在進行式的 be 動詞一致。",
+   "④ 男孩和妹妹是兩個不同的人，完整主詞屬於複數，因此使用 are。",
+   "⑤ is 用於第三人稱單數；am 只搭配 I；does 不能直接搭配 making 形成現在進行式。"
+  ],
+  "point": {
+   "name": "and 連接的複數主詞",
+   "formula": "A and B + are + V-ing.",
+   "tip": "當 and 連接兩個不同的人或事物時，通常視為複數主詞。"
+  },
+  "opts": {
+   "A": "are：正確，符合由 and 連接的複數主詞。",
+   "B": "is：只適用於第三人稱單數主詞，但本題有兩個人。",
+   "C": "am：只能搭配主詞 I。",
+   "D": "does：不能直接接 V-ing 形成現在進行式。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為只注意到最靠近空格的 his little sister，但真正的主詞還包括 the boy。",
+   "C": "如果你選 C，可能是因為知道現在進行式需要 be 動詞，只需要再確認 am 的使用對象。",
+   "D": "如果你選 D，可能是因為注意到 make 是一般動詞，但現在進行式需要使用 be 動詞搭配 V-ing。"
+  },
+  "vocab": [
+   [
+    "snowman",
+    "n.",
+    "雪人",
+    "make a snowman 表示堆雪人"
+   ],
+   [
+    "yard",
+    "n.",
+    "院子",
+    "in the yard 表示在院子裡"
+   ],
+   [
+    "little",
+    "adj.",
+    "年幼的；小的",
+    "little sister 表示妹妹"
+   ]
+  ],
+  "memo": "兩個不同的人用 and 連接時，要把整個主詞當作複數。",
+  "hints": [
+   "數一數正在堆雪人的人有幾位。",
+   "making 前面需要哪一類動詞才能形成現在進行式？",
+   "將完整主詞換成 they，再選擇適合的 be 動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-sv-agree-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-sv-agree"
+  ],
+  "level": 2,
+  "stem": "Everyone in these two classes ___ a school ID card.",
+  "options": {
+   "A": "have",
+   "B": "having",
+   "C": "are having",
+   "D": "has"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "這兩個班級的每個人都有一張學生證。",
+  "full": "Everyone in these two classes has a school ID card.",
+  "steps": [
+   "① 先找出真正的主詞 Everyone，不要只看空格前面的 classes。",
+   "② 關鍵字 Everyone 表示每一個人，in these two classes 用來補充說明範圍。",
+   "③ 本題在測不定代名詞 everyone 與動詞的一致性。",
+   "④ Everyone 雖然包含許多人，但文法上視為第三人稱單數，因此 have 要改成 has。",
+   "⑤ have 不符合單數主詞；having 缺少主要動詞；are having 不符合主詞，也不適合描述本題的持有狀態。"
+  ],
+  "point": {
+   "name": "Everyone 視為第三人稱單數",
+   "formula": "Everyone + 第三人稱單數動詞.",
+   "tip": "主詞後面的介系詞片語不會改變真正主詞的單複數。"
+  },
+  "opts": {
+   "A": "have：不符合 Everyone 的第三人稱單數規則。",
+   "B": "having：不能單獨作為本句的主要動詞。",
+   "C": "are having：are 不符合 Everyone，且本題描述的是持有學生證的狀態。",
+   "D": "has：正確，Everyone 視為第三人稱單數。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為 Everyone 的意思包含許多人，或受到 classes 的複數形式影響，但 Everyone 在文法上仍是單數。",
+   "B": "如果你選 B，可能是因為想到 have 的 ing 形式，但完整句子仍然需要適當的主要動詞。",
+   "C": "如果你選 C，可能是因為將 classes 當成主詞，可以再確認句子真正描述的是誰。"
+  },
+  "vocab": [
+   [
+    "everyone",
+    "pron.",
+    "每個人",
+    "在文法上視為第三人稱單數"
+   ],
+   [
+    "class",
+    "n.",
+    "班級；課程",
+    "these two classes 表示這兩個班級"
+   ],
+   [
+    "ID card",
+    "n.",
+    "身分證件",
+    "school ID card 表示學生證"
+   ]
+  ],
+  "memo": "Everyone 的意思雖然包含許多人，文法上卻必須搭配單數動詞。",
+  "hints": [
+   "試著暫時拿掉 in these two classes。",
+   "Everyone 表示每一個人，想想文法上是單數還是複數。",
+   "have 遇到第三人稱單數主詞時，有一個不規則變化。"
+  ]
+ },
+ {
+  "id": "prac-g-sv-agree-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-sv-agree"
+  ],
+  "level": 3,
+  "stem": "The keys to the back door ___ on the kitchen table an hour ago. (be)",
+  "answer": "were",
+  "accept": [],
+  "shuffle": false,
+  "tr": "後門的鑰匙一個小時前在廚房的桌上。",
+  "full": "The keys to the back door were on the kitchen table an hour ago.",
+  "steps": [
+   "① 先找出完整主詞 the keys to the back door。",
+   "② 關鍵字 keys 是複數，an hour ago 表示一個小時前。",
+   "③ 本題在測真正主詞的單複數與過去式 be 動詞的一致性。",
+   "④ 真正的主詞核心是 keys，而不是 door；因為是複數且時間在過去，所以使用 were。",
+   "⑤ 常見錯誤是受到單數名詞 door 影響而使用 was，或忽略過去時間而使用 are。"
+  ],
+  "point": {
+   "name": "找出真正的主詞核心",
+   "formula": "複數主詞 + were + 地點 + 過去時間.",
+   "tip": "不要直接依照最靠近動詞的名詞判斷單複數，要找出真正的主詞核心。"
+  },
+  "vocab": [
+   [
+    "key",
+    "n.",
+    "鑰匙",
+    "keys 是複數，也是本句真正的主詞核心"
+   ],
+   [
+    "back door",
+    "n.",
+    "後門",
+    "the keys to the back door 表示後門的鑰匙"
+   ],
+   [
+    "ago",
+    "adv.",
+    "以前",
+    "an hour ago 表示一個小時前"
+   ]
+  ],
+  "memo": "先找真正的主詞，再確認時間，才能選出正確的 be 動詞。",
+  "hints": [
+   "句子描述的是鑰匙的位置，還是門的位置？",
+   "觀察真正主詞的字尾是否表示複數。",
+   "an hour ago 表示過去，請使用符合複數主詞的過去式 be 動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-sv-agree-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-sv-agree"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "Everyone on the bus has a seat.",
+   "B": "The pictures on the wall looks beautiful.",
+   "C": "My neighbors are going to visit Japan next month.",
+   "D": "The milk in these bottles is cold."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：公車上的每個人都有座位。\nB：牆上的照片看起來很漂亮。\nC：我的鄰居們下個月要去日本旅遊。\nD：這些瓶子裡的牛奶是冰的。",
+  "full": "The pictures on the wall look beautiful.",
+  "steps": [
+   "① 先找出每個句子的真正主詞核心。",
+   "② 關鍵字 Everyone、pictures、neighbors 和 milk 決定各句動詞的單複數。",
+   "③ 本題在測主詞與動詞一致，以及介系詞片語造成的干擾。",
+   "④ B 的真正主詞是複數 pictures，不是單數 wall，因此 looks 應改為 look。",
+   "⑤ A 的 Everyone 搭配 has 正確；C 的 neighbors 搭配 are 正確；D 的不可數名詞 milk 搭配 is 正確。"
+  ],
+  "point": {
+   "name": "主詞與動詞一致的錯誤辨識",
+   "formula": "單數主詞 + 單數動詞 / 複數主詞 + 複數動詞",
+   "tip": "遇到 on、in、of 等介系詞片語時，可以先暫時拿掉補充說明，再判斷主詞。"
+  },
+  "opts": {
+   "A": "句子正確，Everyone 在文法上視為單數，因此使用 has。",
+   "B": "句子錯誤，pictures 是複數主詞，應使用 look 而不是 looks。",
+   "C": "句子正確，neighbors 是複數，因此使用 are going to。",
+   "D": "句子正確，milk 是不可數名詞，因此使用 is，不受 bottles 影響。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為 Everyone 包含許多人，但它在文法上視為單數，所以 has 是正確的。",
+   "C": "如果你選 C，可能是因為不確定 be going to 的用法，可以再確認 neighbors 是複數主詞。",
+   "D": "如果你選 D，可能是因為受到 bottles 的複數形式影響，但真正的主詞是不可數名詞 milk。"
+  },
+  "vocab": [
+   [
+    "seat",
+    "n.",
+    "座位",
+    "have a seat 在本句表示有座位"
+   ],
+   [
+    "neighbor",
+    "n.",
+    "鄰居",
+    "neighbors 表示多位鄰居"
+   ],
+   [
+    "bottle",
+    "n.",
+    "瓶子",
+    "in these bottles 表示在這些瓶子裡"
+   ]
+  ],
+  "memo": "動詞要配合真正的主詞，而不是配合距離動詞最近的名詞。",
+  "hints": [
+   "注意題目要求找出不正確的句子。",
+   "試著將每個句子中的介系詞片語暫時拿掉。",
+   "檢查是否有複數主詞搭配了第三人稱單數的一般動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-sv-agree-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-sv-agree"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，使用現在進行式：我的哥哥和他的朋友正在公園騎腳踏車。",
+  "answer": "My older brother and his friend are riding bikes in the park.",
+  "checklist": [
+   "有沒有使用 My older brother and his friend 表達完整的主詞？",
+   "有沒有將 and 連接的兩個人視為複數主詞？",
+   "有沒有使用符合複數主詞的 be 動詞搭配 riding？",
+   "有沒有使用 in the park 表達「在公園裡」？"
+  ],
+  "shuffle": false,
+  "tr": "我的哥哥和他的朋友正在公園騎腳踏車。",
+  "full": "My older brother and his friend are riding bikes in the park.",
+  "steps": [
+   "① 先找出中文句子的完整主詞「我的哥哥和他的朋友」。",
+   "② 關鍵字「和」表示兩個不同的人，「正在」表示動作正在進行。",
+   "③ 本題在測複合主詞與現在進行式的動詞一致。",
+   "④ 使用 My older brother and his friend 作為複數主詞，搭配 are riding，再接 bikes in the park。",
+   "⑤ 常見錯誤是使用 is riding、只寫 riding 而漏掉 be 動詞，或將 ride 錯寫成 rideing。"
+  ],
+  "point": {
+   "name": "複合主詞與現在進行式的綜合運用",
+   "formula": "A and B + are + V-ing + 受詞 + 地點.",
+   "tip": "翻譯時先決定主詞的單複數，再根據時間與動作狀態選擇正確句型。"
+  },
+  "vocab": [
+   [
+    "older brother",
+    "n.",
+    "哥哥",
+    "my older brother 表示我的哥哥"
+   ],
+   [
+    "ride",
+    "v.",
+    "騎；乘坐",
+    "ride 去掉字尾 e 再加 ing，變成 riding"
+   ],
+   [
+    "bike",
+    "n.",
+    "腳踏車",
+    "ride bikes 表示騎腳踏車"
+   ]
+  ],
+  "memo": "兩個不同的人正在做某件事時，使用複數主詞搭配 are 和 V-ing。",
+  "hints": [
+   "先將「我的哥哥和他的朋友」翻成完整的英文主詞。",
+   "中文的「正在」提醒你使用現在進行式。",
+   "想想兩個人應該搭配哪一個 be 動詞，以及 ride 加 ing 時的拼字變化。"
+  ]
+ },
+ {
+  "id": "prac-g-past-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-past"
+  ],
+  "level": 1,
+  "stem": "Kevin ___ his umbrella on the bus yesterday.",
+  "options": {
+   "A": "left",
+   "B": "leaves",
+   "C": "leave",
+   "D": "leaving"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "Kevin 昨天把雨傘忘在公車上了。",
+  "full": "Kevin left his umbrella on the bus yesterday.",
+  "steps": [
+   "① 先觀察句子的主詞 Kevin，以及空格後面的受詞 his umbrella。",
+   "② 關鍵字 yesterday 表示昨天，是明確的過去時間。",
+   "③ 本題在測過去簡單式與不規則動詞的變化。",
+   "④ 動作發生在昨天，因此使用 leave 的過去式 left。",
+   "⑤ leaves 是現在式的第三人稱單數形式；leave 是原形動詞；leaving 是現在分詞，不能單獨作為本句的主要動詞。"
+  ],
+  "point": {
+   "name": "過去簡單式：不規則動詞",
+   "formula": "主詞 + 過去式動詞 + 受詞 + 過去時間.",
+   "tip": "不是所有動詞的過去式都加 ed，leave 的過去式是不規則變化。"
+  },
+  "opts": {
+   "A": "left：正確，是 leave 的過去式，符合 yesterday 的時間線索。",
+   "B": "leaves：現在簡單式的第三人稱單數形式，不符合本題的過去時間。",
+   "C": "leave：原形動詞，不能直接用於本題的過去式肯定句。",
+   "D": "leaving：現在分詞，缺少搭配的 be 動詞。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為注意到 Kevin 是第三人稱單數，但過去簡單式不需要依照第三人稱單數加 s。",
+   "C": "如果你選 C，可能是因為記得 leave 的原形，但還需要根據 yesterday 改變動詞形式。",
+   "D": "如果你選 D，可能是因為想到動詞的 ing 形式，但本題描述的是昨天已經發生的事情。"
+  },
+  "vocab": [
+   [
+    "leave",
+    "v.",
+    "離開；留下；忘記帶走",
+    "leave something on the bus 表示把某物忘在公車上"
+   ],
+   [
+    "umbrella",
+    "n.",
+    "雨傘",
+    "his umbrella 是本句的受詞"
+   ],
+   [
+    "yesterday",
+    "adv.",
+    "昨天",
+    "表示動作發生在過去"
+   ]
+  ],
+  "memo": "看到 yesterday，要注意使用過去式，並確認動詞是否有不規則變化。",
+  "hints": [
+   "找出句子中表示時間的單字。",
+   "這個動作已經發生了，不是現在的日常習慣。",
+   "leave 是不規則動詞，回想它的過去式，而不是直接加 s 或 ing。"
+  ]
+ },
+ {
+  "id": "prac-g-past-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-past"
+  ],
+  "level": 2,
+  "stem": "The movie tickets ___ in my bag this morning, but now I can't find them.",
+  "options": {
+   "A": "are",
+   "B": "was",
+   "C": "is",
+   "D": "were"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "電影票今天早上還在我的包包裡，但現在我找不到它們了。",
+  "full": "The movie tickets were in my bag this morning, but now I can't find them.",
+  "steps": [
+   "① 先觀察主詞 the movie tickets，以及前後兩個分句的時間差異。",
+   "② 關鍵字 this morning 和 but now 形成早上與現在的對比。",
+   "③ 本題在測過去式 be 動詞 was 和 were 的使用。",
+   "④ 電影票早上在包包裡，但現在找不到了；tickets 是複數，因此使用 were 描述先前的狀態。",
+   "⑤ are 是現在式複數形式；was 是過去式單數形式；is 是現在式單數形式。"
+  ],
+  "point": {
+   "name": "過去式 be 動詞與時間對比",
+   "formula": "複數主詞 + were + 地點 / 狀態.",
+   "tip": "同一個句子可以同時描述過去和現在，必須分別判斷各分句的時態。"
+  },
+  "opts": {
+   "A": "are：符合複數主詞，但不能正確表達本題早上與現在的時間對比。",
+   "B": "was：是過去式，但不符合複數主詞 tickets。",
+   "C": "is：是現在式單數形式，主詞與時態都不符合。",
+   "D": "were：正確，符合複數主詞與過去的所在位置。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為注意到 tickets 是複數，但還需要觀察 but now 所呈現的時間對比。",
+   "B": "如果你選 B，可能是因為已經判斷出需要過去式，只需要再確認電影票是單數還是複數。",
+   "C": "如果你選 C，可能是因為想到描述位置時需要 be 動詞，可以再檢查主詞與時間。"
+  },
+  "vocab": [
+   [
+    "ticket",
+    "n.",
+    "票；入場券",
+    "movie tickets 表示電影票"
+   ],
+   [
+    "bag",
+    "n.",
+    "袋子；包包",
+    "in my bag 表示在我的包包裡"
+   ],
+   [
+    "find",
+    "v.",
+    "找到",
+    "can't find 表示找不到"
+   ]
+  ],
+  "memo": "描述過去的位置或狀態時，單數通常用 was，複數用 were。",
+  "hints": [
+   "比較電影票早上的位置和現在的情況。",
+   "but now 表示後半句與先前的情況不同。",
+   "tickets 是複數，請選擇符合複數主詞的過去式 be 動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-past-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-past"
+  ],
+  "level": 2,
+  "stem": "A: What did you eat for breakfast this morning?\nB: I ___ some bread and an egg.",
+  "options": {
+   "A": "eat",
+   "B": "ate",
+   "C": "eats",
+   "D": "eating"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "A：你今天早上早餐吃了什麼？\nB：我吃了一些麵包和一顆蛋。",
+  "full": "A: What did you eat for breakfast this morning?\nB: I ate some bread and an egg.",
+  "steps": [
+   "① 先觀察 A 的問句與 B 的回答，找出兩句共同描述的動作。",
+   "② 關鍵字 did 表示問句詢問的是過去發生的事情。",
+   "③ 本題在測過去簡單式問句與肯定回答的動詞變化。",
+   "④ 問句因為有 did，所以使用原形動詞 eat；回答是過去式肯定句，因此使用 ate。",
+   "⑤ eat 是原形動詞；eats 是現在式第三人稱單數形式；eating 是現在分詞，都不能直接完成本題的過去式肯定句。"
+  ],
+  "point": {
+   "name": "過去式問句與肯定回答",
+   "formula": "What did + 主詞 + 原形動詞 ...? / 主詞 + 過去式動詞 ....",
+   "tip": "問句有 did 時使用原形動詞，但沒有 did 的過去式肯定回答需要使用過去式動詞。"
+  },
+  "opts": {
+   "A": "eat：適合出現在 did 後面，但不適合本題的過去式肯定回答。",
+   "B": "ate：正確，是 eat 的過去式。",
+   "C": "eats：現在式第三人稱單數形式，也不符合主詞 I。",
+   "D": "eating：現在分詞，不能單獨作為本句的主要動詞。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為看到問句使用 eat，就直接沿用了相同形式，但問句與肯定回答的動詞規則不同。",
+   "C": "如果你選 C，可能是因為想到一般動詞加 s 的規則，但本題的主詞是 I，而且描述的是過去。",
+   "D": "如果你選 D，可能是因為想到吃東西的動作，但本題不是在描述正在進行的事情。"
+  },
+  "vocab": [
+   [
+    "eat",
+    "v.",
+    "吃",
+    "eat 的過去式是不規則變化 ate"
+   ],
+   [
+    "breakfast",
+    "n.",
+    "早餐",
+    "for breakfast 表示早餐吃的食物"
+   ],
+   [
+    "bread",
+    "n.",
+    "麵包",
+    "bread 通常是不可數名詞，可以搭配 some"
+   ]
+  ],
+  "memo": "過去式問句用 did 加原形動詞，過去式肯定回答則使用過去式動詞。",
+  "hints": [
+   "觀察 A 的問句使用了哪一個助動詞。",
+   "B 的回答沒有助動詞，因此主要動詞需要自己表示時態。",
+   "eat 的過去式是不規則變化，不是直接加 ed。"
+  ]
+ },
+ {
+  "id": "prac-g-past-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-past"
+  ],
+  "level": 3,
+  "stem": "The school nurse ___ me some medicine two hours ago. (give)",
+  "answer": "gave",
+  "accept": [],
+  "shuffle": false,
+  "tr": "學校護理師兩個小時前給了我一些藥。",
+  "full": "The school nurse gave me some medicine two hours ago.",
+  "steps": [
+   "① 先觀察主詞 the school nurse，以及括號提供的動詞 give。",
+   "② 關鍵字 two hours ago 表示兩個小時前。",
+   "③ 本題在測過去簡單式的不規則動詞變化。",
+   "④ 因為動作發生在過去，give 必須改為過去式 gave。",
+   "⑤ 常見錯誤是使用 gives、直接加 ed 寫成 gived，或保留原形 give。"
+  ],
+  "point": {
+   "name": "ago 與過去簡單式",
+   "formula": "主詞 + 過去式動詞 + ... + 一段時間 + ago.",
+   "tip": "一段時間加上 ago 表示距離現在多久以前，通常搭配過去簡單式。"
+  },
+  "vocab": [
+   [
+    "nurse",
+    "n.",
+    "護理師",
+    "school nurse 表示學校護理師"
+   ],
+   [
+    "give",
+    "v.",
+    "給予",
+    "give someone something 表示給某人某物"
+   ],
+   [
+    "medicine",
+    "n.",
+    "藥；藥物",
+    "some medicine 表示一些藥"
+   ]
+  ],
+  "memo": "看到一段時間加 ago，要將肯定句的一般動詞改成過去式。",
+  "hints": [
+   "先找出句子中表示時間的片語。",
+   "這件事情發生在兩個小時前，現在已經完成。",
+   "give 是不規則動詞，請回想它的過去式拼法。"
+  ]
+ },
+ {
+  "id": "prac-g-past-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-past"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "We saw a rainbow after the rain yesterday.",
+   "B": "The weather was cold last Saturday.",
+   "C": "Did your uncle bought a new computer last week?",
+   "D": "I didn't finish my science report last night."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：昨天下雨後，我們看到了一道彩虹。\nB：上星期六的天氣很冷。\nC：你的叔叔上星期買了一臺新電腦嗎？\nD：我昨晚沒有完成自然科學報告。",
+  "full": "Did your uncle buy a new computer last week?",
+  "steps": [
+   "① 先觀察四個句子中的過去時間與動詞形式。",
+   "② 關鍵字 yesterday、last Saturday、last week 和 last night 都表示過去。",
+   "③ 本題在測過去簡單式肯定句、否定句及問句的動詞規則。",
+   "④ C 已經使用助動詞 Did 表示過去，因此 bought 必須改回原形 buy。",
+   "⑤ A 正確使用 saw；B 正確使用 was；D 正確使用 didn't 搭配原形動詞 finish。"
+  ],
+  "point": {
+   "name": "Did 與原形動詞",
+   "formula": "Did + 主詞 + 原形動詞 ...? / 主詞 + didn't + 原形動詞.",
+   "tip": "助動詞 did 或 didn't 已經表示過去，後面的一般動詞不需要再變成過去式。"
+  },
+  "opts": {
+   "A": "句子正確，saw 是 see 的過去式，符合 yesterday。",
+   "B": "句子正確，單數主詞 the weather 搭配過去式 was。",
+   "C": "句子錯誤，Did 後面應使用原形動詞 buy，而不是 bought。",
+   "D": "句子正確，didn't 後面搭配原形動詞 finish。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為不熟悉 see 的不規則變化，可以記住 see 的過去式是 saw。",
+   "B": "如果你選 B，可能是因為不確定 weather 的單複數，但 weather 是不可數名詞，可以搭配 was。",
+   "D": "如果你選 D，可能是因為認為過去式否定句中的 finish 也要改成 finished，但 didn't 後面應保留原形動詞。"
+  },
+  "vocab": [
+   [
+    "rainbow",
+    "n.",
+    "彩虹",
+    "see a rainbow 表示看見彩虹"
+   ],
+   [
+    "buy",
+    "v.",
+    "購買",
+    "buy 的過去式是 bought"
+   ],
+   [
+    "report",
+    "n.",
+    "報告",
+    "science report 表示自然科學報告"
+   ]
+  ],
+  "memo": "Did 和 didn't 後面使用原形動詞，不要重複標記過去式。",
+  "hints": [
+   "題目中的 NOT 表示要找出錯誤的句子。",
+   "特別注意含有 Did 或 didn't 的句子。",
+   "檢查是否有句子在助動詞已經表示過去後，又使用了過去式的一般動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-past-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-past"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，使用過去簡單式：上星期五，我們去了動物園，並且拍了很多照片。",
+  "answer": "Last Friday, we went to the zoo and took many pictures.",
+  "checklist": [
+   "有沒有使用 last Friday 表達「上星期五」？",
+   "有沒有將 go 改成正確的過去式？",
+   "有沒有將 take 改成正確的過去式？",
+   "有沒有使用 and 連接兩個已經發生的動作？"
+  ],
+  "shuffle": false,
+  "tr": "上星期五，我們去了動物園，並且拍了很多照片。",
+  "full": "Last Friday, we went to the zoo and took many pictures.",
+  "steps": [
+   "① 先找出句子的主詞「我們」與兩個動作「去動物園」和「拍照片」。",
+   "② 關鍵字「上星期五」表示兩個動作都發生在過去。",
+   "③ 本題在測過去簡單式中多個動詞的時態一致與不規則變化。",
+   "④ 使用 we 作為主詞，將 go 改成 went、take 改成 took，再用 and 連接兩個動作。",
+   "⑤ 常見錯誤是只將第一個動詞改成過去式，第二個動詞仍使用原形，或將不規則動詞錯寫成 goed 和 taked。"
+  ],
+  "point": {
+   "name": "過去簡單式的連續動作",
+   "formula": "主詞 + 過去式動詞 + ... + and + 過去式動詞 + ....",
+   "tip": "當 and 連接兩個都發生在過去的動作時，兩個主要動詞都需要使用過去式。"
+  },
+  "vocab": [
+   [
+    "go",
+    "v.",
+    "去",
+    "go to the zoo 表示去動物園，go 的過去式是 went"
+   ],
+   [
+    "zoo",
+    "n.",
+    "動物園",
+    "to the zoo 表示前往動物園"
+   ],
+   [
+    "take",
+    "v.",
+    "拿；拍攝",
+    "take pictures 表示拍照，take 的過去式是 took"
+   ]
+  ],
+  "memo": "同一句話中有兩個過去發生的動作，兩個主要動詞都要注意過去式變化。",
+  "hints": [
+   "先將「上星期五」和「我們」翻成英文。",
+   "「去動物園」使用 go to the zoo，「拍照片」使用 take pictures。",
+   "兩個動作都發生在過去，請分別回想 go 和 take 的不規則過去式，再用 and 連接。"
+  ]
+ },
+ {
+  "id": "prac-g-future-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-future"
+  ],
+  "level": 1,
+  "stem": "I will ___ you after the English class tomorrow.",
+  "options": {
+   "A": "called",
+   "B": "calling",
+   "C": "calls",
+   "D": "call"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "我明天英文課結束後會打電話給你。",
+  "full": "I will call you after the English class tomorrow.",
+  "steps": [
+   "① 先觀察空格前面的 will，以及句尾的時間。",
+   "② 關鍵字 will 和 tomorrow 都是本題的未來時間線索。",
+   "③ 本題在測 will 後面搭配原形動詞的規則。",
+   "④ will 是助動詞，後面的一般動詞必須使用原形，因此選擇 call。",
+   "⑤ called 是過去式或過去分詞；calling 是現在分詞；calls 是第三人稱單數形式，都不能直接接在 will 後面。"
+  ],
+  "point": {
+   "name": "will 未來式",
+   "formula": "主詞 + will + 原形動詞 + ....",
+   "tip": "不論主詞是 I、he、she 或 they，will 後面的動詞都使用原形。"
+  },
+  "opts": {
+   "A": "called：過去式或過去分詞，不能直接接在 will 後面。",
+   "B": "calling：現在分詞，不能直接接在 will 後面。",
+   "C": "calls：第三人稱單數形式，不符合 will 後接原形動詞的規則。",
+   "D": "call：正確，是原形動詞。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為想到動詞需要根據時間變化，但 will 已經表示未來，後面的動詞不需要改成過去式。",
+   "B": "如果你選 B，可能是因為想到即將發生的動作，但 will 後面不能直接使用 V-ing。",
+   "C": "如果你選 C，可能是因為習慣在一般動詞後加 s，但 will 後面的動詞不受第三人稱單數規則影響。"
+  },
+  "vocab": [
+   [
+    "call",
+    "v.",
+    "打電話；呼叫",
+    "call you 表示打電話給你"
+   ],
+   [
+    "after",
+    "prep.",
+    "在……之後",
+    "after the English class 表示英文課結束後"
+   ],
+   [
+    "tomorrow",
+    "adv.",
+    "明天",
+    "表示未來的時間"
+   ]
+  ],
+  "memo": "will 後面永遠先接原形動詞，不加 s、ed 或 ing。",
+  "hints": [
+   "找出空格前面的助動詞。",
+   "tomorrow 表示事情還沒有發生。",
+   "助動詞 will 已經表示未來，後面的動詞不需要額外的時態變化。"
+  ]
+ },
+ {
+  "id": "prac-g-future-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-future"
+  ],
+  "level": 2,
+  "stem": "We bought some flour and eggs this morning. We ___ make cookies this afternoon.",
+  "options": {
+   "A": "are going to",
+   "B": "will going to",
+   "C": "are going",
+   "D": "is going to"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "我們今天早上買了一些麵粉和雞蛋。我們今天下午打算做餅乾。",
+  "full": "We bought some flour and eggs this morning. We are going to make cookies this afternoon.",
+  "steps": [
+   "① 先觀察第一句購買材料的行為，以及第二句預計進行的動作。",
+   "② 關鍵字 flour、eggs 和 this afternoon 顯示做餅乾是接下來的計畫。",
+   "③ 本題在測 be going to 未來式的完整結構與主詞一致。",
+   "④ 主詞 We 搭配 are，接上 going to 和原形動詞 make，形成完整的未來式。",
+   "⑤ will going to 混用了兩種未來式；are going 缺少 to；is going to 不符合複數主詞 We。"
+  ],
+  "point": {
+   "name": "be going to 表達未來計畫",
+   "formula": "主詞 + am / is / are + going to + 原形動詞.",
+   "tip": "be going to 常用來描述已經安排好或事先決定的計畫。"
+  },
+  "opts": {
+   "A": "are going to：正確，符合主詞 We，且句型結構完整。",
+   "B": "will going to：錯誤，不能直接將 will 和 going to 混在一起。",
+   "C": "are going：缺少 to，不能直接接原形動詞 make。",
+   "D": "is going to：句型本身正確，但不符合主詞 We。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為知道 will 和 be going to 都能表示未來，但兩種基本句型不需要直接合併使用。",
+   "C": "如果你選 C，可能是因為記得 going 的形式，但還需要保留 going to 中的 to。",
+   "D": "如果你選 D，可能是因為已經掌握 be going to 的結構，只需要再確認 We 搭配哪一個 be 動詞。"
+  },
+  "vocab": [
+   [
+    "flour",
+    "n.",
+    "麵粉",
+    "some flour 表示一些麵粉，flour 是不可數名詞"
+   ],
+   [
+    "cookie",
+    "n.",
+    "餅乾",
+    "make cookies 表示製作餅乾"
+   ],
+   [
+    "afternoon",
+    "n.",
+    "下午",
+    "this afternoon 在本題表示接下來的下午"
+   ]
+  ],
+  "memo": "表達未來計畫時，be going to 的 be、going 和 to 都不能少。",
+  "hints": [
+   "他們已經買好材料，接下來要進行一項計畫。",
+   "觀察哪個選項具有完整的未來計畫句型。",
+   "主詞是 We，請確認句型開頭的 be 動詞是否符合複數主詞。"
+  ]
+ },
+ {
+  "id": "prac-g-future-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-future"
+  ],
+  "level": 2,
+  "stem": "A: Can we go swimming tomorrow?\nB: I'm afraid not. The water will ___ too cold.",
+  "options": {
+   "A": "is",
+   "B": "being",
+   "C": "be",
+   "D": "are"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "A：我們明天可以去游泳嗎？\nB：恐怕不行。水會太冷。",
+  "full": "A: Can we go swimming tomorrow?\nB: I'm afraid not. The water will be too cold.",
+  "steps": [
+   "① 先觀察空格前面的 will，以及後面的 too cold。",
+   "② 關鍵字 tomorrow 表示未來，cold 是描述溫度的形容詞。",
+   "③ 本題在測 will be 搭配形容詞來描述未來狀態。",
+   "④ cold 是形容詞，需要搭配 be 動詞；will 後面必須使用原形，因此使用 be。",
+   "⑤ is 和 are 都是變化後的 be 動詞；being 是現在分詞，這些形式都不能直接接在 will 後面。"
+  ],
+  "point": {
+   "name": "will be + 形容詞",
+   "formula": "主詞 + will be + 形容詞.",
+   "tip": "預測未來的天氣、溫度、心情或其他狀態時，可以使用 will be 加形容詞。"
+  },
+  "opts": {
+   "A": "is：適合現在式的單數主詞，但不能直接接在 will 後面。",
+   "B": "being：是 be 的現在分詞，不符合 will 後接原形動詞的規則。",
+   "C": "be：正確，是 be 動詞的原形，可以接在 will 後面。",
+   "D": "are：是變化後的 be 動詞，不能直接接在 will 後面。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為注意到 water 是不可數名詞，通常搭配 is，但有 will 時需要改用 be 動詞的原形。",
+   "B": "如果你選 B，可能是因為想到 be 動詞的 ing 形式，但本題描述的是未來的狀態，不需要進行式。",
+   "D": "如果你選 D，可能是因為知道 cold 前面需要 be 動詞，只需要再確認 will 後面應使用什麼形式。"
+  },
+  "vocab": [
+   [
+    "swim",
+    "v.",
+    "游泳",
+    "go swimming 表示去游泳"
+   ],
+   [
+    "water",
+    "n.",
+    "水",
+    "the water 是本句的主詞"
+   ],
+   [
+    "cold",
+    "adj.",
+    "寒冷的；冰冷的",
+    "too cold 表示太冷"
+   ]
+  ],
+  "memo": "描述未來的狀態時使用 will be 加形容詞，不使用 will is 或 will are。",
+  "hints": [
+   "先判斷 cold 是形容詞還是一般動詞。",
+   "形容詞前面需要適當的 be 動詞。",
+   "空格前已經有 will，因此請思考 be 動詞的原形是什麼。"
+  ]
+ },
+ {
+  "id": "prac-g-future-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-future"
+  ],
+  "level": 3,
+  "stem": "My sister has already made a plan. She ___ going to clean her room this weekend. (be)",
+  "answer": "is",
+  "accept": [],
+  "shuffle": false,
+  "tr": "我的姊姊（妹妹）已經訂好計畫了。她這個週末打算打掃自己的房間。",
+  "full": "My sister has already made a plan. She is going to clean her room this weekend.",
+  "steps": [
+   "① 先觀察第二句的主詞 She，以及空格後面的 going to clean。",
+   "② 關鍵字 plan 和 this weekend 表示事先安排好的未來計畫。",
+   "③ 本題在測 be going to 未來式中 be 動詞與主詞的一致性。",
+   "④ 主詞 She 是第三人稱單數，因此使用 is，形成 is going to clean。",
+   "⑤ 常見錯誤是使用 are、am 或 will，或完全省略 be 動詞。"
+  ],
+  "point": {
+   "name": "be going to 的 be 動詞變化",
+   "formula": "He / She / It + is going to + 原形動詞.",
+   "tip": "be going to 中的 be 需要根據主詞改成 am、is 或 are。"
+  },
+  "vocab": [
+   [
+    "plan",
+    "n.",
+    "計畫",
+    "make a plan 表示訂定計畫"
+   ],
+   [
+    "clean",
+    "v.",
+    "清潔；打掃",
+    "clean her room 表示打掃她的房間"
+   ],
+   [
+    "weekend",
+    "n.",
+    "週末",
+    "this weekend 表示這個週末"
+   ]
+  ],
+  "memo": "be going to 表示未來計畫時，前面的 be 動詞必須配合主詞。",
+  "hints": [
+   "空格後面的 going to clean 已經提供了未來式的主要結構。",
+   "這個句型還缺少一個需要配合主詞變化的動詞。",
+   "主詞是 She，回想現在式 be 動詞的單數形式。"
+  ]
+ },
+ {
+  "id": "prac-g-future-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-future"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "The store will be open tomorrow.",
+   "B": "My parents will going to plant some trees next Sunday.",
+   "C": "I am going to join the school band next year.",
+   "D": "Will you help me with my math homework tonight?"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：這家商店明天會營業。\nB：我的父母下星期日打算種一些樹。\nC：我明年打算加入學校樂團。\nD：你今晚會幫我寫數學作業嗎？",
+  "full": "My parents are going to plant some trees next Sunday.",
+  "steps": [
+   "① 先觀察四個句子使用的是 will 還是 be going to。",
+   "② 關鍵字 tomorrow、next Sunday、next year 和 tonight 都指向未來的時間。",
+   "③ 本題在測兩種基本未來式的結構與錯誤辨識。",
+   "④ B 使用 will going to，將兩種基本未來式錯誤地混在一起，應改成 are going to plant 或 will plant。",
+   "⑤ A 正確使用 will be；C 正確使用 am going to 加原形動詞；D 正確使用 Will 開頭的未來式問句。"
+  ],
+  "point": {
+   "name": "辨識未來式的結構錯誤",
+   "formula": "主詞 + will + 原形動詞. / 主詞 + be going to + 原形動詞.",
+   "tip": "will 和 be going to 是兩種不同的基本未來式句型，不可以直接寫成 will going to。"
+  },
+  "opts": {
+   "A": "句子正確，will be open 表示未來會處於營業的狀態。",
+   "B": "句子錯誤，will going to 不符合基本未來式結構，應使用 are going to plant 或 will plant。",
+   "C": "句子正確，主詞 I 搭配 am going to，後面使用原形動詞 join。",
+   "D": "句子正確，未來式問句可以使用 Will 加主詞和原形動詞。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為不確定 will 後面能否使用 be，但描述未來狀態時，will be 加形容詞是正確的。",
+   "C": "如果你選 C，可能是因為認為未來式一定要使用 will，但 be going to 也是正確的未來式句型。",
+   "D": "如果你選 D，可能是因為不熟悉未來式問句的語序，可以記住 Will 能直接移到主詞前面形成問句。"
+  },
+  "vocab": [
+   [
+    "open",
+    "adj.",
+    "開著的；營業中的",
+    "be open 表示商店處於營業狀態"
+   ],
+   [
+    "plant",
+    "v.",
+    "種植",
+    "plant some trees 表示種一些樹"
+   ],
+   [
+    "band",
+    "n.",
+    "樂團",
+    "school band 表示學校樂團"
+   ]
+  ],
+  "memo": "基本未來式可以使用 will 或 be going to，但不能直接混寫成 will going to。",
+  "hints": [
+   "注意題目要求找出不正確的句子。",
+   "分別檢查 will 和 be going to 後面的動詞形式。",
+   "找出是否有句子將兩種基本未來式的結構直接混在一起。"
+  ]
+ },
+ {
+  "id": "prac-g-future-06",
+  "kind": "practice",
+  "type": "order",
+  "concepts": [
+   "g-future"
+  ],
+  "level": 5,
+  "stem": "將下列字塊重組成完整句子：你明天早上打算在家練習鋼琴嗎？",
+  "answer": "Are you going to practice the piano at home tomorrow morning?",
+  "accept": [],
+  "tokens": [
+   "the piano",
+   "going to",
+   "tomorrow morning?",
+   "you",
+   "at home",
+   "Are",
+   "practice"
+  ],
+  "shuffle": false,
+  "tr": "你明天早上打算在家練習鋼琴嗎？",
+  "full": "Are you going to practice the piano at home tomorrow morning?",
+  "steps": [
+   "① 先觀察中文句意，判斷這是一個詢問未來計畫的是非問句。",
+   "② 關鍵字「打算」適合使用 be going to，「明天早上」表示未來時間。",
+   "③ 本題在測 be going to 未來式問句的語序與原形動詞規則。",
+   "④ 將符合主詞 you 的 be 動詞 Are 放在句首，接上 you、going to、原形動詞 practice、受詞、地點及時間。",
+   "⑤ 常見錯誤是將 Are 放在 you 後面、漏掉 to，或在句首額外加入 Do 或 Will。"
+  ],
+  "point": {
+   "name": "be going to 未來式問句",
+   "formula": "Am / Is / Are + 主詞 + going to + 原形動詞 + ...?",
+   "tip": "將 be going to 的肯定句改成是非問句時，只需要將 be 動詞移到主詞前面。"
+  },
+  "vocab": [
+   [
+    "practice",
+    "v.",
+    "練習",
+    "practice the piano 表示練習鋼琴"
+   ],
+   [
+    "piano",
+    "n.",
+    "鋼琴",
+    "the piano 表示鋼琴這項樂器"
+   ],
+   [
+    "home",
+    "n.",
+    "家",
+    "at home 表示在家"
+   ]
+  ],
+  "memo": "詢問未來計畫時，將 be 動詞放在句首，going to 後面保留原形動詞。",
+  "hints": [
+   "這是一個是非問句，先找出應該放在主詞前面的動詞。",
+   "主詞後面要接表示未來計畫的字塊，再接原形動詞和受詞。",
+   "完成主要句型後，依照一般英文語序，先放地點，再放未來時間。"
+  ]
+ },
+ {
+  "id": "prac-g-progressive-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-progressive"
+  ],
+  "level": 1,
+  "stem": "Look! A little bird ___ on the window.",
+  "options": {
+   "A": "sitting",
+   "B": "are sitting",
+   "C": "is sitting",
+   "D": "is sit"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "你看！一隻小鳥正停在窗戶上。",
+  "full": "Look! A little bird is sitting on the window.",
+  "steps": [
+   "① 先觀察句首的 Look 和主詞 a little bird。",
+   "② 關鍵字 Look! 表示說話者正在請別人注意眼前發生的事情。",
+   "③ 本題在測現在進行式的基本結構。",
+   "④ a little bird 是第三人稱單數，應使用 is，再搭配 sit 的現在分詞 sitting。",
+   "⑤ sitting 缺少 be 動詞；are sitting 不符合單數主詞；is sit 則沒有將一般動詞改成 V-ing。"
+  ],
+  "point": {
+   "name": "現在進行式的基本句型",
+   "formula": "主詞 + am / is / are + V-ing.",
+   "tip": "描述眼前正在發生的動作時，be 動詞和 V-ing 缺一不可。"
+  },
+  "opts": {
+   "A": "sitting：只有現在分詞，缺少必要的 be 動詞。",
+   "B": "are sitting：具有現在進行式的結構，但 are 不符合單數主詞。",
+   "C": "is sitting：正確，符合單數主詞與現在進行式的結構。",
+   "D": "is sit：雖然 be 動詞正確，但 sit 必須改成 sitting。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得正在進行的動作要使用 V-ing，但還需要補上 be 動詞。",
+   "B": "如果你選 B，可能是因為已經掌握現在進行式的結構，只需要再確認主詞的單複數。",
+   "D": "如果你選 D，可能是因為注意到主詞需要搭配 is，但現在進行式還需要將一般動詞改成 V-ing。"
+  },
+  "vocab": [
+   [
+    "bird",
+    "n.",
+    "鳥",
+    "a little bird 表示一隻小鳥"
+   ],
+   [
+    "sit",
+    "v.",
+    "坐；停留",
+    "sit 的現在分詞為 sitting，需重複字尾 t 再加 ing"
+   ],
+   [
+    "window",
+    "n.",
+    "窗戶",
+    "on the window 表示在窗戶上"
+   ]
+  ],
+  "memo": "現在進行式一定要有適當的 be 動詞和 V-ing。",
+  "hints": [
+   "Look! 提醒你注意眼前正在發生的事情。",
+   "現在進行式需要兩個部分：be 動詞和動詞的 ing 形式。",
+   "a little bird 是單數，請檢查哪個選項的 be 動詞和動詞形式都正確。"
+  ]
+ },
+ {
+  "id": "prac-g-progressive-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-progressive"
+  ],
+  "level": 2,
+  "stem": "A: Where are the students?\nB: They ___ the school gym right now.",
+  "options": {
+   "A": "are cleaning",
+   "B": "is cleaning",
+   "C": "cleaning",
+   "D": "are clean"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "A：學生們在哪裡？\nB：他們現在正在打掃學校體育館。",
+  "full": "A: Where are the students?\nB: They are cleaning the school gym right now.",
+  "steps": [
+   "① 先觀察 A 詢問學生的位置，以及 B 的主詞 They。",
+   "② 關鍵字 right now 表示「此刻；現在」。",
+   "③ 本題在測現在進行式與複數主詞的搭配。",
+   "④ 學生們此刻正在打掃體育館，They 是複數主詞，因此使用 are cleaning。",
+   "⑤ is cleaning 不符合複數主詞；cleaning 缺少 be 動詞；are clean 沒有正確使用動詞的 ing 形式。"
+  ],
+  "point": {
+   "name": "複數主詞的現在進行式",
+   "formula": "We / You / They + are + V-ing.",
+   "tip": "現在進行式中的 be 動詞必須根據主詞的單複數變化。"
+  },
+  "opts": {
+   "A": "are cleaning：正確，符合複數主詞 They 和正在進行的動作。",
+   "B": "is cleaning：現在進行式結構正確，但 is 不適合搭配 They。",
+   "C": "cleaning：缺少 be 動詞，無法形成完整的現在進行式。",
+   "D": "are clean：clean 沒有改成 V-ing，不能表達本題正在打掃的動作。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為記得現在進行式需要 be 動詞加 V-ing，但還需要確認 They 搭配的 be 動詞。",
+   "C": "如果你選 C，可能是因為注意到 right now，所以選擇了 ing 形式，但別忘記前面的 be 動詞。",
+   "D": "如果你選 D，可能是因為已經選對 be 動詞，但一般動詞 clean 還需要進行適當變化。"
+  },
+  "vocab": [
+   [
+    "clean",
+    "v.",
+    "打掃；清潔",
+    "clean the school gym 表示打掃學校體育館"
+   ],
+   [
+    "gym",
+    "n.",
+    "體育館；健身房",
+    "school gym 表示學校體育館"
+   ],
+   [
+    "right now",
+    "adv.",
+    "此刻；現在",
+    "強調動作正在此刻發生"
+   ]
+  ],
+  "memo": "They 搭配現在進行式時，使用 are 加 V-ing。",
+  "hints": [
+   "right now 表示學生們此刻正在做某件事。",
+   "They 指的是多位學生，而不是一位學生。",
+   "檢查哪個選項同時具有符合複數主詞的 be 動詞和 V-ing。"
+  ]
+ },
+ {
+  "id": "prac-g-progressive-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-progressive"
+  ],
+  "level": 2,
+  "stem": "My father usually drives to work, but he ___ the bus right now.",
+  "options": {
+   "A": "takes",
+   "B": "take",
+   "C": "is take",
+   "D": "is taking"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "我的爸爸通常開車上班，但他現在正在搭公車。",
+  "full": "My father usually drives to work, but he is taking the bus right now.",
+  "steps": [
+   "① 先比較前半句描述的日常習慣與後半句描述的動作。",
+   "② 關鍵字 usually 表示平常的習慣，right now 表示此刻。",
+   "③ 本題在測現在簡單式與現在進行式的差異。",
+   "④ 後半句描述爸爸此刻正在搭公車，因此使用現在進行式 is taking。",
+   "⑤ takes 適合描述現在的習慣；take 不符合第三人稱單數肯定句；is take 則不符合現在進行式的結構。"
+  ],
+  "point": {
+   "name": "現在簡單式與現在進行式的比較",
+   "formula": "日常習慣：主詞 + 現在式動詞；正在進行：主詞 + be + V-ing.",
+   "tip": "同一個句子中可以出現不同時態，應根據各分句的時間線索分別判斷。"
+  },
+  "opts": {
+   "A": "takes：符合第三人稱單數的現在簡單式，但本題後半句強調此刻正在發生的動作。",
+   "B": "take：是原形動詞，不符合本題主詞與時態的要求。",
+   "C": "is take：有正確的 be 動詞，但 take 必須改成 taking。",
+   "D": "is taking：正確，表示爸爸此刻正在搭公車。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為前半句使用現在簡單式，所以也沿用了相同時態，但後半句有不同的時間線索。",
+   "B": "如果你選 B，可能是因為記得 take the bus 的固定用法，但還需要根據句子的時態改變動詞形式。",
+   "C": "如果你選 C，可能是因為已經知道這裡需要 be 動詞，但還沒有將 take 改成現在分詞。"
+  },
+  "vocab": [
+   [
+    "drive",
+    "v.",
+    "開車",
+    "drive to work 表示開車上班"
+   ],
+   [
+    "take",
+    "v.",
+    "搭乘；拿取",
+    "take the bus 表示搭公車，take 的現在分詞是 taking"
+   ],
+   [
+    "usually",
+    "adv.",
+    "通常",
+    "表示經常發生的日常習慣"
+   ]
+  ],
+  "memo": "usually 常描述習慣，right now 常描述正在發生的動作。",
+  "hints": [
+   "比較 usually 和 right now 所表示的時間概念。",
+   "but 後面的動作是爸爸此刻正在做的事情。",
+   "主詞 he 需要搭配適當的 be 動詞，take 加 ing 時也有拼字變化。"
+  ]
+ },
+ {
+  "id": "prac-g-progressive-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-progressive"
+  ],
+  "level": 3,
+  "stem": "Listen! The baby is ___ in the next room. (cry)",
+  "answer": "crying",
+  "accept": [],
+  "shuffle": false,
+  "tr": "你聽！寶寶正在隔壁房間哭。",
+  "full": "Listen! The baby is crying in the next room.",
+  "steps": [
+   "① 先觀察句首的 Listen! 和空格前面的 is。",
+   "② 關鍵字 Listen! 表示說話者正在注意此刻聽到的聲音。",
+   "③ 本題在測現在進行式中一般動詞的 ing 變化。",
+   "④ 空格前已經有 be 動詞 is，因此將 cry 直接加上 ing，形成 crying。",
+   "⑤ 常見錯誤是寫成 cries、cryed、criing 或保留原形 cry。"
+  ],
+  "point": {
+   "name": "現在分詞的拼字變化：字尾 y",
+   "formula": "字尾為 y 的動詞 + ing，例如 cry → crying.",
+   "tip": "動詞字尾為 y 時，加 ing 通常直接保留 y，不需要將 y 改成 i。"
+  },
+  "vocab": [
+   [
+    "listen",
+    "v.",
+    "聽",
+    "Listen! 表示請注意正在聽到的聲音"
+   ],
+   [
+    "baby",
+    "n.",
+    "嬰兒；寶寶",
+    "the baby 是第三人稱單數主詞"
+   ],
+   [
+    "cry",
+    "v.",
+    "哭泣",
+    "crying 表示正在哭泣"
+   ]
+  ],
+  "memo": "cry 加 ing 時直接保留 y，不要套用第三人稱單數的 ies 規則。",
+  "hints": [
+   "Listen! 表示現在可以聽到寶寶的聲音。",
+   "空格前已經有 is，只需要改變括號中的一般動詞。",
+   "字尾為 y 的動詞加 ing 時，通常不需要將 y 改成 i。"
+  ]
+ },
+ {
+  "id": "prac-g-progressive-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-progressive"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "The girls are dancing on the stage.",
+   "B": "Someone are knocking on the door.",
+   "C": "I am writing a letter to my friend.",
+   "D": "The dog is running around the garden."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：女孩們正在舞臺上跳舞。\nB：有人正在敲門。\nC：我正在寫信給我的朋友。\nD：那隻狗正在花園裡到處跑。",
+  "full": "Someone is knocking on the door.",
+  "steps": [
+   "① 先找出四個句子的主詞，並檢查 be 動詞和 V-ing。",
+   "② 關鍵字 the girls、someone、I 和 the dog 決定各句使用的 be 動詞。",
+   "③ 本題在測現在進行式的主詞一致與動詞拼字。",
+   "④ B 的 someone 雖然沒有指出特定人物，但在文法上視為單數，因此 are 應改為 is。",
+   "⑤ A 的 are dancing、C 的 am writing 和 D 的 is running 都符合各自主詞與現在進行式的規則。"
+  ],
+  "point": {
+   "name": "現在進行式的錯誤辨識",
+   "formula": "Someone + is + V-ing.",
+   "tip": "someone、everyone 和 anyone 等不定代名詞，在文法上通常視為第三人稱單數。"
+  },
+  "opts": {
+   "A": "句子正確，the girls 是複數主詞，因此使用 are dancing。",
+   "B": "句子錯誤，someone 是單數主詞，應使用 is knocking。",
+   "C": "句子正確，I 搭配 am，write 去掉字尾 e 再加 ing。",
+   "D": "句子正確，the dog 搭配 is，run 重複字尾 n 再加 ing。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為不確定 dancing 的拼法，但 dance 去掉字尾 e 再加 ing 是正確的。",
+   "C": "如果你選 C，可能是因為不確定 I 搭配哪個 be 動詞，可以記住 I am 是正確的組合。",
+   "D": "如果你選 D，可能是因為覺得 running 多了一個 n，但 run 加 ing 時確實需要重複字尾 n。"
+  },
+  "vocab": [
+   [
+    "stage",
+    "n.",
+    "舞臺",
+    "on the stage 表示在舞臺上"
+   ],
+   [
+    "knock",
+    "v.",
+    "敲；敲擊",
+    "knock on the door 表示敲門"
+   ],
+   [
+    "someone",
+    "pron.",
+    "某人；有人",
+    "在文法上視為第三人稱單數"
+   ]
+  ],
+  "memo": "檢查現在進行式時，要同時確認 be 動詞與 V-ing 的拼字。",
+  "hints": [
+   "題目要求找出錯誤的句子，而不是正確的句子。",
+   "逐一確認每個句子的主詞是單數還是複數。",
+   "特別注意不定代名詞是否搭配了正確的 be 動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-progressive-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-progressive"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，使用現在進行式：我正在準備晚餐，而我的弟弟正在看電視。",
+  "answer": "I am preparing dinner, and my younger brother is watching TV.",
+  "checklist": [
+   "有沒有使用 I 和 my younger brother 作為兩個分句的主詞？",
+   "有沒有根據不同主詞使用正確的 be 動詞？",
+   "有沒有將 prepare 和 watch 改成正確的 V-ing 形式？",
+   "有沒有使用 and 連接兩個正在進行的動作？"
+  ],
+  "shuffle": false,
+  "tr": "我正在準備晚餐，而我的弟弟正在看電視。",
+  "full": "I am preparing dinner, and my younger brother is watching TV.",
+  "steps": [
+   "① 先將中文句子分成「我正在準備晚餐」和「我的弟弟正在看電視」兩個部分。",
+   "② 關鍵字「正在」表示兩個動作都在此刻進行。",
+   "③ 本題在測不同主詞的現在進行式與兩個分句的連接。",
+   "④ I 搭配 am preparing，my younger brother 搭配 is watching，再使用 and 連接兩個分句。",
+   "⑤ 常見錯誤是兩個主詞都使用相同的 be 動詞、漏掉其中一個 be 動詞，或將 preparing 錯寫成 prepareing。"
+  ],
+  "point": {
+   "name": "現在進行式的綜合運用",
+   "formula": "主詞一 + be + V-ing, and + 主詞二 + be + V-ing.",
+   "tip": "兩個分句各自有主詞時，應分別選擇符合各自主詞的 be 動詞。"
+  },
+  "vocab": [
+   [
+    "prepare",
+    "v.",
+    "準備",
+    "prepare dinner 表示準備晚餐，現在分詞為 preparing"
+   ],
+   [
+    "younger brother",
+    "n.",
+    "弟弟",
+    "my younger brother 表示我的弟弟"
+   ],
+   [
+    "watch",
+    "v.",
+    "觀看",
+    "watch TV 表示看電視"
+   ]
+  ],
+  "memo": "同時描述兩個人正在做的事情時，每個分句都要有完整的 be 動詞加 V-ing。",
+  "hints": [
+   "先分別找出兩個分句的主詞和動作。",
+   "I 和第三人稱單數主詞搭配的 be 動詞不同。",
+   "prepare 加 ing 時要注意字尾 e，watch 則可以直接加 ing，最後使用連接詞組合兩個分句。"
+  ]
+ },
+ {
+  "id": "prac-g-verb-pattern-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "level": 1,
+  "stem": "My grandmother spends two hours ___ flowers in her garden every morning.",
+  "options": {
+   "A": "water",
+   "B": "watering",
+   "C": "to water",
+   "D": "waters"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "我的祖母每天早上花兩個小時在花園裡澆花。",
+  "full": "My grandmother spends two hours watering flowers in her garden every morning.",
+  "steps": [
+   "① 先觀察空格前面的 spends two hours。",
+   "② 關鍵字 spend 和 two hours 表示花費時間做某件事情。",
+   "③ 本題在測 spend 加時間再接 V-ing 的固定句型。",
+   "④ spend 後面接時間，再描述花時間進行的動作時，應使用 V-ing，因此選擇 watering。",
+   "⑤ water 是原形動詞；to water 是不定詞；waters 是第三人稱單數形式，都不符合本題的固定句型。"
+  ],
+  "point": {
+   "name": "spend + 時間 + V-ing",
+   "formula": "主詞 + spend(s) + 時間 + V-ing.",
+   "tip": "表示某人花多少時間做某件事時，可以使用 spend 加時間再接 V-ing。"
+  },
+  "opts": {
+   "A": "water：原形動詞，不符合 spend 時間加 V-ing 的句型。",
+   "B": "watering：正確，符合 spend two hours 加 V-ing 的結構。",
+   "C": "to water：不定詞，不適用於本題 spend 表達花費時間的句型。",
+   "D": "waters：第三人稱單數形式，但本句的主要動詞已經是 spends。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得 water flowers 的用法，但放在 spend 時間後面時，動詞需要變化。",
+   "C": "如果你選 C，可能是因為想到其他表示花費時間的句型，例如 It takes someone time to do something，但 spend 使用不同的結構。",
+   "D": "如果你選 D，可能是因為注意到 grandmother 是第三人稱單數，但本句已經有主要動詞 spends，後面的動詞應遵守固定句型。"
+  },
+  "vocab": [
+   [
+    "spend",
+    "v.",
+    "花費；度過",
+    "spend two hours 表示花費兩個小時"
+   ],
+   [
+    "water",
+    "v.",
+    "澆水",
+    "water flowers 表示澆花"
+   ],
+   [
+    "garden",
+    "n.",
+    "花園",
+    "in her garden 表示在她的花園裡"
+   ]
+  ],
+  "memo": "spend 加時間後面描述動作時，使用 V-ing，不使用 to 加原形動詞。",
+  "hints": [
+   "先找出句子中表示花費時間的動詞。",
+   "two hours 是花費的時間，空格則是花時間進行的動作。",
+   "回想 spend 表示花時間做某事時，後面的動詞需要使用哪種形式。"
+  ]
+ },
+ {
+  "id": "prac-g-verb-pattern-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "level": 2,
+  "stem": "A: I'm hungry, but there is nothing to eat at home.\nB: Why not ___ a sandwich at the convenience store?",
+  "options": {
+   "A": "buying",
+   "B": "to buy",
+   "C": "buys",
+   "D": "buy"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "A：我肚子餓了，但家裡沒有東西可以吃。\nB：何不去便利商店買個三明治呢？",
+  "full": "A: I'm hungry, but there is nothing to eat at home.\nB: Why not buy a sandwich at the convenience store?",
+  "steps": [
+   "① 先了解 A 遇到的問題，以及 B 想提出的解決方法。",
+   "② 關鍵字 Why not 表示「何不……呢？」是提出建議的常見用語。",
+   "③ 本題在測 Why not 後面搭配原形動詞的固定句型。",
+   "④ B 建議對方去買三明治，因此使用 Why not 加原形動詞 buy。",
+   "⑤ buying、to buy 和 buys 都不是 Why not 提出建議時應直接搭配的動詞形式。"
+  ],
+  "point": {
+   "name": "Why not + 原形動詞",
+   "formula": "Why not + 原形動詞 + ...?",
+   "tip": "Why not 可以用來自然地提出建議，意思與 Why don't you ...? 相近。"
+  },
+  "opts": {
+   "A": "buying：現在分詞或動名詞，不符合 Why not 提出建議的基本句型。",
+   "B": "to buy：不定詞，但 Why not 後面不需要加入 to。",
+   "C": "buys：第三人稱單數形式，不適用於本題的建議句型。",
+   "D": "buy：正確，Why not 後面直接使用原形動詞。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為想到 What about buying ...? 這類建議句型，但 Why not 的動詞規則不同。",
+   "B": "如果你選 B，可能是因為習慣使用 to 加原形動詞表示接下來要做的事情，但 Why not 後面不需要 to。",
+   "C": "如果你選 C，可能是因為想到一般動詞加 s 的規則，但 Why not 提出建議時使用原形動詞。"
+  },
+  "vocab": [
+   [
+    "hungry",
+    "adj.",
+    "飢餓的",
+    "be hungry 表示肚子餓"
+   ],
+   [
+    "sandwich",
+    "n.",
+    "三明治",
+    "buy a sandwich 表示買一個三明治"
+   ],
+   [
+    "convenience store",
+    "n.",
+    "便利商店",
+    "at the convenience store 表示在便利商店"
+   ]
+  ],
+  "memo": "Why not 提出建議時，後面直接接原形動詞，不加 to 或 ing。",
+  "hints": [
+   "B 正在提供解決 A 肚子餓的方法。",
+   "Why not 是一個提出建議的固定句型。",
+   "回想這個句型後面的動詞是否需要加 s、ing 或 to。"
+  ]
+ },
+ {
+  "id": "prac-g-verb-pattern-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "level": 2,
+  "stem": "Eric loves animals. He really enjoys ___ pictures of them when he visits the zoo.",
+  "options": {
+   "A": "drawing",
+   "B": "to draw",
+   "C": "draw",
+   "D": "draws"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "Eric 很喜歡動物。他去動物園時，很享受畫牠們的圖畫。",
+  "full": "Eric loves animals. He really enjoys drawing pictures of them when he visits the zoo.",
+  "steps": [
+   "① 先觀察第二句的主要動詞 enjoys，以及空格後面的 pictures。",
+   "② 關鍵字 enjoys 表示喜愛或享受某件事情。",
+   "③ 本題在測 enjoy 後面接另一個動作時的固定句型。",
+   "④ enjoy 後面接動作時應使用動名詞 V-ing，因此選擇 drawing。",
+   "⑤ to draw 是不定詞；draw 是原形動詞；draws 是第三人稱單數形式，都不符合 enjoy 的動詞句型。"
+  ],
+  "point": {
+   "name": "enjoy + V-ing",
+   "formula": "主詞 + enjoy(s) + V-ing.",
+   "tip": "enjoy 後面可以接名詞，也可以接 V-ing 表示喜歡進行某項活動。"
+  },
+  "opts": {
+   "A": "drawing：正確，enjoy 後面描述喜愛的活動時使用 V-ing。",
+   "B": "to draw：不定詞，雖然可以接在 like 或 want 後面，但不能用於本題的 enjoy 句型。",
+   "C": "draw：原形動詞，不能直接接在 enjoys 後面作為受詞。",
+   "D": "draws：第三人稱單數形式，但本句的主要動詞已經是 enjoys。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為 enjoy 和 like 的意思相近，而 like 可以接 to 加原形動詞，但 enjoy 的句型不同。",
+   "C": "如果你選 C，可能是因為熟悉 draw pictures 的搭配，但 enjoy 後面需要使用適當的動詞形式。",
+   "D": "如果你選 D，可能是因為注意到 He 是第三人稱單數，但 enjoys 已經完成主詞動詞一致的變化。"
+  },
+  "vocab": [
+   [
+    "enjoy",
+    "v.",
+    "享受；喜愛",
+    "enjoy doing something 表示喜歡做某件事"
+   ],
+   [
+    "draw",
+    "v.",
+    "畫畫；繪製",
+    "draw pictures 表示畫圖"
+   ],
+   [
+    "visit",
+    "v.",
+    "參觀；拜訪",
+    "visit the zoo 表示參觀動物園"
+   ]
+  ],
+  "memo": "enjoy 後面接活動時使用 V-ing，即使它的意思和 like 很相近。",
+  "hints": [
+   "先找出空格前面表示喜愛的動詞。",
+   "空格中的動作是 Eric 喜歡進行的活動。",
+   "enjoy 和 like 的意思相近，但兩者可以搭配的動詞形式不完全相同。"
+  ]
+ },
+ {
+  "id": "prac-g-verb-pattern-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "level": 3,
+  "stem": "Nina spent the whole afternoon ___ a birthday card for her best friend. (make)",
+  "answer": "making",
+  "accept": [],
+  "shuffle": false,
+  "tr": "Nina 花了整個下午為她最好的朋友製作生日卡片。",
+  "full": "Nina spent the whole afternoon making a birthday card for her best friend.",
+  "steps": [
+   "① 先觀察空格前面的 spent the whole afternoon。",
+   "② 關鍵字 spent 是 spend 的過去式，the whole afternoon 表示整個下午。",
+   "③ 本題在測 spend 的過去式與 spend 時間加 V-ing 的固定句型。",
+   "④ 即使 spend 已經改成過去式 spent，後面的動詞仍須使用 V-ing；make 去掉字尾 e 再加 ing，變成 making。",
+   "⑤ 常見錯誤是使用 made、to make、make 或錯寫成 makeing。"
+  ],
+  "point": {
+   "name": "spent + 時間 + V-ing",
+   "formula": "主詞 + spent + 時間 + V-ing.",
+   "tip": "spend 的時態可以改變，但後面描述花時間進行的動作時，仍然使用 V-ing。"
+  },
+  "vocab": [
+   [
+    "spend",
+    "v.",
+    "花費；度過",
+    "spent 是 spend 的不規則過去式"
+   ],
+   [
+    "whole",
+    "adj.",
+    "整個的；全部的",
+    "the whole afternoon 表示整個下午"
+   ],
+   [
+    "birthday card",
+    "n.",
+    "生日卡片",
+    "make a birthday card 表示製作生日卡片"
+   ]
+  ],
+  "memo": "即使 spend 改成過去式 spent，花時間做的事情仍然使用 V-ing。",
+  "hints": [
+   "spent 是哪一個動詞的過去式？",
+   "觀察 spent 後面的時間片語，回想這個固定句型。",
+   "make 的字尾有不發音的 e，改成 ing 形式時需要注意拼字。"
+  ]
+ },
+ {
+  "id": "prac-g-verb-pattern-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "Why not ask your teacher for help?",
+   "B": "My sister enjoys collecting stamps.",
+   "C": "We spend an hour to walk our dog every evening.",
+   "D": "It takes me ten minutes to get to school."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：何不向你的老師尋求幫助呢？\nB：我的姊姊（妹妹）喜歡集郵。\nC：我們每天傍晚花一個小時遛狗。\nD：我花十分鐘到學校。",
+  "full": "We spend an hour walking our dog every evening.",
+  "steps": [
+   "① 先找出四個句子中的固定句型，分別觀察後面的動詞形式。",
+   "② 關鍵字 Why not、enjoys、spend 和 takes 各自具有不同的搭配規則。",
+   "③ 本題在測常見動詞句型的比較，尤其是 spend 和 take 表示花費時間時的差異。",
+   "④ C 使用 spend 加時間後接 to walk，不符合固定句型，應改為 walking。",
+   "⑤ A 正確使用 Why not 加原形動詞；B 正確使用 enjoy 加 V-ing；D 正確使用 It takes 加人、時間及 to V。"
+  ],
+  "point": {
+   "name": "常見動詞句型的比較",
+   "formula": "spend + 時間 + V-ing / enjoy + V-ing / Why not + V / It takes + 人 + 時間 + to V",
+   "tip": "spend 和 take 都可以表示花費時間，但兩者的主詞與後續動詞形式不同。"
+  },
+  "opts": {
+   "A": "句子正確，Why not 後面直接使用原形動詞 ask。",
+   "B": "句子正確，enjoys 後面使用動名詞 collecting。",
+   "C": "句子錯誤，spend an hour 後面應使用 walking，而不是 to walk。",
+   "D": "句子正確，It takes me ten minutes 後面應使用 to 加原形動詞。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為認為提出建議時需要使用 to 加原形動詞，但 Why not 後面直接使用原形動詞是正確的。",
+   "B": "如果你選 B，可能是因為不確定 enjoy 後面能否接 V-ing，但 collecting 符合 enjoy 的固定句型。",
+   "D": "如果你選 D，可能是因為將 spend 的 V-ing 規則套用到 take，但 It takes 表示花費時間時應使用 to V。"
+  },
+  "vocab": [
+   [
+    "collect",
+    "v.",
+    "收集",
+    "collect stamps 表示收集郵票"
+   ],
+   [
+    "stamp",
+    "n.",
+    "郵票；印章",
+    "stamps 在本題表示郵票"
+   ],
+   [
+    "walk",
+    "v.",
+    "走路；遛",
+    "walk our dog 表示遛我們的狗"
+   ]
+  ],
+  "memo": "意思相近的動詞不一定使用相同句型，spend 接 V-ing，It takes 則接 to V。",
+  "hints": [
+   "注意題目要求找出不正確的句子。",
+   "分別檢查每個句子中的固定搭配，不要只根據中文意思判斷。",
+   "比較兩個表示花費時間的句子，想想它們後面的動詞形式是否應該相同。"
+  ]
+ },
+ {
+  "id": "prac-g-verb-pattern-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，使用 spend 和 Why not 的句型：你每天花很多時間玩電腦遊戲。何不去戶外做些運動呢？",
+  "answer": "You spend a lot of time playing computer games every day. Why not get some exercise outside?",
+  "checklist": [
+   "有沒有使用 spend a lot of time 表達「花很多時間」？",
+   "有沒有在 spend 加時間後面使用正確的 V-ing 形式？",
+   "有沒有使用 Why not 提出建議，並在後面接原形動詞？",
+   "有沒有完整表達「每天玩電腦遊戲」和「去戶外做些運動」的意思？"
+  ],
+  "shuffle": false,
+  "tr": "你每天花很多時間玩電腦遊戲。何不去戶外做些運動呢？",
+  "full": "You spend a lot of time playing computer games every day. Why not get some exercise outside?",
+  "steps": [
+   "① 先將中文分成兩句，第一句描述花費時間的習慣，第二句提出建議。",
+   "② 關鍵字「花很多時間」對應 spend a lot of time，「何不」對應 Why not。",
+   "③ 本題在測 spend 加時間再接 V-ing，以及 Why not 加原形動詞的綜合運用。",
+   "④ 第一個句子使用 spend a lot of time playing computer games，第二個句子使用 Why not get some exercise outside。",
+   "⑤ 常見錯誤是寫成 spend a lot of time to play、Why not getting 或 Why not to get，將不同固定句型的動詞形式混淆。"
+  ],
+  "point": {
+   "name": "spend 與 Why not 的綜合運用",
+   "formula": "主詞 + spend + 時間 + V-ing. / Why not + 原形動詞 + ...?",
+   "tip": "翻譯時先找出句子的核心句型，再依照各自的規則決定後面的動詞形式。"
+  },
+  "vocab": [
+   [
+    "computer game",
+    "n.",
+    "電腦遊戲",
+    "play computer games 表示玩電腦遊戲"
+   ],
+   [
+    "exercise",
+    "n.",
+    "運動；鍛鍊",
+    "get some exercise 表示做些運動"
+   ],
+   [
+    "outside",
+    "adv.",
+    "在外面；在戶外",
+    "get some exercise outside 表示在戶外做些運動"
+   ]
+  ],
+  "memo": "spend 時間後接 V-ing，Why not 後接原形動詞，兩個句型要分開記憶。",
+  "hints": [
+   "先找出兩個中文句子分別對應的英文固定句型。",
+   "「玩電腦遊戲」可以使用 play computer games，「做些運動」可以使用 get some exercise。",
+   "兩個句型後面的動詞形式不同，請分別確認 play 和 get 是否需要變化。"
+  ]
+ },
+ {
+  "id": "prac-g-conjunction-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-conjunction"
+  ],
+  "level": 1,
+  "stem": "Lisa put on her coat ___ it was cold outside.",
+  "options": {
+   "A": "but",
+   "B": "because",
+   "C": "so",
+   "D": "until"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "Lisa 穿上外套，因為外面很冷。",
+  "full": "Lisa put on her coat because it was cold outside.",
+  "steps": [
+   "① 先觀察空格前後兩個分句的意思。",
+   "② 關鍵字 put on her coat 表示穿上外套，cold outside 表示外面很冷。",
+   "③ 本題在測 because 引導原因子句的用法。",
+   "④ 外面很冷是 Lisa 穿上外套的原因，因此使用 because 連接兩個分句。",
+   "⑤ but 表示轉折；so 引導結果；until 表示直到某個時間或事件發生，都不符合本題的因果關係。"
+  ],
+  "point": {
+   "name": "because 引導原因子句",
+   "formula": "結果 + because + 原因.",
+   "tip": "because 後面的子句用來解釋前面的事情為什麼發生。"
+  },
+  "opts": {
+   "A": "but：表示「但是」，本題前後沒有轉折關係。",
+   "B": "because：正確，後面的子句解釋 Lisa 穿外套的原因。",
+   "C": "so：表示「所以」，後面應接結果，但外面很冷是原因。",
+   "D": "until：表示「直到」，不適合連接本題的因果關係。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為還不確定兩個分句的關係，可以想想穿外套和天氣寒冷是否互相矛盾。",
+   "C": "如果你選 C，可能是因為已經發現兩句有因果關係，但需要再確認原因和結果的順序。",
+   "D": "如果你選 D，可能是因為注意到穿外套與天氣有關，但本題不是在描述動作持續到什麼時候。"
+  },
+  "vocab": [
+   [
+    "put on",
+    "phr. v.",
+    "穿上；戴上",
+    "put on her coat 表示穿上她的外套"
+   ],
+   [
+    "coat",
+    "n.",
+    "外套",
+    "her coat 是本句的受詞"
+   ],
+   [
+    "outside",
+    "adv.",
+    "在外面",
+    "cold outside 表示外面很冷"
+   ]
+  ],
+  "memo": "because 後面接原因，回答「為什麼會這樣」。",
+  "hints": [
+   "想想 Lisa 為什麼需要穿外套。",
+   "外面很冷是穿外套的原因，還是結果？",
+   "選擇能夠引導原因子句的連接詞。"
+  ]
+ },
+ {
+  "id": "prac-g-conjunction-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-conjunction"
+  ],
+  "level": 2,
+  "stem": "The last train had already left. ___, we took a taxi home.",
+  "options": {
+   "A": "However",
+   "B": "Until",
+   "C": "Because",
+   "D": "Therefore"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "末班火車已經開走了。因此，我們搭計程車回家。",
+  "full": "The last train had already left. Therefore, we took a taxi home.",
+  "steps": [
+   "① 先閱讀兩個完整句子，判斷它們之間的邏輯關係。",
+   "② 關鍵字 the last train 和 took a taxi home 說明交通方式的改變。",
+   "③ 本題在測轉承副詞 therefore 表示結果的用法。",
+   "④ 因為末班火車已經開走，所以我們改搭計程車，第二句是第一句造成的結果。",
+   "⑤ However 表示轉折；Until 和 Because 是從屬連接詞，無法以本題的標點與句型直接連接兩個完整句子。"
+  ],
+  "point": {
+   "name": "Therefore 表示因果結果",
+   "formula": "原因句. Therefore, 結果句.",
+   "tip": "therefore 是轉承副詞，常放在新句子的開頭，後面加逗號。"
+  },
+  "opts": {
+   "A": "However：表示「然而」，本題兩句是因果關係，而非轉折關係。",
+   "B": "Until：表示「直到」，不符合句意，也不能以本題的方式單獨使用。",
+   "C": "Because：引導原因子句，但第二句是結果，且標點不符合 because 的用法。",
+   "D": "Therefore：正確，表示搭計程車是錯過末班火車所造成的結果。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為注意到交通方式改變了，但這個改變其實是前一句所造成的結果。",
+   "B": "如果你選 B，可能是因為看到火車離開與時間有關，但本題重點是事情之間的因果關係。",
+   "C": "如果你選 C，可能是因為已經看出因果關係，但還需要分辨第二句是原因還是結果。"
+  },
+  "vocab": [
+   [
+    "train",
+    "n.",
+    "火車",
+    "the last train 表示末班火車"
+   ],
+   [
+    "taxi",
+    "n.",
+    "計程車",
+    "take a taxi 表示搭計程車"
+   ],
+   [
+    "therefore",
+    "adv.",
+    "因此；所以",
+    "用於連接前面的原因與後面的結果"
+   ]
+  ],
+  "memo": "Therefore 用來引出結果，常使用「原因句. Therefore, 結果句.」的結構。",
+  "hints": [
+   "想想為什麼他們最後選擇搭計程車。",
+   "第二句是第一句造成的結果，還是與第一句相反的事情？",
+   "注意空格前是句號、空格後是逗號，需要選擇適合的轉承副詞。"
+  ]
+ },
+ {
+  "id": "prac-g-conjunction-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-conjunction"
+  ],
+  "level": 2,
+  "stem": "A: Did you buy that blue jacket?\nB: No. I liked it very much, ___ it was too expensive for me.",
+  "options": {
+   "A": "but",
+   "B": "so",
+   "C": "because",
+   "D": "until"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "A：你有買那件藍色夾克嗎？\nB：沒有。我非常喜歡它，但對我來說太貴了。",
+  "full": "A: Did you buy that blue jacket?\nB: No. I liked it very much, but it was too expensive for me.",
+  "steps": [
+   "① 先觀察 B 的回答，了解他喜歡夾克卻沒有購買。",
+   "② 關鍵字 liked it very much 和 too expensive 表示喜愛與價格負擔之間的落差。",
+   "③ 本題在測連接詞 but 表示轉折的用法。",
+   "④ 前半句表達喜歡，後半句說明無法購買的阻礙，因此使用 but 表示轉折。",
+   "⑤ so 表示結果；because 表示原因；until 表示動作持續的終點，都不符合本題前後分句的關係。"
+  ],
+  "point": {
+   "name": "but 表示轉折",
+   "formula": "完整子句, but + 完整子句.",
+   "tip": "當後半句與前半句的期待不同，或出現相反的情況時，可以使用 but。"
+  },
+  "opts": {
+   "A": "but：正確，表示雖然喜歡夾克，卻因為價格太高而沒有購買。",
+   "B": "so：表示「所以」，但喜歡夾克並不會造成夾克價格太高。",
+   "C": "because：表示「因為」，但本題並不是說因為夾克太貴才喜歡它。",
+   "D": "until：表示「直到」，本題沒有描述動作持續到某個時間。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為注意到價格影響購買決定，但空格連接的是喜歡夾克與價格太高這兩個分句。",
+   "C": "如果你選 C，可能是因為想解釋沒有購買的原因，可以再仔細確認空格前面的句子實際上在說什麼。",
+   "D": "如果你選 D，可能是因為還不熟悉 until 的使用時機，可以想想本題是否有明確的時間終點。"
+  },
+  "vocab": [
+   [
+    "jacket",
+    "n.",
+    "夾克；短外套",
+    "that blue jacket 表示那件藍色夾克"
+   ],
+   [
+    "expensive",
+    "adj.",
+    "昂貴的",
+    "too expensive 表示價格太高"
+   ],
+   [
+    "very much",
+    "adv.",
+    "非常；很",
+    "liked it very much 表示非常喜歡它"
+   ]
+  ],
+  "memo": "前後句出現期待與現實的落差時，可以使用 but 表示轉折。",
+  "hints": [
+   "B 喜歡那件夾克，最後卻沒有買。",
+   "喜歡某件商品與無法負擔它的價格，形成什麼關係？",
+   "選擇表示「但是」或轉折關係的連接詞。"
+  ]
+ },
+ {
+  "id": "prac-g-conjunction-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-conjunction"
+  ],
+  "level": 3,
+  "stem": "The children stayed at the playground ___ their parents came to pick them up. (直到)",
+  "answer": "until",
+  "accept": [
+   "till"
+  ],
+  "shuffle": false,
+  "tr": "孩子們一直待在遊樂場，直到他們的父母來接他們。",
+  "full": "The children stayed at the playground until their parents came to pick them up.",
+  "steps": [
+   "① 先觀察前半句的 stayed 和後半句父母前來接孩子的動作。",
+   "② 關鍵字 stayed 表示持續停留，中文提示「直到」指出動作的終點。",
+   "③ 本題在測 until 引導時間子句的用法。",
+   "④ 孩子們持續待在遊樂場，父母來接他們是這段停留的時間終點，因此填入 until。",
+   "⑤ 常見錯誤是使用 before、after 或 because，這些連接詞無法完整表達動作一直持續到某個事件發生的意思。"
+  ],
+  "point": {
+   "name": "until 表示持續到某個時間點",
+   "formula": "持續性動作 + until + 時間子句.",
+   "tip": "until 後面可以接時間，也可以接完整的子句，表示前面的動作持續到何時。"
+  },
+  "vocab": [
+   [
+    "stay",
+    "v.",
+    "停留；待在",
+    "stayed 是 stay 的過去式"
+   ],
+   [
+    "playground",
+    "n.",
+    "遊樂場；遊戲場",
+    "at the playground 表示在遊樂場"
+   ],
+   [
+    "pick up",
+    "phr. v.",
+    "接送；撿起",
+    "pick them up 在本題表示來接他們"
+   ]
+  ],
+  "memo": "until 表示前面的動作或狀態一直持續到後面的時間或事件。",
+  "hints": [
+   "孩子們不是立刻離開，而是持續待在遊樂場。",
+   "父母來接他們是這段停留的結束時間。",
+   "回想表示「直到某個事件發生」的英文時間連接詞。"
+  ]
+ },
+ {
+  "id": "prac-g-conjunction-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-conjunction"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "Because I felt sick, I went to see a doctor.",
+   "B": "The shop was closed, so we went somewhere else.",
+   "C": "Because the room was dark, so I turned on the light.",
+   "D": "The test was difficult. However, I finished it on time."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：因為我身體不舒服，所以我去看醫生。\nB：商店關門了，所以我們去了別的地方。\nC：因為房間很暗，所以我打開了燈。\nD：考試很難。然而，我還是準時完成了。",
+  "full": "Because the room was dark, I turned on the light.",
+  "steps": [
+   "① 先觀察每個句子使用的連接詞或轉承副詞。",
+   "② 關鍵字 Because、so 和 However 分別用來表達原因、結果與轉折。",
+   "③ 本題在測英文因果句型與轉承詞的正確使用。",
+   "④ C 同時使用 Because 和 so 連接同一組原因與結果，不符合標準英文句型，應刪除其中一個。",
+   "⑤ A 正確使用 Because 引導原因；B 正確使用 so 引導結果；D 正確使用 However 表示轉折。"
+  ],
+  "point": {
+   "name": "because 與 so 不重複使用",
+   "formula": "Because + 原因, 結果. / 原因, so + 結果.",
+   "tip": "中文常說「因為……所以……」，但標準英文連接同一組因果子句時，通常只使用 because 或 so 其中一個。"
+  },
+  "opts": {
+   "A": "句子正確，Because 引導原因子句，後面直接接結果子句。",
+   "B": "句子正確，前面是商店關門的原因，so 後面接結果。",
+   "C": "句子錯誤，同一組因果子句不應同時使用 Because 和 so。",
+   "D": "句子正確，However 放在新句子開頭並加上逗號，表示轉折。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為習慣中文的「因為……所以……」，覺得英文少了 so，但 Because 已經能建立完整的因果關係。",
+   "B": "如果你選 B，可能是因為認為因果句一定需要 because，但使用 so 引導結果也是正確的。",
+   "D": "如果你選 D，可能是因為不確定 However 的標點用法，但句號後使用 However 並加逗號是正確的。"
+  },
+  "vocab": [
+   [
+    "somewhere else",
+    "adv.",
+    "別的地方",
+    "went somewhere else 表示去了別的地方"
+   ],
+   [
+    "turn on",
+    "phr. v.",
+    "打開；開啟",
+    "turn on the light 表示開燈"
+   ],
+   [
+    "on time",
+    "adv.",
+    "準時",
+    "finish something on time 表示準時完成某事"
+   ]
+  ],
+  "memo": "英文連接同一組原因與結果時，because 和 so 選一個使用即可。",
+  "hints": [
+   "注意題目要求找出錯誤的句子。",
+   "檢查是否有句子使用了不必要的重複連接詞。",
+   "想想中文的「因為……所以……」能不能直接將兩個連接詞都翻進英文句子。"
+  ]
+ },
+ {
+  "id": "prac-g-conjunction-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-conjunction"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，第一句使用 so，第二句使用 however：我的手機沒電了，所以我無法打電話給媽媽。然而，我的朋友讓我使用他的手機。",
+  "answer": "My phone ran out of battery, so I couldn't call my mom. However, my friend let me use his phone.",
+  "checklist": [
+   "有沒有先寫出手機沒電的原因，再使用 so 引導結果？",
+   "有沒有使用 However 開啟第二個句子，並在後面加逗號？",
+   "有沒有使用過去式描述已經發生的事情？",
+   "有沒有完整表達朋友提供手機使用的轉折情況？"
+  ],
+  "shuffle": false,
+  "tr": "我的手機沒電了，所以我無法打電話給媽媽。然而，我的朋友讓我使用他的手機。",
+  "full": "My phone ran out of battery, so I couldn't call my mom. However, my friend let me use his phone.",
+  "steps": [
+   "① 先將中文內容分成原因、結果及後續轉折三個部分。",
+   "② 關鍵字「所以」表示因果結果，「然而」表示與原先情況不同的發展。",
+   "③ 本題在測 so 和 however 的綜合運用，以及兩者的標點差異。",
+   "④ 第一個句子使用 so 連接手機沒電與無法打電話的因果關係，第二個句子使用 However 引出朋友提供的幫助。",
+   "⑤ 常見錯誤是將 so 和 because 重複使用、忘記 However 後面的逗號，或將 However 當成 but 直接用逗號連接兩個完整子句。"
+  ],
+  "point": {
+   "name": "因果與轉折的綜合運用",
+   "formula": "原因, so + 結果. However, + 轉折內容.",
+   "tip": "so 是連接詞，however 是轉承副詞，兩者的句型與標點使用方式不同。"
+  },
+  "vocab": [
+   [
+    "out of power",
+    "phr.",
+    "沒電",
+    "be out of power 表示裝置沒有電力"
+   ],
+   [
+    "call",
+    "v.",
+    "打電話",
+    "call my mom 表示打電話給媽媽"
+   ],
+   [
+    "let",
+    "v.",
+    "讓；允許",
+    "let me use 表示讓我使用，let 後面接人與原形動詞"
+   ]
+  ],
+  "memo": "so 引出結果，however 引出轉折，使用時也要注意標點符號。",
+  "hints": [
+   "先判斷哪一件事情是原因，哪一件事情是結果。",
+   "「手機沒電」可以使用 be out of power，「無法打電話」可以使用 couldn't call。",
+   "將因果關係放在第一個句子，朋友提供幫助的內容放在第二個句子，並注意轉承副詞的標點。"
+  ]
+ },
+ {
+  "id": "prac-g-preposition-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-preposition"
+  ],
+  "level": 1,
+  "stem": "The swimming lesson starts ___ nine o'clock in the morning.",
+  "options": {
+   "A": "on",
+   "B": "in",
+   "C": "at",
+   "D": "for"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "游泳課在早上九點開始。",
+  "full": "The swimming lesson starts at nine o'clock in the morning.",
+  "steps": [
+   "① 先觀察空格後面的時間片語 nine o'clock。",
+   "② 關鍵字 nine o'clock 表示明確的時刻，也就是九點整。",
+   "③ 本題在測時間介系詞 at、on 和 in 的差異。",
+   "④ 表達明確的鐘點時間時，應使用介系詞 at。",
+   "⑤ on 通常接星期或日期；in 通常接月份、年份或一天中的時段；for 則可以表示持續多久。"
+  ],
+  "point": {
+   "name": "時間介系詞 at",
+   "formula": "at + 明確時刻.",
+   "tip": "at 常用於精確的時間點，例如 at six o'clock、at noon 和 at midnight。"
+  },
+  "opts": {
+   "A": "on：通常用於星期、日期或特定日期的早上、下午，不直接搭配鐘點。",
+   "B": "in：通常用於較大的時間範圍，不直接搭配 nine o'clock。",
+   "C": "at：正確，nine o'clock 是明確的鐘點時間。",
+   "D": "for：可以表示一段持續的時間，但九點是時間點，不是時間長度。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得 on 可以搭配時間，但還需要分辨日期與鐘點的差異。",
+   "B": "如果你選 B，可能是因為看到後面的 in the morning，但 nine o'clock 本身需要使用不同的時間介系詞。",
+   "D": "如果你選 D，可能是因為將時間點和時間長度混淆，可以比較 nine o'clock 和 nine hours 的意思。"
+  },
+  "vocab": [
+   [
+    "lesson",
+    "n.",
+    "課程；一堂課",
+    "swimming lesson 表示游泳課"
+   ],
+   [
+    "start",
+    "v.",
+    "開始",
+    "starts 表示課程開始"
+   ],
+   [
+    "o'clock",
+    "adv.",
+    "……點整",
+    "nine o'clock 表示九點整"
+   ]
+  ],
+  "memo": "精確鐘點用 at，星期和日期用 on，月份、年份及一般時段用 in。",
+  "hints": [
+   "先確認空格後面是鐘點、日期，還是一段時間。",
+   "nine o'clock 表示一個明確的時間點。",
+   "回想 at、on 和 in 之中，哪一個通常搭配精確的鐘點。"
+  ]
+ },
+ {
+  "id": "prac-g-preposition-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-preposition"
+  ],
+  "level": 2,
+  "stem": "Our school sports day is ___ October 15, and the first race begins at eight.",
+  "options": {
+   "A": "on",
+   "B": "at",
+   "C": "in",
+   "D": "between"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "我們學校的運動會在十月十五日舉行，第一場賽跑在八點開始。",
+  "full": "Our school sports day is on October 15, and the first race begins at eight.",
+  "steps": [
+   "① 先觀察空格後面的 October 15，並比較後半句的 at eight。",
+   "② 關鍵字 October 15 是特定日期，eight 在本題表示鐘點。",
+   "③ 本題在測日期與鐘點所搭配的時間介系詞。",
+   "④ October 15 不只是月份，而是明確的日期，因此使用 on。",
+   "⑤ at 用於鐘點；in 可以搭配單獨的月份 October，但不直接搭配特定日期 October 15；between 則表示在兩者之間。"
+  ],
+  "point": {
+   "name": "時間介系詞 on 與 in",
+   "formula": "on + 特定日期 / in + 月份或年份.",
+   "tip": "只有月份時使用 in，但月份加上日期後，就應使用 on。"
+  },
+  "opts": {
+   "A": "on：正確，October 15 是特定日期。",
+   "B": "at：適合搭配明確鐘點，例如本句後面的 at eight。",
+   "C": "in：可以搭配 October，但 October 15 是特定日期，因此不適合。",
+   "D": "between：表示在兩個時間點之間，本題只有一個特定日期。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為注意到日期也是明確的時間，但英文會區分鐘點和日期的介系詞。",
+   "C": "如果你選 C，可能是因為看到 October 就想到月份使用 in，但還需要注意後面的日期 15。",
+   "D": "如果你選 D，可能是因為知道 between 可以用於時間，但它通常需要兩個時間點作為範圍。"
+  },
+  "vocab": [
+   [
+    "sports day",
+    "n.",
+    "運動會",
+    "school sports day 表示學校運動會"
+   ],
+   [
+    "October",
+    "n.",
+    "十月",
+    "October 15 表示十月十五日"
+   ],
+   [
+    "race",
+    "n.",
+    "競賽；賽跑",
+    "the first race 表示第一場賽跑"
+   ]
+  ],
+  "memo": "月份單獨出現用 in，月份加上明確日期則使用 on。",
+  "hints": [
+   "October 後面還有一個數字 15。",
+   "這個時間片語表示整個月份，還是某一天？",
+   "比較日期與後半句鐘點的差異，選擇專門搭配特定日期的介系詞。"
+  ]
+ },
+ {
+  "id": "prac-g-preposition-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-preposition"
+  ],
+  "level": 2,
+  "stem": "A: Where is the bookstore?\nB: It's ___ the bank and the bakery. The bank is on its left, and the bakery is on its right.",
+  "options": {
+   "A": "across from",
+   "B": "behind",
+   "C": "in front of",
+   "D": "between"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "A：書店在哪裡？\nB：它在銀行和麵包店之間。銀行在它的左邊，麵包店在它的右邊。",
+  "full": "A: Where is the bookstore?\nB: It's between the bank and the bakery. The bank is on its left, and the bakery is on its right.",
+  "steps": [
+   "① 先閱讀 B 提供的完整位置資訊，不要只看空格前後的單字。",
+   "② 關鍵字 on its left 和 on its right 表示兩間店分別位於書店的左右兩側。",
+   "③ 本題在測位置介系詞 between 的用法。",
+   "④ 銀行在左邊、麵包店在右邊，代表書店位於兩者中間，因此使用 between。",
+   "⑤ across from 表示在對面；behind 表示在後面；in front of 表示在前面，都不符合左右兩側的位置描述。"
+  ],
+  "point": {
+   "name": "between A and B",
+   "formula": "主詞 + be + between A and B.",
+   "tip": "描述某人或某物位於兩個明確的人、事物或地點之間時，可以使用 between A and B。"
+  },
+  "opts": {
+   "A": "across from：表示在對面，但題目描述的是左右兩側的位置。",
+   "B": "behind：表示在後方，與題目提供的位置不符。",
+   "C": "in front of：表示在前方，無法表達書店位於兩間店中間的意思。",
+   "D": "between：正確，書店位於銀行與麵包店之間。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為熟悉描述商店位置的 across from，但可以再確認題目是否提到街道對面。",
+   "B": "如果你選 B，可能是因為還不確定各間店的位置，可以試著依照左右資訊畫出簡單的位置圖。",
+   "C": "如果你選 C，可能是因為將前後位置與左右位置混淆，可以重新閱讀最後一句的方向提示。"
+  },
+  "vocab": [
+   [
+    "bookstore",
+    "n.",
+    "書店",
+    "the bookstore 是本題要尋找的地點"
+   ],
+   [
+    "bank",
+    "n.",
+    "銀行",
+    "位於書店的左邊"
+   ],
+   [
+    "bakery",
+    "n.",
+    "麵包店",
+    "位於書店的右邊"
+   ]
+  ],
+  "memo": "某個地點位於 A 和 B 中間時，可以使用 between A and B。",
+  "hints": [
+   "先找出銀行與麵包店分別在哪一側。",
+   "試著在腦中畫出三間店由左到右的排列順序。",
+   "選擇能夠搭配 A and B，並表示位於兩者中間的介系詞。"
+  ]
+ },
+ {
+  "id": "prac-g-preposition-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-preposition"
+  ],
+  "level": 3,
+  "stem": "The little boy can swim ___ a fish. He moves very quickly in the water. (像……一樣)",
+  "answer": "like",
+  "accept": [],
+  "shuffle": false,
+  "tr": "這個小男孩可以像魚一樣游泳。他在水中移動得非常快。",
+  "full": "The little boy can swim like a fish. He moves very quickly in the water.",
+  "steps": [
+   "① 先觀察空格前面的動詞 swim，以及後面的名詞片語 a fish。",
+   "② 關鍵字 a fish 和 very quickly 表示男孩游泳的方式與魚相似。",
+   "③ 本題在測 like 作為介系詞時表示相似性的用法。",
+   "④ 本句不是說男孩喜歡魚，而是形容他游泳的方式像魚一樣，因此填入 like。",
+   "⑤ 常見錯誤是使用 as、likes 或 alike；這些字的詞性或搭配方式不符合本題的句型與意思。"
+  ],
+  "point": {
+   "name": "like 作為介系詞",
+   "formula": "動詞 + like + 名詞 / 代名詞.",
+   "tip": "like 不只有「喜歡」的動詞用法，也可以當介系詞，表示「像……一樣」。"
+  },
+  "vocab": [
+   [
+    "swim",
+    "v.",
+    "游泳",
+    "can swim 表示能夠游泳"
+   ],
+   [
+    "fish",
+    "n.",
+    "魚",
+    "a fish 是用來比較的對象"
+   ],
+   [
+    "quickly",
+    "adv.",
+    "快速地",
+    "修飾動詞 moves，表示移動得很快"
+   ]
+  ],
+  "memo": "like 後面接名詞來比較相似性時，是表示「像……一樣」的介系詞。",
+  "hints": [
+   "男孩游泳的方式與魚很相似。",
+   "空格需要的是介系詞，而不是另一個主要動詞。",
+   "回想哪個常見英文單字除了表示「喜歡」，也能表示「像……一樣」。"
+  ]
+ },
+ {
+  "id": "prac-g-preposition-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-preposition"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "My piano lesson is on Friday afternoon.",
+   "B": "The supermarket is across the street from the post office.",
+   "C": "We usually go camping in August.",
+   "D": "The meeting begins on 10:30 a.m."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：我的鋼琴課在星期五下午。\nB：超級市場在郵局的街道對面。\nC：我們通常在八月去露營。\nD：會議在上午十點半開始。",
+  "full": "The meeting begins at 10:30 a.m.",
+  "steps": [
+   "① 先觀察每個句子的介系詞，以及介系詞後面接的內容。",
+   "② 關鍵字 Friday afternoon、August 和 10:30 a.m. 分別表示特定日期的時段、月份與鐘點。",
+   "③ 本題在測時間與位置介系詞的錯誤辨識。",
+   "④ D 的 10:30 a.m. 是精確的鐘點，應使用 at，而不是 on。",
+   "⑤ A 的 on Friday afternoon、B 的 across the street from 和 C 的 in August 都是正確的介系詞搭配。"
+  ],
+  "point": {
+   "name": "時間與位置介系詞的辨識",
+   "formula": "at + 鐘點 / on + 星期或日期 / in + 月份或年份 / across from + 地點.",
+   "tip": "一般的 afternoon 使用 in，但指定某一天的下午，例如 Friday afternoon，則使用 on。"
+  },
+  "opts": {
+   "A": "句子正確，Friday afternoon 是特定星期的下午，因此使用 on。",
+   "B": "句子正確，across the street from 表示位於某個地點的街道對面。",
+   "C": "句子正確，August 是月份，因此使用 in。",
+   "D": "句子錯誤，10:30 a.m. 是明確鐘點，應使用 at。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得 in the afternoon，但加上 Friday 指定星期後，就應使用 on。",
+   "B": "如果你選 B，可能是因為只熟悉 across from，但 across the street from 也是自然且正確的位置表達方式。",
+   "C": "如果你選 C，可能是因為還不熟悉月份的介系詞，可以記住單獨的月份通常搭配 in。"
+  },
+  "vocab": [
+   [
+    "post office",
+    "n.",
+    "郵局",
+    "the post office 是用來描述相對位置的地點"
+   ],
+   [
+    "camping",
+    "n.",
+    "露營",
+    "go camping 表示去露營"
+   ],
+   [
+    "meeting",
+    "n.",
+    "會議",
+    "the meeting 是 D 選項的主詞"
+   ]
+  ],
+  "memo": "判斷時間介系詞時，先分辨後面是鐘點、特定日期，還是較大的時間範圍。",
+  "hints": [
+   "題目要求找出不正確的句子。",
+   "逐一確認時間片語所代表的時間範圍。",
+   "特別檢查表示精確鐘點的句子是否使用了正確的介系詞。"
+  ]
+ },
+ {
+  "id": "prac-g-preposition-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-preposition"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文：我們星期六下午三點在博物館見面。博物館在醫院的對面。",
+  "answer": "We will meet at the museum at three o'clock on Saturday afternoon. The museum is across from the hospital.",
+  "checklist": [
+   "有沒有使用正確的時間介系詞搭配 three o'clock？",
+   "有沒有使用正確的時間介系詞搭配 Saturday afternoon？",
+   "有沒有使用 at the museum 表達見面的地點？",
+   "有沒有使用 across from 表達博物館位於醫院對面？"
+  ],
+  "shuffle": false,
+  "tr": "我們星期六下午三點在博物館見面。博物館在醫院的對面。",
+  "full": "We will meet at the museum at three o'clock on Saturday afternoon. The museum is across from the hospital.",
+  "steps": [
+   "① 先將中文資訊分成見面地點、鐘點、星期及兩個建築物的相對位置。",
+   "② 關鍵字「三點」是明確鐘點，「星期六下午」是特定星期的時段，「對面」是位置關係。",
+   "③ 本題在測時間介系詞 at、on，以及位置介系詞 at 和 across from 的綜合運用。",
+   "④ 使用 at the museum 表達見面地點、at three o'clock 表達鐘點、on Saturday afternoon 表達特定星期的時段，再使用 across from 描述博物館的位置。",
+   "⑤ 常見錯誤是使用 on three o'clock、in Saturday afternoon，或將 across from 誤寫成 next to 或 across of。"
+  ],
+  "point": {
+   "name": "時間與位置介系詞的綜合運用",
+   "formula": "at + 地點或鐘點 / on + 特定星期的時段 / across from + 地點.",
+   "tip": "同一句話中可以使用多個介系詞，每個介系詞都應依照後面的時間或位置資訊決定。"
+  },
+  "vocab": [
+   [
+    "meet",
+    "v.",
+    "見面；遇見",
+    "meet at a place 表示在某個地點見面"
+   ],
+   [
+    "museum",
+    "n.",
+    "博物館",
+    "at the museum 表示在博物館"
+   ],
+   [
+    "hospital",
+    "n.",
+    "醫院",
+    "across from the hospital 表示在醫院對面"
+   ]
+  ],
+  "memo": "鐘點用 at，特定星期的時段用 on，描述地點在對面則使用 across from。",
+  "hints": [
+   "先將博物館、醫院、星期六下午和三點分別翻成英文。",
+   "三點是鐘點，星期六下午是特定星期的時段，兩者需要不同的時間介系詞。",
+   "第二句描述兩個建築物的相對位置，注意「在對面」和「在旁邊」的英文片語不同。"
+  ]
+ },
+ {
+  "id": "prac-g-wh-question-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-wh-question"
+  ],
+  "level": 1,
+  "stem": "A: ___ is the woman at the door?\nB: She is our new English teacher.",
+  "options": {
+   "A": "What",
+   "B": "Who",
+   "C": "Where",
+   "D": "How"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "A：門口的那位女士是誰？\nB：她是我們的新英文老師。",
+  "full": "A: Who is the woman at the door?\nB: She is our new English teacher.",
+  "steps": [
+   "① 先閱讀 B 的回答，確認回答提供了哪一類資訊。",
+   "② 關鍵字 our new English teacher 說明那位女士的身分。",
+   "③ 本題在測詢問人物身分時使用的疑問詞。",
+   "④ B 的回答指出那位女士是誰，因此使用 Who。",
+   "⑤ What 詢問事物或內容；Where 詢問地點；How 詢問方式或狀態，都不符合本題詢問人物身分的目的。"
+  ],
+  "point": {
+   "name": "Who 詢問人物身分",
+   "formula": "Who + be 動詞 + 主詞?",
+   "tip": "當回答提供某人的姓名、身分或與其他人的關係時，通常使用 Who 提問。"
+  },
+  "opts": {
+   "A": "What：詢問事物、內容或種類，不適合本題詢問特定人物身分的情境。",
+   "B": "Who：正確，用來詢問某人是誰。",
+   "C": "Where：詢問地點，但回答並未說明女士在哪裡。",
+   "D": "How：詢問方式或狀態，但回答提供的是人物身分。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為習慣使用 What is 開頭的問句，但本題要詢問的是一位人物的身分。",
+   "C": "如果你選 C，可能是因為注意到 at the door 是地點片語，但問句已經提供地點，不需要再詢問位置。",
+   "D": "如果你選 D，可能是因為還不熟悉各個疑問詞的功能，可以先從回答提供的資訊判斷。"
+  },
+  "vocab": [
+   [
+    "woman",
+    "n.",
+    "女士；女性",
+    "the woman 表示那位女士"
+   ],
+   [
+    "door",
+    "n.",
+    "門",
+    "at the door 表示在門口"
+   ],
+   [
+    "teacher",
+    "n.",
+    "老師",
+    "our new English teacher 說明女士的身分"
+   ]
+  ],
+  "memo": "回答告訴你某人是誰，就使用 Who 詢問人物身分。",
+  "hints": [
+   "先看 B 的回答，而不是急著完成 A 的問句。",
+   "B 告訴我們那位女士的身分。",
+   "選擇專門用來詢問人物身分的疑問詞。"
+  ]
+ },
+ {
+  "id": "prac-g-wh-question-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-wh-question"
+  ],
+  "level": 2,
+  "stem": "A: ___ did you put my glasses?\nB: I put them on the shelf next to your bed.",
+  "options": {
+   "A": "Who",
+   "B": "When",
+   "C": "What",
+   "D": "Where"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "A：你把我的眼鏡放在哪裡了？\nB：我把它們放在你床旁邊的架子上。",
+  "full": "A: Where did you put my glasses?\nB: I put them on the shelf next to your bed.",
+  "steps": [
+   "① 先閱讀 B 的回答，找出回答中最重要的資訊。",
+   "② 關鍵字 on the shelf next to your bed 是描述眼鏡位置的片語。",
+   "③ 本題在測詢問地點或物品位置的 Wh- 疑問句。",
+   "④ B 告訴 A 眼鏡被放在哪裡，因此使用 Where 搭配 did、主詞和原形動詞 put。",
+   "⑤ Who 詢問人物；When 詢問時間；What 詢問事物或內容，都無法對應本題的位置資訊。"
+  ],
+  "point": {
+   "name": "Where 詢問地點",
+   "formula": "Where + do / does / did + 主詞 + 原形動詞 ...?",
+   "tip": "回答出現 on、in、at、next to 等描述位置的片語時，可以優先考慮 Where。"
+  },
+  "opts": {
+   "A": "Who：詢問人物，但 B 並未提供新的身分資訊。",
+   "B": "When：詢問時間，但回答沒有說明何時放置眼鏡。",
+   "C": "What：詢問事物，但問句已經指出要找的物品是 my glasses。",
+   "D": "Where：正確，用來詢問眼鏡被放置的位置。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為回答中出現 I，但問句已經使用 you 指出放置眼鏡的人。",
+   "B": "如果你選 B，可能是因為注意到 did 表示過去，但過去式問句不一定是在詢問時間。",
+   "C": "如果你選 C，可能是因為注意到 glasses 是物品，但 A 已經知道要找什麼，真正缺少的是物品的位置。"
+  },
+  "vocab": [
+   [
+    "glasses",
+    "n.",
+    "眼鏡",
+    "my glasses 表示我的眼鏡，通常使用複數形式"
+   ],
+   [
+    "put",
+    "v.",
+    "放置",
+    "put 的原形與過去式拼法相同"
+   ],
+   [
+    "shelf",
+    "n.",
+    "架子；層架",
+    "on the shelf 表示在架子上"
+   ]
+  ],
+  "memo": "問句已經指出物品，回答再補充物品的位置時，使用 Where。",
+  "hints": [
+   "A 已經知道自己要找的是眼鏡。",
+   "B 提供了一個包含 on 和 next to 的位置片語。",
+   "選擇用來詢問某人或某物所在位置的疑問詞。"
+  ]
+ },
+ {
+  "id": "prac-g-wh-question-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-wh-question"
+  ],
+  "level": 2,
+  "stem": "A: ___ does your mother get to work every day?\nB: She takes the MRT.",
+  "options": {
+   "A": "How",
+   "B": "Where",
+   "C": "When",
+   "D": "Why"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "A：你的媽媽每天怎麼去上班？\nB：她搭捷運。",
+  "full": "A: How does your mother get to work every day?\nB: She takes the MRT.",
+  "steps": [
+   "① 先觀察 A 詢問的動作 get to work，以及 B 的回答。",
+   "② 關鍵字 takes the MRT 表示搭乘捷運，是一種交通方式。",
+   "③ 本題在測 How 詢問方式或方法的用法。",
+   "④ B 提供的是媽媽前往工作地點的交通方式，因此使用 How。",
+   "⑤ Where 詢問地點；When 詢問時間；Why 詢問原因，都無法對應搭乘捷運這項資訊。"
+  ],
+  "point": {
+   "name": "How 詢問方式",
+   "formula": "How + do / does / did + 主詞 + 原形動詞 ...?",
+   "tip": "當回答提供交通工具、操作方法或完成事情的方式時，通常使用 How。"
+  },
+  "opts": {
+   "A": "How：正確，用來詢問媽媽如何前往工作地點。",
+   "B": "Where：詢問地點，但搭捷運是一種交通方式，而不是工作地點。",
+   "C": "When：詢問時間，但 B 沒有提供上班的時間。",
+   "D": "Why：詢問原因，但 B 並未解釋媽媽為什麼要上班。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為 get to work 涉及前往某個地點，但回答強調的是如何到達，而不是目的地。",
+   "C": "如果你選 C，可能是因為注意到 every day 是時間片語，但這項時間資訊已經出現在問句中。",
+   "D": "如果你選 D，可能是因為將「怎麼做」與「為什麼做」混淆，可以再觀察 B 是否提供了原因。"
+  },
+  "vocab": [
+   [
+    "get to",
+    "phr. v.",
+    "到達",
+    "get to work 表示到達工作地點"
+   ],
+   [
+    "MRT",
+    "n.",
+    "捷運",
+    "take the MRT 表示搭乘捷運"
+   ],
+   [
+    "every day",
+    "adv.",
+    "每天",
+    "表示經常發生的日常習慣"
+   ]
+  ],
+  "memo": "回答提供交通方式或做事方法時，使用 How，而不是 Where 或 Why。",
+  "hints": [
+   "B 的回答提到一種交通工具。",
+   "A 想知道的不是媽媽在哪裡工作，而是她如何前往工作地點。",
+   "選擇表示「如何；怎麼」的疑問詞。"
+  ]
+ },
+ {
+  "id": "prac-g-wh-question-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-wh-question"
+  ],
+  "level": 3,
+  "stem": "A: ___ are you making for the school fair?\nB: I'm making some paper flowers. (詢問正在製作的物品)",
+  "answer": "What",
+  "accept": [
+   "what"
+  ],
+  "shuffle": false,
+  "tr": "A：你正在為學校園遊會製作什麼？\nB：我正在製作一些紙花。",
+  "full": "A: What are you making for the school fair?\nB: I'm making some paper flowers.",
+  "steps": [
+   "① 先觀察 B 的回答，找出動詞 making 後面的受詞。",
+   "② 關鍵字 some paper flowers 表示正在製作的物品。",
+   "③ 本題在測 What 詢問事物或動作內容的用法。",
+   "④ A 想知道 B 正在製作什麼東西，因此使用 What 放在現在進行式問句的句首。",
+   "⑤ 常見錯誤是使用 How 詢問製作方式、Why 詢問製作原因，或 Where 詢問製作地點。"
+  ],
+  "point": {
+   "name": "What 搭配現在進行式",
+   "formula": "What + am / is / are + 主詞 + V-ing ...?",
+   "tip": "想知道某人正在做什麼或製作什麼時，可以使用 What 搭配現在進行式。"
+  },
+  "vocab": [
+   [
+    "make",
+    "v.",
+    "製作",
+    "making 是 make 的現在分詞"
+   ],
+   [
+    "school fair",
+    "n.",
+    "學校園遊會",
+    "for the school fair 表示為學校園遊會準備"
+   ],
+   [
+    "paper flower",
+    "n.",
+    "紙花",
+    "some paper flowers 表示一些紙花"
+   ]
+  ],
+  "memo": "回答提供物品或事情的內容時，通常使用 What 提問。",
+  "hints": [
+   "先找出 B 正在製作的東西。",
+   "紙花是一種物品，不是地點、時間或人物。",
+   "回想用來詢問「什麼東西」的英文疑問詞，並注意句首大寫。"
+  ]
+ },
+ {
+  "id": "prac-g-wh-question-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-wh-question"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "Who is standing outside the classroom?",
+   "B": "Where does your best friend live?",
+   "C": "What did you went to the supermarket to buy?",
+   "D": "How do you open this box?"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：誰正站在教室外面？\nB：你最好的朋友住在哪裡？\nC：你去超級市場買了什麼？\nD：你要怎麼打開這個盒子？",
+  "full": "What did you go to the supermarket to buy?",
+  "steps": [
+   "① 先觀察每個句子的疑問詞、助動詞及主要動詞。",
+   "② 關鍵字 Who、Where、What 和 How 分別詢問人物、地點、事物及方式。",
+   "③ 本題在測 Wh- 疑問句的疑問詞功能與動詞結構。",
+   "④ C 的 What 使用正確，但助動詞 did 後面應接原形動詞 go，而不是過去式 went。",
+   "⑤ A 正確使用 Who 作為主詞；B 正確使用 Where 加 does 和原形動詞；D 正確使用 How 加 do 和原形動詞。"
+  ],
+  "point": {
+   "name": "Wh- 疑問句的文法辨識",
+   "formula": "Wh- 疑問詞 + do / does / did + 主詞 + 原形動詞 ...?",
+   "tip": "除了選對疑問詞，也要檢查後面的助動詞與動詞形式是否正確。"
+  },
+  "opts": {
+   "A": "句子正確，Who 作為主詞，詢問正在教室外面站著的人。",
+   "B": "句子正確，Where 詢問居住地點，does 後面的 live 使用原形。",
+   "C": "句子錯誤，did 後面應使用 go，而不是 went。",
+   "D": "句子正確，How 詢問打開盒子的方法，do 後面使用原形動詞 open。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為認為所有 Wh- 疑問句都需要另外加入 do 或 does，但 Who 作為主詞時不一定需要。",
+   "B": "如果你選 B，可能是因為認為第三人稱單數的 live 需要加 s，但助動詞 does 後面應保留原形。",
+   "D": "如果你選 D，可能是因為注意到 box 是物品，但本句詢問的是打開盒子的方法，因此使用 How 是正確的。"
+  },
+  "vocab": [
+   [
+    "stand",
+    "v.",
+    "站立",
+    "standing 表示正在站著"
+   ],
+   [
+    "supermarket",
+    "n.",
+    "超級市場",
+    "go to the supermarket 表示去超級市場"
+   ],
+   [
+    "open",
+    "v.",
+    "打開",
+    "open this box 表示打開這個盒子"
+   ]
+  ],
+  "memo": "Wh- 疑問句不只要選對疑問詞，do、does、did 後面也要使用原形動詞。",
+  "hints": [
+   "注意題目要求找出文法不正確的句子。",
+   "檢查疑問詞後面的助動詞與主要動詞。",
+   "特別留意是否有句子在 did 已經表示過去後，又使用了過去式動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-wh-question-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-wh-question"
+  ],
+  "level": 5,
+  "stem": "請根據以下兩個回答，分別寫出詢問畫線資訊的英文問句。\n1. David is looking for [his wallet].\n2. He left it [in the taxi].",
+  "answer": "1. What is David looking for?\n2. Where did he leave it?",
+  "checklist": [
+   "第一個問句有沒有使用適合詢問物品的疑問詞？",
+   "第一個問句有沒有保留現在進行式及 look for 的完整搭配？",
+   "第二個問句有沒有使用適合詢問地點的疑問詞？",
+   "第二個問句有沒有使用 did，並將 left 改回原形動詞？"
+  ],
+  "shuffle": false,
+  "tr": "1. David 正在尋找他的錢包。\n2. 他把錢包忘在計程車上。\n請分別詢問他正在找什麼，以及他把錢包忘在哪裡。",
+  "full": "1. What is David looking for?\n2. Where did he leave it?",
+  "steps": [
+   "① 先找出兩個回答中方括號標示的資訊，這些是問句要詢問的內容。",
+   "② 關鍵字 his wallet 是物品，in the taxi 是地點。",
+   "③ 本題在測 What 和 Where 的選擇，以及不同時態的 Wh- 疑問句改寫。",
+   "④ 第一題使用 What，將 is 移到 David 前面並保留 looking for；第二題使用 Where 加 did，並將 left 改回 leave。",
+   "⑤ 常見錯誤是漏掉 look for 中的 for、混淆 What 和 Where，或在 did 後面保留過去式 left。"
+  ],
+  "point": {
+   "name": "根據回答改寫 Wh- 疑問句",
+   "formula": "What + be + 主詞 + V-ing ...? / Where + did + 主詞 + 原形動詞 ...?",
+   "tip": "先判斷要詢問的資訊類型，再保留原句的時態，最後調整問句語序。"
+  },
+  "vocab": [
+   [
+    "look for",
+    "phr. v.",
+    "尋找",
+    "look for 是完整的動詞片語，改寫問句時不能漏掉 for"
+   ],
+   [
+    "wallet",
+    "n.",
+    "錢包",
+    "his wallet 是第一題要詢問的物品"
+   ],
+   [
+    "leave",
+    "v.",
+    "留下；忘記帶走",
+    "leave 的過去式是 left"
+   ]
+  ],
+  "memo": "改寫疑問句時，先找出未知資訊，再選擇疑問詞與符合原句時態的句型。",
+  "hints": [
+   "第一題要詢問物品，第二題要詢問地點。",
+   "第一句是現在進行式，第二句是過去簡單式。",
+   "第一題保留 looking for；第二題加入過去式助動詞後，主要動詞需要改回原形。"
+  ]
+ },
+ {
+  "id": "prac-g-possessive-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-possessive"
+  ],
+  "level": 1,
+  "stem": "The rabbit is eating a carrot. ___ ears are very long.",
+  "options": {
+   "A": "It's",
+   "B": "It",
+   "C": "Its",
+   "D": "Their"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "這隻兔子正在吃紅蘿蔔。牠的耳朵很長。",
+  "full": "The rabbit is eating a carrot. Its ears are very long.",
+  "steps": [
+   "① 先觀察第二句空格後面的名詞 ears。",
+   "② 關鍵字 the rabbit 表示一隻兔子，ears 表示耳朵。",
+   "③ 本題在測所有格 its 與縮寫 it's 的差異。",
+   "④ 空格需要表達「牠的」，用來修飾名詞 ears，因此使用所有格 Its。",
+   "⑤ It's 是 it is 或 it has 的縮寫；It 是主格或受格；Their 表示「他們的；牠們的」，不符合本題單數兔子的指涉。"
+  ],
+  "point": {
+   "name": "its 與 it's 的差異",
+   "formula": "its + 名詞 / it's = it is 或 it has",
+   "tip": "如果想表達「它的；牠的」，使用不帶撇號的 its。"
+  },
+  "opts": {
+   "A": "It's：是 it is 或 it has 的縮寫，不能在本題中表示「牠的耳朵」。",
+   "B": "It：表示「它；牠」，不能直接修飾名詞 ears 表示所有關係。",
+   "C": "Its：正確，表示這隻兔子的耳朵。",
+   "D": "Their：表示「他們的；牠們的」，不符合本題指涉的一隻兔子。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得英文名詞常使用 's 表示所有關係，但代名詞 it 的所有格不需要撇號。",
+   "B": "如果你選 B，可能是因為知道 it 可以指動物，但本題需要的是表示「牠的」的所有格形式。",
+   "D": "如果你選 D，可能是因為注意到 ears 是複數，但所有格應依照擁有耳朵的對象決定，而不是依照耳朵的數量。"
+  },
+  "vocab": [
+   [
+    "rabbit",
+    "n.",
+    "兔子",
+    "the rabbit 是耳朵的擁有者"
+   ],
+   [
+    "carrot",
+    "n.",
+    "紅蘿蔔",
+    "eat a carrot 表示吃一根紅蘿蔔"
+   ],
+   [
+    "ear",
+    "n.",
+    "耳朵",
+    "ears 是複數形式，前面可以使用所有格修飾"
+   ]
+  ],
+  "memo": "its 表示「它的；牠的」，it's 則是縮寫，兩者不能互換。",
+  "hints": [
+   "空格後面是一個名詞 ears。",
+   "句子要表達的是兔子擁有的耳朵。",
+   "試著將 it's 還原成 it is，看看放進句子後是否合理。"
+  ]
+ },
+ {
+  "id": "prac-g-possessive-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-possessive"
+  ],
+  "level": 2,
+  "stem": "Emma and Jack share one bedroom. This is ___ bedroom.",
+  "options": {
+   "A": "Emma's and Jack's",
+   "B": "Emma and Jack's",
+   "C": "Emma's and Jack",
+   "D": "Emma and Jack"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "Emma 和 Jack 共用一間臥室。這是 Emma 和 Jack 共同的臥室。",
+  "full": "Emma and Jack share one bedroom. This is Emma and Jack's bedroom.",
+  "steps": [
+   "① 先閱讀第一句，確認 Emma 和 Jack 擁有幾間臥室。",
+   "② 關鍵字 share one bedroom 表示兩人共用同一間臥室。",
+   "③ 本題在測兩個人共同擁有同一事物時的所有格寫法。",
+   "④ 兩人共同擁有一間臥室，因此只需要在最後一個名字 Jack 後面加上 's。",
+   "⑤ Emma's and Jack's 通常表示各自擁有；Emma's and Jack 沒有正確標記共同所有格；Emma and Jack 則缺少所有格標記。"
+  ],
+  "point": {
+   "name": "共同所有格",
+   "formula": "A and B's + 共同擁有的名詞.",
+   "tip": "兩個人共同擁有同一事物時，只在最後一個擁有者的名字後面加 's。"
+  },
+  "opts": {
+   "A": "Emma's and Jack's：通常表示兩人各自擁有不同的事物，不符合共用一間臥室的情境。",
+   "B": "Emma and Jack's：正確，表示 Emma 和 Jack 共同擁有的臥室。",
+   "C": "Emma's and Jack：所有格的位置不正確，無法清楚表達兩人的共同所有關係。",
+   "D": "Emma and Jack：只有兩個人的名字，缺少表示所有關係的 's。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為認為每一位擁有者的名字都需要加 's，但題目特別說明兩人共用同一間臥室。",
+   "C": "如果你選 C，可能是因為知道共同所有格只需要一個 's，但還需要確認它應該放在哪個名字後面。",
+   "D": "如果你選 D，可能是因為已經正確找出兩位擁有者，但還需要加上表示所有關係的符號。"
+  },
+  "vocab": [
+   [
+    "share",
+    "v.",
+    "分享；共用",
+    "share one bedroom 表示共用一間臥室"
+   ],
+   [
+    "bedroom",
+    "n.",
+    "臥室",
+    "one bedroom 強調兩人共用同一間房間"
+   ],
+   [
+    "one",
+    "num.",
+    "一個；一間",
+    "用來說明共同擁有的事物數量"
+   ]
+  ],
+  "memo": "兩人共同擁有同一事物時，只在最後一個名字後面加 's。",
+  "hints": [
+   "第一句說明兩人是共用臥室，還是各自有一間臥室？",
+   "共同擁有與各自擁有的所有格寫法不同。",
+   "共同所有格只需要標記一次，想想應該放在哪個擁有者後面。"
+  ]
+ },
+ {
+  "id": "prac-g-possessive-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-possessive"
+  ],
+  "level": 2,
+  "stem": "Leo has a black bike, and Mia has a white bike. These are ___ bikes.",
+  "options": {
+   "A": "Leo and Mia",
+   "B": "Leo's and Mia",
+   "C": "Leo and Mia's",
+   "D": "Leo's and Mia's"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "Leo 有一輛黑色腳踏車，而 Mia 有一輛白色腳踏車。這些是 Leo 和 Mia 各自的腳踏車。",
+  "full": "Leo has a black bike, and Mia has a white bike. These are Leo's and Mia's bikes.",
+  "steps": [
+   "① 先觀察第一句如何描述 Leo 和 Mia 擁有的腳踏車。",
+   "② 關鍵字 a black bike 和 a white bike 表示兩人各自擁有不同的腳踏車。",
+   "③ 本題在測各自所有格與共同所有格的差異。",
+   "④ 因為 Leo 和 Mia 各自擁有一輛腳踏車，所以兩個名字後面都要加上 's。",
+   "⑤ Leo and Mia 沒有所有格標記；Leo's and Mia 只標記第一個擁有者；Leo and Mia's 則表示共同擁有。"
+  ],
+  "point": {
+   "name": "各自所有格",
+   "formula": "A's and B's + 複數名詞.",
+   "tip": "當兩個人分別擁有不同的事物時，應在兩個擁有者的名字後面各加 's。"
+  },
+  "opts": {
+   "A": "Leo and Mia：缺少所有格標記，不能完整表達腳踏車的歸屬。",
+   "B": "Leo's and Mia：只有 Leo 的名字具有所有格標記，沒有正確表達兩人各自擁有。",
+   "C": "Leo and Mia's：表示兩人共同擁有腳踏車，不符合題目描述的各自所有關係。",
+   "D": "Leo's and Mia's：正確，表示 Leo 和 Mia 各自擁有自己的腳踏車。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為已經找出兩位擁有者，但忘記使用所有格表示腳踏車的歸屬。",
+   "B": "如果你選 B，可能是因為知道需要使用 's，但還需要確認兩人是否都應具有自己的所有格標記。",
+   "C": "如果你選 C，可能是因為記得兩個名字只在最後加 's 的規則，但那是共同擁有時的寫法。"
+  },
+  "vocab": [
+   [
+    "bike",
+    "n.",
+    "腳踏車",
+    "bikes 是複數形式，表示多輛腳踏車"
+   ],
+   [
+    "black",
+    "adj.",
+    "黑色的",
+    "a black bike 表示一輛黑色腳踏車"
+   ],
+   [
+    "white",
+    "adj.",
+    "白色的",
+    "a white bike 表示一輛白色腳踏車"
+   ]
+  ],
+  "memo": "共同擁有只在最後加 's，各自擁有則每個擁有者都要加 's。",
+  "hints": [
+   "Leo 和 Mia 的腳踏車顏色不同。",
+   "題目說明兩人各自擁有一輛腳踏車，而不是共用同一輛。",
+   "回想各自所有格需要標記幾位擁有者。"
+  ]
+ },
+ {
+  "id": "prac-g-possessive-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-possessive"
+  ],
+  "level": 3,
+  "stem": "I bought a new backpack yesterday, but ___ zipper is already broken. (it 的所有格)",
+  "answer": "its",
+  "accept": [],
+  "shuffle": false,
+  "tr": "我昨天買了一個新背包，但它的拉鍊已經壞了。",
+  "full": "I bought a new backpack yesterday, but its zipper is already broken.",
+  "steps": [
+   "① 先觀察空格後面的名詞 zipper，並找出拉鍊屬於什麼物品。",
+   "② 關鍵字 a new backpack 表示一個新背包，zipper 表示背包上的拉鍊。",
+   "③ 本題在測代名詞 it 的所有格形式。",
+   "④ 拉鍊屬於前面提到的背包，因此使用 its 修飾 zipper，表示「它的拉鍊」。",
+   "⑤ 常見錯誤是寫成 it's、it 或 their，分別混淆了縮寫、代名詞形式或擁有者的單複數。"
+  ],
+  "point": {
+   "name": "所有格 its 修飾名詞",
+   "formula": "its + 名詞 + 動詞 ...",
+   "tip": "its 與 my、your、his、her 一樣，可以放在名詞前面表示所有關係。"
+  },
+  "vocab": [
+   [
+    "backpack",
+    "n.",
+    "後背包",
+    "a new backpack 表示一個新背包"
+   ],
+   [
+    "zipper",
+    "n.",
+    "拉鍊",
+    "its zipper 表示背包的拉鍊"
+   ],
+   [
+    "broken",
+    "adj.",
+    "壞掉的；損壞的",
+    "is broken 表示處於損壞的狀態"
+   ]
+  ],
+  "memo": "it 的所有格不需要撇號，直接放在名詞前面表示「它的」。",
+  "hints": [
+   "找出拉鍊屬於哪一個物品。",
+   "空格需要表示所有關係，而不是另一個動詞。",
+   "回想 it 的所有格拼法，並確認是否需要撇號。"
+  ]
+ },
+ {
+  "id": "prac-g-possessive-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-possessive"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "The robot can move it's arms.",
+   "B": "It's a beautiful day for a picnic.",
+   "C": "This is Ben and Lucy's house. They live there together.",
+   "D": "Tom's and Anna's lunch boxes are different colors."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：這個機器人可以移動它的手臂。\nB：今天是適合野餐的好天氣。\nC：這是 Ben 和 Lucy 共同的房子。他們一起住在那裡。\nD：Tom 和 Anna 各自的便當盒顏色不同。",
+  "full": "The robot can move its arms.",
+  "steps": [
+   "① 先觀察四個句子中帶有 's 或撇號的單字，判斷它們的功能。",
+   "② 關鍵字 it's arms、It's a beautiful day、Ben and Lucy's 及 Tom's and Anna's 分別涉及縮寫與所有格。",
+   "③ 本題在測 its、it's、共同所有格及各自所有格的綜合辨識。",
+   "④ A 想表達機器人的手臂，應使用所有格 its，而不是 it is 或 it has 的縮寫 it's。",
+   "⑤ B 的 It's 可以還原為 It is；C 正確表示共同擁有房子；D 正確表示兩人各自擁有便當盒。"
+  ],
+  "point": {
+   "name": "所有格與縮寫的錯誤辨識",
+   "formula": "its + 名詞 / it's = it is 或 it has / A and B's / A's and B's",
+   "tip": "看到 it's 時，可以先試著將它還原成 it is 或 it has，確認句子的文法與意思是否合理。"
+  },
+  "opts": {
+   "A": "句子錯誤，arms 前面需要表示「它的」的所有格 its，而不是 it's。",
+   "B": "句子正確，It's 可以還原為 It is，表示今天的天氣適合野餐。",
+   "C": "句子正確，兩人共同擁有房子，因此只在 Lucy 後面加 's。",
+   "D": "句子正確，兩人各自擁有便當盒，因此 Tom 和 Anna 後面都使用 's。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為記得 its 不需要撇號，但本句的 It's 是 It is 的縮寫，而不是所有格。",
+   "C": "如果你選 C，可能是因為認為 Ben 的名字也需要加 's，但兩人共同擁有房子時，只需要在最後一個名字後面加上 's。",
+   "D": "如果你選 D，可能是因為記得兩個名字只需要一個 's 的規則，但本句描述的是兩人各自的便當盒。"
+  },
+  "vocab": [
+   [
+    "robot",
+    "n.",
+    "機器人",
+    "the robot 是手臂的擁有者"
+   ],
+   [
+    "picnic",
+    "n.",
+    "野餐",
+    "a beautiful day for a picnic 表示適合野餐的好天氣"
+   ],
+   [
+    "lunch box",
+    "n.",
+    "便當盒",
+    "lunch boxes 是複數形式"
+   ]
+  ],
+  "memo": "名詞的所有格常使用 's，但 it 的所有格是 its；it's 則是縮寫。",
+  "hints": [
+   "題目要求找出不正確的句子。",
+   "試著將每個 it's 或 It's 還原成完整形式。",
+   "檢查是否有句子想表示「它的某個東西」，卻使用了縮寫。"
+  ]
+ },
+ {
+  "id": "prac-g-possessive-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-possessive"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，使用共同所有格、its 和 it's：這是 Amy 和 Peter 共同養的狗。牠的名字叫 Lucky。牠是一隻非常友善的狗。",
+  "answer": "This is Amy and Peter's dog. Its name is Lucky. It's a very friendly dog.",
+  "checklist": [
+   "有沒有只在 Peter 的名字後面加 's，表示兩人共同養的狗？",
+   "有沒有使用不帶撇號的所有格 its 表達「牠的名字」？",
+   "有沒有使用 it's 作為 it is 的縮寫，描述狗的特徵？",
+   "有沒有使用 a very friendly dog 完整表達「一隻非常友善的狗」？"
+  ],
+  "shuffle": false,
+  "tr": "這是 Amy 和 Peter 共同養的狗。牠的名字叫 Lucky。牠是一隻非常友善的狗。",
+  "full": "This is Amy and Peter's dog. Its name is Lucky. It's a very friendly dog.",
+  "steps": [
+   "① 先將中文內容分成三個句子，分別確認每句需要表達的資訊。",
+   "② 關鍵字「共同養的」表示共同所有關係，「牠的」表示所有格，「牠是」表示主詞加 be 動詞。",
+   "③ 本題在測共同所有格、its 和 it's 的綜合運用。",
+   "④ 第一句只在 Peter 後面加 's；第二句使用 Its 修飾 name；第三句使用 It's 表示 It is。",
+   "⑤ 常見錯誤是兩個名字都加上 's、將 Its name 寫成 It's name，或將 It's a very friendly dog 寫成 Its a very friendly dog。"
+  ],
+  "point": {
+   "name": "共同所有格與代名詞所有格的綜合運用",
+   "formula": "A and B's + 名詞. / Its + 名詞 + 動詞. / It's + 名詞片語或形容詞.",
+   "tip": "翻譯時先區分「誰擁有什麼」與「某人或某物是什麼」，再選擇正確的所有格或縮寫。"
+  },
+  "vocab": [
+   [
+    "dog",
+    "n.",
+    "狗",
+    "Amy and Peter's dog 表示兩人共同養的狗"
+   ],
+   [
+    "name",
+    "n.",
+    "名字",
+    "its name 表示牠的名字"
+   ],
+   [
+    "friendly",
+    "adj.",
+    "友善的",
+    "a very friendly dog 表示一隻非常友善的狗"
+   ]
+  ],
+  "memo": "共同擁有只在最後一個名字加 's；its 表示「牠的」，it's 表示「牠是」時為 it is 的縮寫。",
+  "hints": [
+   "第一句描述兩人共同養一隻狗，因此不需要在兩個名字後面都加所有格標記。",
+   "第二句需要修飾名詞 name，表達名字屬於這隻狗。",
+   "第三句的「牠是」包含主詞與 be 動詞，請使用適當的縮寫，並與第二句的所有格區分。"
+  ]
+ },
+ {
+  "id": "prac-g-other-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-other"
+  ],
+  "level": 1,
+  "stem": "This glass is dirty. Can I have ___ glass, please?",
+  "options": {
+   "A": "another",
+   "B": "others",
+   "C": "other",
+   "D": "the others"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "這個玻璃杯很髒。可以給我另一個玻璃杯嗎？",
+  "full": "This glass is dirty. Can I have another glass, please?",
+  "steps": [
+   "① 先觀察空格後面的 glass，判斷它是單數還是複數名詞。",
+   "② 關鍵字 dirty 表示原本的杯子很髒，因此說話者想要換一個杯子。",
+   "③ 本題在測 another 表示不特定的另一個事物的用法。",
+   "④ glass 是單數可數名詞，而且說話者沒有指定要哪一個杯子，因此使用 another。",
+   "⑤ others 和 the others 本身是代名詞，不能直接修飾 glass；other 通常不能單獨修飾單數可數名詞。"
+  ],
+  "point": {
+   "name": "another + 單數可數名詞",
+   "formula": "another + 單數可數名詞.",
+   "tip": "another 可以理解為 an + other，表示不特定的另一個或再一個。"
+  },
+  "opts": {
+   "A": "another：正確，表示想要另一個沒有特別指定的玻璃杯。",
+   "B": "others：表示其他的人或事物，本身是複數代名詞，不能直接接 glass。",
+   "C": "other：通常搭配複數名詞或不可數名詞，不能單獨修飾本題的單數 glass。",
+   "D": "the others：表示特定範圍內其餘的人或事物，不能直接接 glass。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為知道 others 表示其他的事物，但還需要注意它本身已經是代名詞。",
+   "C": "如果你選 C，可能是因為記得 other 表示其他的，但本題後面是單數可數名詞。",
+   "D": "如果你選 D，可能是因為認為說話者要剩下的杯子，但題目並未指定某一組杯子中的其餘全部。"
+  },
+  "vocab": [
+   [
+    "glass",
+    "n.",
+    "玻璃杯；玻璃",
+    "a glass 在本題表示一個玻璃杯"
+   ],
+   [
+    "dirty",
+    "adj.",
+    "髒的",
+    "is dirty 表示杯子不乾淨"
+   ],
+   [
+    "another",
+    "det.",
+    "另一個；再一個",
+    "another glass 表示另一個未指定的玻璃杯"
+   ]
+  ],
+  "memo": "想要不特定的另一個單數物品時，使用 another 加單數可數名詞。",
+  "hints": [
+   "說話者不想使用原本那個髒杯子。",
+   "他只想要再換一個杯子，並沒有指定是哪一個。",
+   "檢查哪個選項可以直接修飾單數可數名詞。"
+  ]
+ },
+ {
+  "id": "prac-g-other-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-other"
+  ],
+  "level": 2,
+  "stem": "There are only two doors in this room. One leads to the kitchen, and ___ leads to the garden.",
+  "options": {
+   "A": "others",
+   "B": "other",
+   "C": "the other",
+   "D": "the others"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "這個房間只有兩扇門。一扇通往廚房，另一扇通往花園。",
+  "full": "There are only two doors in this room. One leads to the kitchen, and the other leads to the garden.",
+  "steps": [
+   "① 先觀察第一句提供的門的總數。",
+   "② 關鍵字 only two doors 表示房間裡只有兩扇門。",
+   "③ 本題在測 one ... the other ... 表示兩個事物的固定搭配。",
+   "④ 第一扇門已經用 One 表示，剩下的只有一扇特定的門，因此使用 the other。",
+   "⑤ others 和 the others 都是複數代名詞；other 通常不能單獨作為本題的單數代名詞。"
+  ],
+  "point": {
+   "name": "one ... the other ...",
+   "formula": "One + 動詞 ..., and the other + 動詞 ....",
+   "tip": "當總數確定只有兩個時，先用 one 表示其中一個，再用 the other 表示剩下的另一個。"
+  },
+  "opts": {
+   "A": "others：表示其他的人或事物，為複數形式，但本題只剩下一扇門。",
+   "B": "other：不能單獨作為本題表示剩下那扇門的代名詞。",
+   "C": "the other：正確，表示兩扇門中剩下的另一扇。",
+   "D": "the others：表示特定範圍內其餘的多個事物，但本題只剩下一扇門。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為知道 others 可以表示其他事物，但還需要確認剩下的門有幾扇。",
+   "B": "如果你選 B，可能是因為記得 other 表示另一個或其他的，但本題需要特定的單數代名詞形式。",
+   "D": "如果你選 D，可能是因為注意到剩下的門是特定的，但還需要區分單數與複數。"
+  },
+  "vocab": [
+   [
+    "door",
+    "n.",
+    "門",
+    "only two doors 表示只有兩扇門"
+   ],
+   [
+    "lead",
+    "v.",
+    "通往；帶領",
+    "lead to a place 表示通往某個地點"
+   ],
+   [
+    "kitchen",
+    "n.",
+    "廚房",
+    "the kitchen 是其中一扇門通往的地方"
+   ]
+  ],
+  "memo": "總數只有兩個時，使用 one ... the other ... 表示一個與剩下的另一個。",
+  "hints": [
+   "先確認房間裡總共有幾扇門。",
+   "介紹第一扇門後，只剩下一扇特定的門。",
+   "選擇能夠單獨代替剩下那一個事物的單數形式。"
+  ]
+ },
+ {
+  "id": "prac-g-other-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-other"
+  ],
+  "level": 2,
+  "stem": "People enjoy different activities at the park. Some like running, while ___ like flying kites.",
+  "options": {
+   "A": "another",
+   "B": "others",
+   "C": "other",
+   "D": "the other"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "人們在公園裡喜歡不同的活動。有些人喜歡跑步，而其他人喜歡放風箏。",
+  "full": "People enjoy different activities at the park. Some like running, while others like flying kites.",
+  "steps": [
+   "① 先觀察 Some 所代表的人，以及空格後面的動詞 like。",
+   "② 關鍵字 Some 和 different activities 表示人們有不同的活動喜好。",
+   "③ 本題在測 some ... others ... 表示不同群體的用法。",
+   "④ 空格需要一個複數代名詞，代表其他喜歡放風箏的人，因此使用 others。",
+   "⑤ another 表示另一個單數對象；other 通常需要搭配名詞；the other 表示特定的另一個單數對象。"
+  ],
+  "point": {
+   "name": "some ... others ...",
+   "formula": "Some + 動詞 ..., while others + 動詞 ....",
+   "tip": "others 相當於 other people 或 other things，本身已經包含複數名詞的意思。"
+  },
+  "opts": {
+   "A": "another：表示不特定的另一個人或事物，但本題描述的是其他一群人。",
+   "B": "others：正確，可以單獨作為複數主詞，表示其他人。",
+   "C": "other：通常需要接名詞，例如 other people，不能直接用於本題。",
+   "D": "the other：表示特定的另一個單數對象，不符合本題的複數群體。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得 another 表示另一個，但本題不是只介紹另一個人。",
+   "C": "如果你選 C，可能是因為知道 other 表示其他的，但空格後面沒有名詞可以讓它修飾。",
+   "D": "如果你選 D，可能是因為想到 one ... the other ... 的搭配，但本題並沒有將總人數限定為兩人。"
+  },
+  "vocab": [
+   [
+    "activity",
+    "n.",
+    "活動",
+    "different activities 表示不同的活動"
+   ],
+   [
+    "while",
+    "conj.",
+    "而；然而",
+    "用來對比兩群人的活動喜好"
+   ],
+   [
+    "kite",
+    "n.",
+    "風箏",
+    "fly kites 表示放風箏"
+   ]
+  ],
+  "memo": "some ... others ... 表示有些人或事物如何，而其他人或事物又如何。",
+  "hints": [
+   "題目描述的是不同群體的人，而不是兩位特定的人。",
+   "空格後面直接接動詞，沒有另外提供名詞。",
+   "選擇可以單獨表示其他人的複數代名詞。"
+  ]
+ },
+ {
+  "id": "prac-g-other-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-other"
+  ],
+  "level": 3,
+  "stem": "Learning the rules of a game is one thing; playing it well is ___. (另一回事，不限定為僅有的兩件事)",
+  "answer": "another",
+  "accept": [
+   "another thing"
+  ],
+  "shuffle": false,
+  "tr": "學會遊戲規則是一回事；把遊戲玩好則是另一回事。",
+  "full": "Learning the rules of a game is one thing; playing it well is another.",
+  "steps": [
+   "① 先比較前半句學習遊戲規則與後半句把遊戲玩好的兩種情況。",
+   "② 關鍵字 one thing 表示其中一回事，中文提示指出後半句是另一回事。",
+   "③ 本題在測 one thing ... another ... 表示兩件事情有所不同的固定用法。",
+   "④ 後半句要表達另一件不同的事情，因此使用 another，完整意思相當於 another thing。",
+   "⑤ 常見錯誤是使用 others、other 或 the other，這些形式不符合本題的固定表達或語意。"
+  ],
+  "point": {
+   "name": "one thing ... another ...",
+   "formula": "A is one thing; B is another.",
+   "tip": "這個句型常用來強調兩件事情不同，例如知道方法不代表真的能做好。"
+  },
+  "vocab": [
+   [
+    "learn",
+    "v.",
+    "學習；學會",
+    "Learning the rules 是動名詞片語，作為句子的主詞"
+   ],
+   [
+    "rule",
+    "n.",
+    "規則",
+    "the rules of a game 表示遊戲規則"
+   ],
+   [
+    "well",
+    "adv.",
+    "好地；熟練地",
+    "playing it well 表示把遊戲玩好"
+   ]
+  ],
+  "memo": "one thing ... another ... 表示「一回事……另一回事」，強調兩件事情的差異。",
+  "hints": [
+   "學會規則不一定代表能把遊戲玩好。",
+   "後半句要表達另一件不同的事情，而不是其他許多事情。",
+   "回想能夠單獨表示不特定的另一個事物的代名詞。"
+  ]
+ },
+ {
+  "id": "prac-g-other-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-other"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "May I have another bowl of soup?",
+   "B": "Some students are reading, and others are drawing.",
+   "C": "I have two hands. One is my left hand, and the other is my right hand.",
+   "D": "We can visit others places during the trip."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：我可以再喝一碗湯嗎？\nB：有些學生正在閱讀，其他學生正在畫畫。\nC：我有兩隻手。一隻是左手，另一隻是右手。\nD：我們可以在旅途中參觀其他地方。",
+  "full": "We can visit other places during the trip.",
+  "steps": [
+   "① 先觀察 another、others、the other 和 other 在各句中的位置。",
+   "② 關鍵字 bowl、students、two hands 和 places 提供名詞數量與指涉範圍的線索。",
+   "③ 本題在測 another、other、others 和 the other 的文法差異。",
+   "④ D 的 places 是複數名詞，前面應使用 other 修飾，而不是本身已經是代名詞的 others。",
+   "⑤ A 正確使用 another 加單數名詞；B 正確使用 others 作為複數主詞；C 正確使用 the other 指兩隻手中剩下的另一隻。"
+  ],
+  "point": {
+   "name": "other 與 others 的差異",
+   "formula": "other + 複數名詞 / others = other + 複數名詞",
+   "tip": "other 可以修飾名詞，others 則本身代替複數名詞，不需要再接名詞。"
+  },
+  "opts": {
+   "A": "句子正確，another bowl 表示再一碗。",
+   "B": "句子正確，others 可以單獨表示其他學生。",
+   "C": "句子正確，總數只有兩隻手，因此使用 one ... the other ...。",
+   "D": "句子錯誤，places 前面應使用 other，而不是 others。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為不確定 another 能否表示再一個，但 another bowl of soup 是正確的搭配。",
+   "B": "如果你選 B，可能是因為認為 others 後面還需要加 students，但 others 本身已經可以代表其他學生。",
+   "C": "如果你選 C，可能是因為不確定 the other 的使用時機，可以注意題目已經將總數限定為兩個。"
+  },
+  "vocab": [
+   [
+    "bowl",
+    "n.",
+    "碗",
+    "a bowl of soup 表示一碗湯"
+   ],
+   [
+    "soup",
+    "n.",
+    "湯",
+    "another bowl of soup 表示再一碗湯"
+   ],
+   [
+    "trip",
+    "n.",
+    "旅行；旅程",
+    "during the trip 表示在旅途中"
+   ]
+  ],
+  "memo": "other 後面可以接複數名詞，others 本身就是複數代名詞。",
+  "hints": [
+   "題目要求找出不正確的句子。",
+   "觀察哪些選項中的單字後面還有名詞，哪些則單獨使用。",
+   "特別檢查是否有句子在已經使用複數代名詞後，又接了一個複數名詞。"
+  ]
+ },
+ {
+  "id": "prac-g-other-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-other"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，使用 one、the other 和 another：我有兩支筆。一支是紅色的，另一支是藍色的。我想再買一支黑色的筆。",
+  "answer": "I have two pens. One is red, and the other is blue. I want to buy another pen, a black one.",
+  "checklist": [
+   "有沒有使用 two pens 說明原本只有兩支筆？",
+   "有沒有使用 one ... the other ... 分別介紹這兩支筆？",
+   "有沒有使用 another 表達額外再買一支不特定的筆？",
+   "有沒有正確使用 want to buy，並完整表達三支筆的顏色？"
+  ],
+  "shuffle": false,
+  "tr": "我有兩支筆。一支是紅色的，另一支是藍色的。我想再買一支黑色的筆。",
+  "full": "I have two pens. One is red, and the other is blue. I want to buy another pen, a black one.",
+  "steps": [
+   "① 先區分原本已經擁有的兩支筆，以及接下來想購買的第三支筆。",
+   "② 關鍵字「兩支」、「一支」、「另一支」和「再買一支」提供數量與指涉範圍的線索。",
+   "③ 本題在測 one、the other 和 another 的綜合運用。",
+   "④ 介紹原本的兩支筆時使用 one 和 the other；描述額外想購買的筆時使用 another，最後補充黑色的特徵。",
+   "⑤ 常見錯誤是將原本兩支筆中的另一支寫成 another，或將額外想購買的第三支筆寫成 the other。"
+  ],
+  "point": {
+   "name": "another 與 the other 的綜合運用",
+   "formula": "One ..., and the other .... / another + 單數可數名詞.",
+   "tip": "the other 強調已知範圍內剩下的另一個；another 則可以表示額外再增加一個。"
+  },
+  "vocab": [
+   [
+    "pen",
+    "n.",
+    "筆",
+    "two pens 表示兩支筆"
+   ],
+   [
+    "buy",
+    "v.",
+    "購買",
+    "want to buy 表示想要購買"
+   ],
+   [
+    "black",
+    "adj.",
+    "黑色的",
+    "another black pen 也可以表示再一支黑色的筆"
+   ]
+  ],
+  "memo": "原本兩個中的另一個用 the other，額外再增加一個則用 another。",
+  "hints": [
+   "先寫出原本擁有兩支筆的資訊。",
+   "介紹原本的兩支筆時，使用適合總數只有兩個的固定搭配。",
+   "最後想購買的是額外增加的第三支筆，請使用表示不特定的另一個物品的單字。"
+  ]
+ },
+ {
+  "id": "prac-g-superlative-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-superlative"
+  ],
+  "level": 1,
+  "stem": "Sam is 150 cm tall, Joe is 160 cm tall, and Alex is 170 cm tall. Alex is ___ of the three boys.",
+  "options": {
+   "A": "taller",
+   "B": "the tallest",
+   "C": "the taller",
+   "D": "the most tall"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "Sam 身高 150 公分，Joe 身高 160 公分，而 Alex 身高 170 公分。Alex 是三個男孩中最高的。",
+  "full": "Sam is 150 cm tall, Joe is 160 cm tall, and Alex is 170 cm tall. Alex is the tallest of the three boys.",
+  "steps": [
+   "① 先觀察三個男孩的身高，確認比較的對象與人數。",
+   "② 關鍵字 of the three boys 表示比較範圍包含三個男孩。",
+   "③ 本題在測形容詞 tall 的最高級變化。",
+   "④ Alex 的身高在三人之中最高，因此使用 the tallest。",
+   "⑤ taller 是比較級；the taller 通常用於兩者之間的比較；the most tall 不符合 tall 的最高級變化規則。"
+  ],
+  "point": {
+   "name": "短音節形容詞的最高級",
+   "formula": "主詞 + be + the + 形容詞-est + of + 比較對象.",
+   "tip": "tall 是單音節形容詞，比較級為 taller，最高級為 tallest。"
+  },
+  "opts": {
+   "A": "taller：是比較級，不能完整表達 Alex 在三個男孩中最高的意思。",
+   "B": "the tallest：正確，表示三個男孩中身高最高的人。",
+   "C": "the taller：通常用於兩個對象中較高的一個，本題有三個比較對象。",
+   "D": "the most tall：不符合 tall 的一般最高級變化，應直接加 est。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為知道 tall 的比較級需要加 er，但本題要找的是三人中最高的一位。",
+   "C": "如果你選 C，可能是因為記得比較時有時會使用 the，但還需要區分比較級與最高級。",
+   "D": "如果你選 D，可能是因為知道最高級可以使用 the most，但 tall 通常直接加 est。"
+  },
+  "vocab": [
+   [
+    "tall",
+    "adj.",
+    "高的",
+    "用來描述人的身高"
+   ],
+   [
+    "centimeter",
+    "n.",
+    "公分",
+    "cm 是 centimeter 的縮寫"
+   ],
+   [
+    "boy",
+    "n.",
+    "男孩",
+    "of the three boys 表示在三個男孩之中"
+   ]
+  ],
+  "memo": "比較三個或以上的對象並找出最高者時，使用 the tallest。",
+  "hints": [
+   "先比較三個男孩的身高數字。",
+   "題目要找出三人之中最高的人，而不只是比較其中兩人。",
+   "tall 是單音節形容詞，回想它的最高級字尾變化。"
+  ]
+ },
+ {
+  "id": "prac-g-superlative-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-superlative"
+  ],
+  "level": 2,
+  "stem": "Mountain A is 2,000 meters high, Mountain B is 2,500 meters high, and Mountain C is 3,000 meters high. Mountain C is ___ mountain in this area.",
+  "options": {
+   "A": "the higher",
+   "B": "highest",
+   "C": "the most high",
+   "D": "the highest"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "A 山海拔 2,000 公尺，B 山海拔 2,500 公尺，而 C 山海拔 3,000 公尺。C 山是這個地區最高的山。",
+  "full": "Mountain A is 2,000 meters high, Mountain B is 2,500 meters high, and Mountain C is 3,000 meters high. Mountain C is the highest mountain in this area.",
+  "steps": [
+   "① 先觀察三座山的高度，以及空格後面的 mountain。",
+   "② 關鍵字 3,000 meters high 和 in this area 表示高度及比較範圍。",
+   "③ 本題在測 high 描述山的高度時的最高級用法。",
+   "④ C 山的高度在三座山中最高，因此使用 high 的最高級 highest，並在名詞前加上 the。",
+   "⑤ the higher 是比較級；highest 缺少本題需要的定冠詞 the；the most high 不符合 high 的一般最高級變化。"
+  ],
+  "point": {
+   "name": "high 的最高級與比較範圍",
+   "formula": "the highest + 名詞 + in + 地點或範圍.",
+   "tip": "描述山的海拔高度時，通常使用 high；high 的比較級是 higher，最高級是 highest。"
+  },
+  "opts": {
+   "A": "the higher：是比較級形式，無法表達這個地區最高的山。",
+   "B": "highest：最高級形式正確，但放在本題的單數名詞 mountain 前面時缺少 the。",
+   "C": "the most high：不符合 high 的一般最高級變化規則。",
+   "D": "the highest：正確，表示指定範圍內海拔最高的山。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為已經知道 high 的比較級變化，但本題需要表達三座山中最高的一座。",
+   "B": "如果你選 B，可能是因為已經正確寫出最高級，但忘記在本題的最高級名詞片語前加入 the。",
+   "C": "如果你選 C，可能是因為想到 the most 加形容詞的最高級句型，但 high 是單音節形容詞，通常直接加 est。"
+  },
+  "vocab": [
+   [
+    "mountain",
+    "n.",
+    "山；山脈",
+    "the highest mountain 表示最高的山"
+   ],
+   [
+    "high",
+    "adj.",
+    "高的",
+    "用於描述山的海拔高度"
+   ],
+   [
+    "area",
+    "n.",
+    "地區；區域",
+    "in this area 表示在這個地區內"
+   ]
+  ],
+  "memo": "描述山的海拔最高時，通常使用 the highest mountain，並以 in 加上地理範圍。",
+  "hints": [
+   "比較三座山的高度數字。",
+   "題目已經使用 high 描述山的高度，現在需要將它改成最高級。",
+   "檢查哪個選項同時具有正確的最高級形式與定冠詞。"
+  ]
+ },
+ {
+  "id": "prac-g-superlative-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-superlative"
+  ],
+  "level": 2,
+  "stem": "A: How much are these two jackets?\nB: The green one is NT$800, and the brown one is NT$1,200. The brown jacket is ___ than the green one.",
+  "options": {
+   "A": "more expensive",
+   "B": "the most expensive",
+   "C": "expensiver",
+   "D": "most expensive"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "A：這兩件夾克多少錢？\nB：綠色的那件是新臺幣 800 元，棕色的那件是新臺幣 1,200 元。棕色夾克比綠色夾克更貴。",
+  "full": "A: How much are these two jackets?\nB: The green one is NT$800, and the brown one is NT$1,200. The brown jacket is more expensive than the green one.",
+  "steps": [
+   "① 先比較兩件夾克的價格，並觀察空格後面的單字。",
+   "② 關鍵字 than 表示正在比較兩個對象的差異。",
+   "③ 本題在測多音節形容詞 expensive 的比較級。",
+   "④ 棕色夾克的價格比綠色夾克高，因此使用 more expensive 搭配 than。",
+   "⑤ the most expensive 和 most expensive 是最高級相關形式；expensiver 則不符合 expensive 的一般比較級變化。"
+  ],
+  "point": {
+   "name": "多音節形容詞的比較級",
+   "formula": "A + be + more + 形容詞 + than + B.",
+   "tip": "expensive 等較長的形容詞通常使用 more 形成比較級，使用 most 形成最高級。"
+  },
+  "opts": {
+   "A": "more expensive：正確，表示棕色夾克比綠色夾克更昂貴。",
+   "B": "the most expensive：是最高級，不能用於本題的 than 比較句型。",
+   "C": "expensiver：拼法不正確，expensive 的比較級應使用 more expensive。",
+   "D": "most expensive：是最高級相關形式，不符合本題的比較級結構。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為注意到棕色夾克價格最高，但句子使用 than 直接比較兩件商品，因此需要比較級。",
+   "C": "如果你選 C，可能是因為將 tall、small 等短形容詞加 er 的規則套用到 expensive。",
+   "D": "如果你選 D，可能是因為混淆 more 和 most，可以再確認句子是在比較兩者，還是在一個範圍中找出最高者。"
+  },
+  "vocab": [
+   [
+    "expensive",
+    "adj.",
+    "昂貴的",
+    "more expensive 表示更昂貴"
+   ],
+   [
+    "brown",
+    "adj.",
+    "棕色的",
+    "the brown jacket 表示棕色夾克"
+   ],
+   [
+    "than",
+    "conj.",
+    "比",
+    "用於比較級句型，連接被比較的對象"
+   ]
+  ],
+  "memo": "看到 than 時，通常需要比較級；expensive 的比較級是 more expensive。",
+  "hints": [
+   "先確認哪一件夾克的價格比較高。",
+   "空格後面有 than，表示兩個對象之間的比較。",
+   "expensive 是較長的形容詞，回想它應該使用字尾變化還是在前面加上其他單字。"
+  ]
+ },
+ {
+  "id": "prac-g-superlative-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-superlative"
+  ],
+  "level": 3,
+  "stem": "I tried five different kinds of ice cream today. The chocolate one was the ___ of all. (good)",
+  "answer": "best",
+  "accept": [],
+  "shuffle": false,
+  "tr": "我今天試吃了五種不同口味的冰淇淋。巧克力口味是所有口味中最好的。",
+  "full": "I tried five different kinds of ice cream today. The chocolate one was the best of all.",
+  "steps": [
+   "① 先觀察括號中的形容詞 good，以及空格前後的單字。",
+   "② 關鍵字 five different kinds 和 of all 表示比較範圍包含所有五種口味。",
+   "③ 本題在測 good 的不規則最高級變化。",
+   "④ 句子要表達巧克力口味是所有口味中最好的，因此將 good 改成最高級 best。",
+   "⑤ 常見錯誤是使用比較級 better、寫成 goodest，或使用 most good。"
+  ],
+  "point": {
+   "name": "good 的不規則比較級與最高級",
+   "formula": "good → better → best",
+   "tip": "good 的比較級與最高級是不規則變化，不能直接加 er 或 est。"
+  },
+  "vocab": [
+   [
+    "kind",
+    "n.",
+    "種類",
+    "five different kinds 表示五種不同的種類"
+   ],
+   [
+    "chocolate",
+    "n.",
+    "巧克力",
+    "the chocolate one 表示巧克力口味的冰淇淋"
+   ],
+   [
+    "good",
+    "adj.",
+    "好的",
+    "本題需要使用 good 的最高級形式"
+   ]
+  ],
+  "memo": "good、better、best 是一組不規則變化，of all 常搭配最高級。",
+  "hints": [
+   "題目比較的是五種冰淇淋，而不是只有兩種。",
+   "of all 表示在所有比較對象之中。",
+   "good 的最高級是不規則變化，不能直接在 good 後面加 est。"
+  ]
+ },
+ {
+  "id": "prac-g-superlative-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-superlative"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "This tower is taller than that building.",
+   "B": "July is the hottest month of the year in this town.",
+   "C": "The library is the most quietest place in our school.",
+   "D": "This river is longer than the river near my home."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：這座塔比那棟建築物高。\nB：七月是這個城鎮一年中最熱的月份。\nC：圖書館是我們學校最安靜的地方。\nD：這條河比我家附近的那條河更長。",
+  "full": "The library is the quietest place in our school.",
+  "steps": [
+   "① 先找出四個句子中的比較級或最高級形容詞。",
+   "② 關鍵字 than 表示比較級，the 和比較範圍則是最高級的常見線索。",
+   "③ 本題在測比較級與最高級的形式，以及是否重複使用最高級標記。",
+   "④ C 同時使用 most 和 quietest，重複標記最高級，應改為 the quietest 或 the most quiet。",
+   "⑤ A 正確使用 taller than；B 正確使用 the hottest，hot 加 est 時需要重複字尾 t；D 正確使用 longer than。"
+  ],
+  "point": {
+   "name": "最高級不可重複標記",
+   "formula": "the + 形容詞-est / the most + 形容詞.",
+   "tip": "最高級通常選擇加 est 或使用 most 其中一種方式，不能同時使用兩種標記。"
+  },
+  "opts": {
+   "A": "句子正確，taller than 可以用來比較塔與建築物的高度。",
+   "B": "句子正確，hot 的最高級是 hottest，需要重複字尾 t。",
+   "C": "句子錯誤，most 和 quietest 重複表示最高級，應使用 the quietest 或 the most quiet。",
+   "D": "句子正確，longer than 可以用來比較兩條河流的長度。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為不確定 tall 能否描述建築物，但 tall 常用於人、塔及建築物的高度。",
+   "B": "如果你選 B，可能是因為覺得 hottest 多了一個 t，但 hot 的最高級確實需要重複字尾 t 再加 est。",
+   "D": "如果你選 D，可能是因為不確定 long 的比較級拼法，但 longer 是正確的形式。"
+  },
+  "vocab": [
+   [
+    "tower",
+    "n.",
+    "塔",
+    "this tower 表示這座塔"
+   ],
+   [
+    "quiet",
+    "adj.",
+    "安靜的",
+    "the quietest place 表示最安靜的地方"
+   ],
+   [
+    "river",
+    "n.",
+    "河流",
+    "longer 用來比較兩條河流的長度"
+   ]
+  ],
+  "memo": "最高級不要同時使用 most 和 est，比較級也不要同時使用 more 和 er。",
+  "hints": [
+   "題目要求找出文法不正確的句子。",
+   "逐一檢查比較級與最高級的拼字和結構。",
+   "特別注意是否有形容詞同時使用了兩種最高級標記。"
+  ]
+ },
+ {
+  "id": "prac-g-superlative-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-superlative"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，使用 tall、high 的最高級，以及 tall 的比較級：這是我們城市最高的建築物。那是這個地區海拔最高的山。這棟建築物比我家附近的那棟建築物更高。",
+  "answer": "This is the tallest building in our city. That is the highest mountain in this area. This building is taller than the building near my home.",
+  "checklist": [
+   "有沒有使用 tall 的最高級描述城市中最高的建築物？",
+   "有沒有使用 high 的最高級描述海拔最高的山？",
+   "有沒有在最高級名詞片語前使用 the，並使用 in 表達比較範圍？",
+   "有沒有使用 taller than 比較兩棟建築物的高度？"
+  ],
+  "shuffle": false,
+  "tr": "這是我們城市最高的建築物。那是這個地區海拔最高的山。這棟建築物比我家附近的那棟建築物更高。",
+  "full": "This is the tallest building in our city. That is the highest mountain in this area. This building is taller than the building near my home.",
+  "steps": [
+   "① 先區分三個句子的比較對象，分別是城市中的建築物、地區內的山，以及兩棟建築物。",
+   "② 關鍵字「最高」表示最高級，「比……更高」表示比較級。",
+   "③ 本題在測 tall 和 high 的常見使用情境，以及比較級、最高級和比較範圍的綜合運用。",
+   "④ 描述建築物時使用 the tallest building，描述山的海拔時使用 the highest mountain，最後使用 taller than 比較兩棟建築物。",
+   "⑤ 常見錯誤是漏掉最高級前面的 the、將 tallest 寫成 most tall、混淆 in 和 than，或未依照題目指定的 tall 和 high 完成翻譯。"
+  ],
+  "point": {
+   "name": "tall、high 與比較級、最高級",
+   "formula": "the tallest building + in + 範圍 / the highest mountain + in + 範圍 / taller than + 比較對象.",
+   "tip": "描述人與建築物的垂直高度時常用 tall，描述山的海拔或物體所在的高度時常用 high。兩者在部分情境中也可能重疊。"
+  },
+  "vocab": [
+   [
+    "building",
+    "n.",
+    "建築物；大樓",
+    "the tallest building 表示最高的建築物"
+   ],
+   [
+    "city",
+    "n.",
+    "城市",
+    "in our city 表示在我們的城市中"
+   ],
+   [
+    "mountain",
+    "n.",
+    "山",
+    "the highest mountain 表示海拔最高的山"
+   ]
+  ],
+  "memo": "建築物的高度常用 tall，山的海拔常用 high；最高級用 the，兩者直接比較時常用 than。",
+  "hints": [
+   "先判斷每個句子需要比較級還是最高級。",
+   "前兩句分別描述建築物與山，請依照題目指定的形容詞進行最高級變化。",
+   "前兩句需要補充比較範圍，最後一句則需要連接被比較的另一棟建築物。"
+  ]
+ },
+ {
+  "id": "prac-g-adverb-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-adverb"
+  ],
+  "level": 1,
+  "stem": "Choose the correct sentence.",
+  "options": {
+   "A": "Kevin usually is eat breakfast at home.",
+   "B": "Kevin usually eats breakfast at home.",
+   "C": "Kevin eats usually breakfast at home.",
+   "D": "Kevin usually eating breakfast at home."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "Kevin 通常在家吃早餐。",
+  "full": "Kevin usually eats breakfast at home.",
+  "steps": [
+   "① 先找出句子的主詞、頻率副詞及主要動詞。",
+   "② 關鍵字 usually 表示「通常」，用來描述事情發生的頻率。",
+   "③ 本題在測頻率副詞在一般動詞句中的位置。",
+   "④ 頻率副詞 usually 通常放在一般動詞前面，Kevin 是第三人稱單數，因此使用 usually eats。",
+   "⑤ A 多了不必要的 is；C 將 usually 放在動詞與受詞之間；D 缺少正確的限定動詞形式。"
+  ],
+  "point": {
+   "name": "頻率副詞與一般動詞",
+   "formula": "主詞 + 頻率副詞 + 一般動詞 + 其他內容.",
+   "tip": "always、usually、often、sometimes 和 never 等頻率副詞通常放在一般動詞前面。"
+  },
+  "opts": {
+   "A": "句子錯誤，一般動詞 eat 不需要在前面額外加入 be 動詞 is。",
+   "B": "句子正確，usually 放在一般動詞 eats 前面，且動詞符合第三人稱單數規則。",
+   "C": "句子錯誤，usually 不應放在 eats 和 breakfast 之間。",
+   "D": "句子錯誤，eating 無法單獨作為本句的限定動詞。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得某些頻率副詞句型會使用 be 動詞，但本題已經有一般動詞 eat。",
+   "C": "如果你選 C，可能是因為知道 usually 可以修飾動詞，但還需要注意頻率副詞通常放在一般動詞前面。",
+   "D": "如果你選 D，可能是因為將經常發生的動作與正在進行的動作混淆，可以再確認本題描述的是日常習慣。"
+  },
+  "vocab": [
+   [
+    "usually",
+    "adv.",
+    "通常",
+    "usually eats 表示通常會吃"
+   ],
+   [
+    "breakfast",
+    "n.",
+    "早餐",
+    "eat breakfast 表示吃早餐"
+   ],
+   [
+    "at home",
+    "adv.",
+    "在家",
+    "說明吃早餐的地點"
+   ]
+  ],
+  "memo": "頻率副詞通常放在一般動詞前面，但不會改變原本的主詞動詞一致規則。",
+  "hints": [
+   "這個句子描述 Kevin 的日常習慣。",
+   "找出表示頻率的單字與表示吃早餐的動詞。",
+   "檢查頻率副詞的位置，以及第三人稱單數動詞是否正確。"
+  ]
+ },
+ {
+  "id": "prac-g-adverb-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-adverb"
+  ],
+  "level": 2,
+  "stem": "A: Is your sister often late for school?\nB: No, ___. She always gets to school on time.",
+  "options": {
+   "A": "she never does",
+   "B": "she doesn't never",
+   "C": "she never be",
+   "D": "she never is"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "A：你的姊姊經常上學遲到嗎？\nB：不，她從不遲到。她總是準時到校。",
+  "full": "A: Is your sister often late for school?\nB: No, she never is. She always gets to school on time.",
+  "steps": [
+   "① 先觀察 A 的問句使用的是 be 動詞還是一般動詞。",
+   "② 關鍵字 Is 和 on time 分別提供問句結構與姊姊從不遲到的線索。",
+   "③ 本題在測 be 動詞問句的簡短回答，以及頻率副詞在省略句中的位置。",
+   "④ 原問句使用 Is，回答應保留 is；省略後面的 late for school 時，頻率副詞 never 可以放在句尾的 is 前面。",
+   "⑤ A 和 B 使用了不符合原問句的 do 類助動詞；B 還有重複否定的問題；C 使用未經變化的 be，不符合主詞 she。"
+  ],
+  "point": {
+   "name": "頻率副詞在 be 動詞簡短回答中的位置",
+   "formula": "完整句：主詞 + be + 頻率副詞 + 補語. / 省略回答：主詞 + 頻率副詞 + be.",
+   "tip": "完整句可以說 She is never late.，省略已知的 late 時，可以回答 She never is."
+  },
+  "opts": {
+   "A": "she never does：does 用來代替一般動詞，但原問句使用的是 be 動詞。",
+   "B": "she doesn't never：使用錯誤的助動詞，而且 doesn't 與 never 形成不必要的重複否定。",
+   "C": "she never be：be 沒有依照主詞 she 進行正確變化。",
+   "D": "she never is：正確，保留原問句的 be 動詞，並省略已知的 late for school。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為習慣使用 does 代替前面提到的動作，但本題的 late 是形容詞，原問句使用的是 is。",
+   "B": "如果你選 B，可能是因為想加強否定語氣，但 never 本身已經表示「從不」，不需要再加 doesn't。",
+   "C": "如果你選 C，可能是因為知道應使用 be 動詞，但還需要依照主詞 she 選擇正確形式。"
+  },
+  "vocab": [
+   [
+    "late",
+    "adj.",
+    "遲到的；晚的",
+    "be late for school 表示上學遲到"
+   ],
+   [
+    "never",
+    "adv.",
+    "從不",
+    "she never is 表示她從來不會如此"
+   ],
+   [
+    "on time",
+    "adv.",
+    "準時",
+    "get to school on time 表示準時到校"
+   ]
+  ],
+  "memo": "be 動詞問句的省略回答仍保留 be 動詞，頻率副詞可以放在句尾的 be 動詞前面。",
+  "hints": [
+   "先找出 A 問句開頭的動詞。",
+   "B 的回答表示她從來不遲到，已知的內容可以省略。",
+   "簡短回答應保留與原問句相同類型的動詞，並注意 never 本身已有否定意思。"
+  ]
+ },
+ {
+  "id": "prac-g-adverb-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-adverb"
+  ],
+  "level": 2,
+  "stem": "A: How often do you visit your grandparents?\nB: I visit them ___, usually on the first and third Sundays of each month.",
+  "options": {
+   "A": "twice a month",
+   "B": "twice a week",
+   "C": "once a month",
+   "D": "every three months"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "A：你多久去探望祖父母一次？\nB：我每個月去探望他們兩次，通常是在每個月的第一個和第三個星期日。",
+  "full": "A: How often do you visit your grandparents?\nB: I visit them twice a month, usually on the first and third Sundays of each month.",
+  "steps": [
+   "① 先閱讀 B 提供的探望日期，計算每個月探望祖父母的次數。",
+   "② 關鍵字 the first and third Sundays of each month 表示每個月的第一個及第三個星期日。",
+   "③ 本題在測頻率副詞片語中次數與時間單位的搭配。",
+   "④ 每個月探望兩次，因此使用 twice 表示兩次，再搭配 a month 表示每個月。",
+   "⑤ twice a week 表示每週兩次；once a month 表示每月一次；every three months 表示每三個月一次，都與題目提供的頻率不同。"
+  ],
+  "point": {
+   "name": "次數加時間單位的頻率片語",
+   "formula": "once / twice / three times + a + 時間單位.",
+   "tip": "一次用 once，兩次用 twice，三次以上通常使用數字加 times。"
+  },
+  "opts": {
+   "A": "twice a month：正確，表示每個月兩次。",
+   "B": "twice a week：表示每個星期兩次，頻率比題目描述的更高。",
+   "C": "once a month：表示每個月一次，但題目提供了兩個探望日期。",
+   "D": "every three months：表示每三個月一次，不符合每個月探望兩次的情況。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為已經正確算出兩次，但還需要確認這兩次是發生在一週還是一個月內。",
+   "C": "如果你選 C，可能是因為注意到 each month，但沒有將第一個和第三個星期日都計算進去。",
+   "D": "如果你選 D，可能是因為看到 third 就想到數字三，但 third 在本題表示第三個星期日，而不是三個月。"
+  },
+  "vocab": [
+   [
+    "visit",
+    "v.",
+    "探望；拜訪",
+    "visit my grandparents 表示探望祖父母"
+   ],
+   [
+    "twice",
+    "adv.",
+    "兩次",
+    "twice a month 表示每個月兩次"
+   ],
+   [
+    "grandparent",
+    "n.",
+    "祖父母；外祖父母",
+    "grandparents 是複數形式"
+   ]
+  ],
+  "memo": "回答 How often 時，要同時確認事情發生的次數及對應的時間單位。",
+  "hints": [
+   "找出每個月安排了哪些探望日期。",
+   "計算這些日期在一個月內總共出現幾次。",
+   "回想英文表示兩次的特殊單字，以及表示每個月的時間片語。"
+  ]
+ },
+ {
+  "id": "prac-g-adverb-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-adverb"
+  ],
+  "level": 3,
+  "stem": "The old library is closed now, so people can ___ borrow books there. (不再，使用兩個英文單字)",
+  "answer": "no longer",
+  "accept": [],
+  "shuffle": false,
+  "tr": "那間舊圖書館現在已經關閉了，所以人們不再能夠在那裡借書。",
+  "full": "The old library is closed now, so people can no longer borrow books there.",
+  "steps": [
+   "① 先比較圖書館以前可以借書與現在已經關閉的情況。",
+   "② 關鍵字 closed now 表示目前的狀態已經改變。",
+   "③ 本題在測副詞片語 no longer 表示原本的動作或狀態不再持續。",
+   "④ 人們以前可以在圖書館借書，但現在已經無法這麼做，因此使用 no longer，放在情態助動詞 can 後面。",
+   "⑤ 常見錯誤是寫成 not longer、no more longer，或在本題的空格中使用 anymore；這些形式不符合指定句型。"
+  ],
+  "point": {
+   "name": "no longer 表示不再",
+   "formula": "主詞 + no longer + 一般動詞. / 主詞 + 情態助動詞 + no longer + 原形動詞.",
+   "tip": "no longer 強調以前存在的情況現在已經結束，也可以用 not ... anymore 表達相近的意思。"
+  },
+  "vocab": [
+   [
+    "closed",
+    "adj.",
+    "關閉的",
+    "is closed now 表示現在已經關閉"
+   ],
+   [
+    "borrow",
+    "v.",
+    "借入；借用",
+    "borrow books 表示借書"
+   ],
+   [
+    "no longer",
+    "adv.",
+    "不再",
+    "can no longer borrow 表示不再能夠借用"
+   ]
+  ],
+  "memo": "no longer 表示以前可以或曾經做某件事，但現在已經不再如此。",
+  "hints": [
+   "圖書館以前可以提供借書服務，但現在已經關閉。",
+   "空格需要表達某種能力或狀態不再持續。",
+   "回想由兩個英文單字組成、表示「不再」的副詞片語。"
+  ]
+ },
+ {
+  "id": "prac-g-adverb-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-adverb"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "My brother is often tired after basketball practice.",
+   "B": "We have a family dinner every two months.",
+   "C": "Nina goes to the gym three time a week.",
+   "D": "My grandfather no longer drives a car."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：我的哥哥在籃球練習後經常很累。\nB：我們每兩個月舉行一次家庭聚餐。\nC：Nina 每週去健身房三次。\nD：我的祖父不再開車了。",
+  "full": "Nina goes to the gym three times a week.",
+  "steps": [
+   "① 先找出各句的頻率副詞或表示頻率的片語。",
+   "② 關鍵字 often、every two months、three time a week 和 no longer 分別表示不同的頻率或狀態變化。",
+   "③ 本題在測頻率副詞的位置、次數的寫法及 no longer 的用法。",
+   "④ C 的 three 表示三次，time 作為可數名詞表示次數時應使用複數 times，因此應改成 three times a week。",
+   "⑤ A 的 often 正確放在 be 動詞後面；B 的 every two months 正確表示每兩個月；D 的 no longer 正確放在一般動詞 drives 前面。"
+  ],
+  "point": {
+   "name": "頻率片語與副詞位置的錯誤辨識",
+   "formula": "be + 頻率副詞 / 頻率副詞 + 一般動詞 / 數字 + times + a + 時間單位.",
+   "tip": "表示三次以上時，記得將 time 改成複數 times；every 後面也可以接數字與複數時間單位。"
+  },
+  "opts": {
+   "A": "句子正確，often 放在 be 動詞 is 後面。",
+   "B": "句子正確，every two months 表示每兩個月一次。",
+   "C": "句子錯誤，three 後面表示次數的名詞應使用複數 times。",
+   "D": "句子正確，no longer 放在一般動詞 drives 前面，表示不再開車。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為記得頻率副詞通常放在動詞前面，但完整的 be 動詞句中，頻率副詞通常放在 be 動詞後面。",
+   "B": "如果你選 B，可能是因為認為 every 後面只能接單數名詞，但 every 加數字及複數時間單位也是正確的用法。",
+   "D": "如果你選 D，可能是因為不確定 no longer 的位置，但它可以直接放在一般動詞前面。"
+  },
+  "vocab": [
+   [
+    "practice",
+    "n.",
+    "練習",
+    "basketball practice 表示籃球練習"
+   ],
+   [
+    "gym",
+    "n.",
+    "健身房；體育館",
+    "go to the gym 表示去健身房"
+   ],
+   [
+    "drive",
+    "v.",
+    "駕駛；開車",
+    "drive a car 表示開車"
+   ]
+  ],
+  "memo": "表示頻率時，不只要注意副詞的位置，也要注意次數與時間單位的單複數。",
+  "hints": [
+   "題目要求找出不正確的句子。",
+   "分別檢查副詞的位置與表示次數的名詞形式。",
+   "特別留意數字大於一時，後面的可數名詞是否需要使用複數。"
+  ]
+ },
+ {
+  "id": "prac-g-adverb-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-adverb"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，使用 often、once a week、every two weeks 和 no longer：我經常和朋友打羽毛球。我們每週練習一次，而且每兩週參加一次比賽。我們不再一起打電動了。",
+  "answer": "I often play badminton with my friends. We practice once a week and join a game every two weeks. We no longer play video games together.",
+  "checklist": [
+   "有沒有將 often 放在一般動詞 play 前面？",
+   "有沒有使用 once a week 表達每週一次？",
+   "有沒有使用 every two weeks 表達每兩週一次，並將 week 改成複數？",
+   "有沒有將 no longer 放在一般動詞前面，表達不再一起打電動？"
+  ],
+  "shuffle": false,
+  "tr": "我經常和朋友打羽毛球。我們每週練習一次，而且每兩週參加一次比賽。我們不再一起打電動了。",
+  "full": "I often play badminton with my friends. We practice once a week and join a game every two weeks. We no longer play video games together.",
+  "steps": [
+   "① 先將中文內容分成經常進行的活動、固定練習頻率、比賽頻率及已經停止的活動。",
+   "② 關鍵字「經常」、「每週一次」、「每兩週一次」和「不再」分別對應不同的副詞或副詞片語。",
+   "③ 本題在測頻率副詞的位置、次數的表達及 no longer 的綜合運用。",
+   "④ 第一句將 often 放在 play 前面；第二句使用 once a week 和 every two weeks；第三句將 no longer 放在 play 前面。",
+   "⑤ 常見錯誤是將 often 放在動詞與受詞之間、寫成 every two week，或在 no longer 前面額外加入否定助動詞。"
+  ],
+  "point": {
+   "name": "頻率副詞與副詞片語的綜合運用",
+   "formula": "頻率副詞 + 一般動詞 / once a week / every + 數字 + 複數時間單位 / no longer + 一般動詞.",
+   "tip": "單字形式的頻率副詞通常放在一般動詞前面，表示具體次數的頻率片語則常放在句尾。"
+  },
+  "vocab": [
+   [
+    "badminton",
+    "n.",
+    "羽毛球",
+    "play badminton 表示打羽毛球"
+   ],
+   [
+    "practice",
+    "v.",
+    "練習",
+    "practice once a week 表示每週練習一次"
+   ],
+   [
+    "video game",
+    "n.",
+    "電子遊戲；電動遊戲",
+    "play video games 表示打電動"
+   ]
+  ],
+  "memo": "一般頻率副詞注意動詞前後的位置，具體頻率片語注意次數與時間單位。",
+  "hints": [
+   "先找出每個句子中表示頻率或狀態改變的中文詞語。",
+   "第一句和最後一句都需要將指定的副詞或副詞片語放在一般動詞前面。",
+   "第二句包含兩種不同的頻率表達方式，注意一次的特殊寫法與兩週的複數形式。"
+  ]
+ },
+ {
+  "id": "prac-g-plural-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-plural"
+  ],
+  "level": 1,
+  "stem": "There are many ___ in the school library.",
+  "options": {
+   "A": "book",
+   "B": "bookes",
+   "C": "books",
+   "D": "book's"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "學校圖書館裡有很多書。",
+  "full": "There are many books in the school library.",
+  "steps": [
+   "① 先觀察空格前面的 many 和 There are。",
+   "② 關鍵字 many 表示許多，後面需要接複數可數名詞。",
+   "③ 本題在測一般可數名詞的規則複數變化。",
+   "④ book 是可數名詞，形成複數時直接在字尾加 s，因此使用 books。",
+   "⑤ book 是單數；bookes 是錯誤的複數拼法；book's 通常表示單數名詞的所有格，而不是複數。"
+  ],
+  "point": {
+   "name": "many 搭配複數可數名詞",
+   "formula": "many + 複數可數名詞.",
+   "tip": "大部分可數名詞形成複數時直接加 s，例如 book → books、desk → desks。"
+  },
+  "opts": {
+   "A": "book：是單數名詞，不能直接放在 many 後面。",
+   "B": "bookes：複數拼法不正確，book 只需要加 s。",
+   "C": "books：正確，是 book 的複數形式。",
+   "D": "book's：通常表示書的所有關係，撇號不是一般名詞的複數標記。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為已經知道 book 的意思，但忘記 many 後面需要使用複數名詞。",
+   "B": "如果你選 B，可能是因為記得有些名詞形成複數時需要加 es，但 book 不屬於這類名詞。",
+   "D": "如果你選 D，可能是因為將所有格的 's 與複數字尾 s 混淆，可以注意兩者的功能不同。"
+  },
+  "vocab": [
+   [
+    "many",
+    "det.",
+    "許多",
+    "many books 表示許多書"
+   ],
+   [
+    "book",
+    "n.",
+    "書",
+    "複數形式為 books"
+   ],
+   [
+    "library",
+    "n.",
+    "圖書館",
+    "school library 表示學校圖書館"
+   ]
+  ],
+  "memo": "many 後面接複數可數名詞，一般名詞的複數不需要撇號。",
+  "hints": [
+   "many 表示數量不只一個。",
+   "空格中的名詞需要使用複數形式。",
+   "回想 book 屬於直接加 s 的名詞，還是需要特殊字尾變化的名詞。"
+  ]
+ },
+ {
+  "id": "prac-g-plural-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-plural"
+  ],
+  "level": 2,
+  "stem": "During our walk in the forest, we saw one deer near a tree and three more ___ by the river.",
+  "options": {
+   "A": "deers",
+   "B": "deeres",
+   "C": "deer's",
+   "D": "deer"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "我們在森林裡散步時，看見一隻鹿在樹旁，另外還有三隻鹿在河邊。",
+  "full": "During our walk in the forest, we saw one deer near a tree and three more deer by the river.",
+  "steps": [
+   "① 先比較前面的 one deer 和後面的 three more。",
+   "② 關鍵字 three more 表示另外三隻，因此空格需要複數名詞。",
+   "③ 本題在測 deer 的單複數同形規則。",
+   "④ deer 是特殊的可數名詞，單數與複數的拼法相同，因此三隻鹿仍然寫成 three deer。",
+   "⑤ deers 和 deeres 都不是本題所需的標準複數形式；deer's 則是所有格形式。"
+  ],
+  "point": {
+   "name": "deer 的單複數同形",
+   "formula": "one deer / two deer / many deer.",
+   "tip": "有些動物名詞的單數與複數拼法相同，deer 和 sheep 都是常見例子。"
+  },
+  "opts": {
+   "A": "deers：不是一般情況下 deer 的標準複數形式。",
+   "B": "deeres：拼法不正確，deer 不需要加 es。",
+   "C": "deer's：表示鹿的所有關係，而不是三隻鹿。",
+   "D": "deer：正確，deer 的單數與複數拼法相同。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為已經注意到 three 表示複數，但將一般名詞加 s 的規則套用到了特殊名詞。",
+   "B": "如果你選 B，可能是因為認為 deer 需要特殊的複數字尾，但它的特殊之處是單複數拼法完全相同。",
+   "C": "如果你選 C，可能是因為混淆複數與所有格，可以先確認題目是在描述鹿的數量，而不是鹿擁有的東西。"
+  },
+  "vocab": [
+   [
+    "deer",
+    "n.",
+    "鹿",
+    "one deer 和 three deer 使用相同的名詞拼法"
+   ],
+   [
+    "forest",
+    "n.",
+    "森林",
+    "in the forest 表示在森林裡"
+   ],
+   [
+    "river",
+    "n.",
+    "河流",
+    "by the river 表示在河邊"
+   ]
+  ],
+  "memo": "deer 不論是一隻還是多隻，名詞拼法都相同。",
+  "hints": [
+   "前半句已經提供一隻鹿的英文寫法。",
+   "後半句的 three more 表示另外三隻鹿。",
+   "想想這種動物的名稱，是不是單數和複數長得一樣的特殊名詞。"
+  ]
+ },
+ {
+  "id": "prac-g-plural-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-plural"
+  ],
+  "level": 2,
+  "stem": "A: How many sheep does Mr. Brown have?\nB: He has twelve ___, and all of them are white.",
+  "options": {
+   "A": "sheeps",
+   "B": "sheep",
+   "C": "sheepes",
+   "D": "sheep's"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "A：Brown 先生有幾隻綿羊？\nB：他有十二隻綿羊，而且牠們全部都是白色的。",
+  "full": "A: How many sheep does Mr. Brown have?\nB: He has twelve sheep, and all of them are white.",
+  "steps": [
+   "① 先觀察 A 的問句與 B 回答的綿羊數量。",
+   "② 關鍵字 How many、twelve 和 all of them 都指出綿羊的數量不只一隻。",
+   "③ 本題在測 sheep 的單複數同形，以及數字搭配特殊複數名詞的用法。",
+   "④ sheep 是單複數同形的可數名詞，因此即使數量是十二隻，也應保留 sheep 的原本拼法。",
+   "⑤ sheeps 和 sheepes 都是錯誤的複數拼法；sheep's 是所有格形式，不能表示綿羊的數量。"
+  ],
+  "point": {
+   "name": "sheep 的單複數同形",
+   "formula": "one sheep / twelve sheep / How many sheep ...?",
+   "tip": "sheep 雖然沒有複數字尾 s，但仍然是可數名詞，可以搭配數字、many 和 How many。"
+  },
+  "opts": {
+   "A": "sheeps：錯誤，sheep 的複數不需要加 s。",
+   "B": "sheep：正確，十二隻綿羊仍然使用 sheep。",
+   "C": "sheepes：錯誤，sheep 不需要加 es 形成複數。",
+   "D": "sheep's：表示綿羊的所有關係，不是複數形式。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為注意到 twelve 後面需要複數名詞，但 sheep 是不需要加 s 的特殊名詞。",
+   "C": "如果你選 C，可能是因為不確定 sheep 的複數拼法，可以比較問句中 How many 後面的名詞形式。",
+   "D": "如果你選 D，可能是因為將撇號視為複數標記，但英文的所有格與複數是不同的文法概念。"
+  },
+  "vocab": [
+   [
+    "sheep",
+    "n.",
+    "綿羊",
+    "twelve sheep 表示十二隻綿羊"
+   ],
+   [
+    "how many",
+    "phr.",
+    "多少；幾個",
+    "用來詢問可數名詞的數量"
+   ],
+   [
+    "all",
+    "pron.",
+    "全部；所有",
+    "all of them 表示牠們全部"
+   ]
+  ],
+  "memo": "sheep 是可數名詞，但不論數量多少，單數與複數的拼法都相同。",
+  "hints": [
+   "B 回答的數量是十二隻綿羊。",
+   "注意 A 的 How many 後面已經使用了複數名詞。",
+   "回想綿羊是否需要像一般名詞一樣加上複數字尾。"
+  ]
+ },
+ {
+  "id": "prac-g-plural-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-plural"
+  ],
+  "level": 3,
+  "stem": "My little sister has a small fish tank with six gold ___. (fish，使用常見的單複數同形形式)",
+  "answer": "fish",
+  "accept": [],
+  "shuffle": false,
+  "tr": "我的妹妹有一個小魚缸，裡面有六隻金色的魚。",
+  "full": "My little sister has a small fish tank with six gold fish.",
+  "steps": [
+   "① 先觀察空格前面的數字 six，以及括號提供的名詞原形。",
+   "② 關鍵字 six 表示六隻，因此需要使用名詞的複數形式。",
+   "③ 本題在測 fish 表示魚的個體時常見的單複數同形用法。",
+   "④ fish 在計算魚的個體數量時通常使用 fish 作為複數，因此填入 fish。",
+   "⑤ 常見錯誤是直接加 s 寫成 fishs，或加入所有格撇號；fishes 雖然在某些情境中也是合法的複數形式，但不符合本題指定的單複數同形寫法。"
+  ],
+  "point": {
+   "name": "fish 的常見複數形式",
+   "formula": "one fish / six fish / many fish.",
+   "tip": "計算魚的個體數量時通常使用 fish；fishes 也可以是複數，尤其常用於強調不同種類的魚。"
+  },
+  "vocab": [
+   [
+    "fish",
+    "n.",
+    "魚",
+    "six fish 表示六隻魚"
+   ],
+   [
+    "fish tank",
+    "n.",
+    "魚缸",
+    "a small fish tank 表示一個小魚缸"
+   ],
+   [
+    "gold",
+    "adj.",
+    "金色的",
+    "gold fish 在本題表示金色的魚"
+   ]
+  ],
+  "memo": "計算魚的個體數量時，fish 通常維持原本拼法，不需要加複數字尾。",
+  "hints": [
+   "魚缸裡的魚不只一隻。",
+   "題目要求使用 fish 常見的單複數同形形式。",
+   "想想這個特殊名詞形成複數時，是否需要改變原本的拼法。"
+  ]
+ },
+ {
+  "id": "prac-g-plural-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-plural"
+  ],
+  "level": 4,
+  "stem": "Which sentence is NOT correct?",
+  "options": {
+   "A": "We saw many deers near the lake.",
+   "B": "There are four sheep under the tree.",
+   "C": "My father caught three fish this morning.",
+   "D": "Many children are playing in the yard."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "哪一個句子不正確？\nA：我們在湖邊看見許多鹿。\nB：樹下有四隻綿羊。\nC：我的爸爸今天早上抓到了三隻魚。\nD：許多孩子正在院子裡玩耍。",
+  "full": "We saw many deer near the lake.",
+  "steps": [
+   "① 先找出各個句子中表示數量的單字，以及後面搭配的名詞。",
+   "② 關鍵字 many、four 和 three 都表示名詞需要具有複數意義。",
+   "③ 本題在測單複數同形名詞及不規則複數名詞的錯誤辨識。",
+   "④ A 的 deer 是單複數同形名詞，因此 many 後面應使用 deer，而不是 deers。",
+   "⑤ B 的 sheep 和 C 的 fish 都可以使用單複數同形的寫法；D 的 children 是 child 的正確不規則複數形式。"
+  ],
+  "point": {
+   "name": "特殊複數名詞的辨識",
+   "formula": "deer → deer / sheep → sheep / fish → fish（常見形式）/ child → children.",
+   "tip": "並不是所有複數名詞都需要加 s 或 es，有些名詞維持原形，有些則具有特殊的複數變化。"
+  },
+  "opts": {
+   "A": "句子錯誤，deer 的標準複數形式仍然是 deer。",
+   "B": "句子正確，four sheep 表示四隻綿羊，不需要額外加 s。",
+   "C": "句子正確，three fish 是計算三隻魚的常見寫法。",
+   "D": "句子正確，children 是 child 的不規則複數形式，可以搭配 many。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為認為 four 後面的名詞一定要加 s，但 sheep 的單數與複數拼法相同。",
+   "C": "如果你選 C，可能是因為注意到 three 表示複數，但 fish 本身就可以作為複數名詞。",
+   "D": "如果你選 D，可能是因為不熟悉 child 的特殊複數變化，但 children 是正確的複數形式，不需要再加 s。"
+  },
+  "vocab": [
+   [
+    "lake",
+    "n.",
+    "湖泊",
+    "near the lake 表示在湖邊附近"
+   ],
+   [
+    "catch",
+    "v.",
+    "抓住；捕捉",
+    "caught 是 catch 的過去式"
+   ],
+   [
+    "child",
+    "n.",
+    "孩子",
+    "複數形式為 children"
+   ]
+  ],
+  "memo": "判斷複數名詞時，不要只看有沒有 s，也要確認該名詞是否具有特殊複數形式。",
+  "hints": [
+   "題目要求找出文法不正確的句子。",
+   "四個句子中的名詞都具有複數意義，但不一定需要加 s。",
+   "逐一檢查動物名詞是否屬於單複數同形，以及是否多加了不必要的字尾。"
+  ]
+ },
+ {
+  "id": "prac-g-plural-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-plural"
+  ],
+  "level": 5,
+  "stem": "請將下列中文翻譯成英文，注意名詞的單複數及 There is / There are 的用法：池塘裡有許多魚。池塘旁有五隻鹿和兩隻綿羊。樹下有一隻狗。",
+  "answer": "There are many fish in the pond. There are five deer and two sheep next to the pond. There is a dog under the tree.",
+  "checklist": [
+   "有沒有使用 many 搭配 fish 的常見複數形式？",
+   "有沒有正確寫出 five deer 和 two sheep，而沒有額外加入複數字尾？",
+   "有沒有使用 There are 描述多個動物，並使用 There is 描述一隻狗？",
+   "有沒有完整表達池塘裡、池塘旁及樹下的位置資訊？"
+  ],
+  "shuffle": false,
+  "tr": "池塘裡有許多魚。池塘旁有五隻鹿和兩隻綿羊。樹下有一隻狗。",
+  "full": "There are many fish in the pond. There are five deer and two sheep next to the pond. There is a dog under the tree.",
+  "steps": [
+   "① 先找出每個句子中動物的種類、數量與所在位置。",
+   "② 關鍵字「許多魚」、「五隻鹿」、「兩隻綿羊」和「一隻狗」提供名詞單複數的線索。",
+   "③ 本題在測單複數同形名詞與 There is / There are 存在句的綜合運用。",
+   "④ 前兩句描述多個動物，因此使用 There are，並保留 fish、deer 和 sheep 的常見複數拼法；最後一句只有一隻狗，因此使用 There is a dog。",
+   "⑤ 常見錯誤是寫成 deers、sheeps 或 fishs，或因為特殊複數名詞沒有 s，就誤用 There is 描述多個動物。"
+  ],
+  "point": {
+   "name": "單複數同形名詞與存在句",
+   "formula": "There is + 單數名詞. / There are + 複數名詞.",
+   "tip": "即使 sheep、deer 和 fish 的複數形式沒有 s，只要實際數量超過一個，仍應搭配複數動詞。"
+  },
+  "vocab": [
+   [
+    "pond",
+    "n.",
+    "池塘",
+    "in the pond 表示在池塘裡"
+   ],
+   [
+    "next to",
+    "prep.",
+    "在……旁邊",
+    "next to the pond 表示在池塘旁"
+   ],
+   [
+    "under",
+    "prep.",
+    "在……下方",
+    "under the tree 表示在樹下"
+   ]
+  ],
+  "memo": "名詞沒有複數字尾不代表它是單數，選擇 is 或 are 時應依照實際數量判斷。",
+  "hints": [
+   "先將三個句子中的動物分成單數與複數。",
+   "魚、鹿和綿羊都是國中英文常見的單複數同形名詞。",
+   "前兩句描述多個動物，最後一句描述一個動物，請選擇相對應的 be 動詞及位置介系詞。"
+  ]
+ },
+ {
+  "id": "prac-g-response-01",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-response"
+  ],
+  "level": 1,
+  "stem": "A: Is Mr. Lin a doctor?\nB: ___. He works at a hospital and takes care of sick people.",
+  "options": {
+   "A": "Yes, he is",
+   "B": "No, he isn't",
+   "C": "Yes, she is",
+   "D": "Yes, he does"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "tr": "A：林先生是一位醫生嗎？\nB：是的，他是。他在醫院工作，照顧生病的人。",
+  "full": "A: Is Mr. Lin a doctor?\nB: Yes, he is. He works at a hospital and takes care of sick people.",
+  "steps": [
+   "① 先觀察問句的主詞 Mr. Lin 和開頭的 be 動詞 Is。",
+   "② 關鍵字 works at a hospital 和 takes care of sick people 支持肯定回答。",
+   "③ 本題在測 be 動詞問句的簡答，以及回答與補充說明的一致性。",
+   "④ Mr. Lin 應以代名詞 he 代替，問句使用 Is，因此肯定簡答應為 Yes, he is。",
+   "⑤ B 的否定回答與補充說明不符；C 使用錯誤的代名詞；D 使用了不符合原問句的助動詞 does。"
+  ],
+  "point": {
+   "name": "be 動詞問句的肯定簡答",
+   "formula": "Is + 主詞 ...? → Yes, he / she / it is.",
+   "tip": "回答 Yes 或 No 之前，先閱讀後面的補充說明，再確認代名詞與動詞是否正確。"
+  },
+  "opts": {
+   "A": "Yes, he is：正確，代名詞、be 動詞及肯定回答都符合上下文。",
+   "B": "No, he isn't：否定回答與後面的補充說明不符。",
+   "C": "Yes, she is：Mr. Lin 應使用 he，而不是 she。",
+   "D": "Yes, he does：原問句使用 Is，簡答應保留 be 動詞。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為只注意到簡答的文法形式，還沒有將後面的補充說明一起考慮。",
+   "C": "如果你選 C，可能是因為已經判斷出需要肯定回答，但還需要確認人物對應的代名詞。",
+   "D": "如果你選 D，可能是因為注意到後面出現一般動詞 works，但簡答應依照原問句的動詞決定。"
+  },
+  "vocab": [
+   [
+    "doctor",
+    "n.",
+    "醫生",
+    "a doctor 表示一位醫生"
+   ],
+   [
+    "hospital",
+    "n.",
+    "醫院",
+    "work at a hospital 表示在醫院工作"
+   ],
+   [
+    "take care of",
+    "phr. v.",
+    "照顧",
+    "take care of sick people 表示照顧生病的人"
+   ]
+  ],
+  "memo": "簡答要同時檢查 Yes 或 No、主詞代名詞，以及原問句使用的動詞。",
+  "hints": [
+   "先閱讀 B 後面的補充說明。",
+   "Mr. Lin 應該使用哪一個人稱代名詞代替？",
+   "原問句以 be 動詞開頭，因此簡答也應使用相同類型的動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-response-02",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-response"
+  ],
+  "level": 2,
+  "stem": "A: Are these your brother's shoes?\nB: ___. They belong to my cousin.",
+  "options": {
+   "A": "Yes, they are",
+   "B": "No, it isn't",
+   "C": "No, they aren't",
+   "D": "Yes, he is"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "tr": "A：這些是你哥哥的鞋子嗎？\nB：不，它們不是。它們是我表親的鞋子。",
+  "full": "A: Are these your brother's shoes?\nB: No, they aren't. They belong to my cousin.",
+  "steps": [
+   "① 先找出問句真正詢問的對象是 these shoes，而不是 your brother。",
+   "② 關鍵字 belong to my cousin 表示鞋子屬於說話者的表親。",
+   "③ 本題在測複數事物的 be 動詞否定簡答。",
+   "④ 鞋子不屬於哥哥，因此使用 No；shoes 是複數名詞，應以 they 代替，並搭配 aren't。",
+   "⑤ A 的肯定回答與補充說明矛盾；B 使用單數代名詞 it；D 誤將哥哥當成問句的主詞。"
+  ],
+  "point": {
+   "name": "複數事物的否定簡答",
+   "formula": "Are these / those ...? → No, they aren't.",
+   "tip": "回答 Are these 或 Are those 開頭的問句時，通常使用 they 代替複數事物。"
+  },
+  "opts": {
+   "A": "Yes, they are：文法形式正確，但與鞋子屬於表親的補充說明不一致。",
+   "B": "No, it isn't：否定方向正確，但 shoes 是複數，不能使用 it。",
+   "C": "No, they aren't：正確，符合複數主詞及否定語意。",
+   "D": "Yes, he is：問句詢問的是鞋子的歸屬，而不是哥哥的身分。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為已經正確使用 they 和 are，但還需要確認鞋子真正屬於誰。",
+   "B": "如果你選 B，可能是因為已經判斷出需要否定回答，但忘記 shoes 是複數名詞。",
+   "D": "如果你選 D，可能是因為注意到 your brother 是男性，但本題真正詢問的對象是鞋子。"
+  },
+  "vocab": [
+   [
+    "shoe",
+    "n.",
+    "鞋子",
+    "shoes 是複數形式"
+   ],
+   [
+    "belong to",
+    "phr. v.",
+    "屬於",
+    "belong to my cousin 表示屬於我的表親"
+   ],
+   [
+    "cousin",
+    "n.",
+    "堂兄弟姊妹；表兄弟姊妹",
+    "my cousin 表示我的堂親或表親"
+   ]
+  ],
+  "memo": "簡答的代名詞要對應問句真正的主詞，而不是句子中出現的其他人物。",
+  "hints": [
+   "這雙鞋子真正屬於誰？",
+   "問句詢問的是鞋子，而不是哥哥本人。",
+   "選擇符合複數主詞的 be 動詞否定簡答。"
+  ]
+ },
+ {
+  "id": "prac-g-response-03",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-response"
+  ],
+  "level": 2,
+  "stem": "A: Did Lisa finish her homework last night?\nB: ___. She was sick and went to bed early without doing it.",
+  "options": {
+   "A": "Yes, she did",
+   "B": "No, she doesn't",
+   "C": "No, she wasn't",
+   "D": "No, she didn't"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "tr": "A：Lisa 昨天晚上有完成作業嗎？\nB：沒有，她沒有完成。她生病了，沒有寫作業就早早上床睡覺。",
+  "full": "A: Did Lisa finish her homework last night?\nB: No, she didn't. She was sick and went to bed early without doing it.",
+  "steps": [
+   "① 先觀察問句開頭的 Did，確認問句使用過去簡單式。",
+   "② 關鍵字 without doing it 表示 Lisa 沒有寫作業。",
+   "③ 本題在測過去簡單式一般動詞問句的否定簡答。",
+   "④ Lisa 沒有完成作業，因此回答 No；原問句使用 Did，所以簡答使用 didn't，並以 she 代替 Lisa。",
+   "⑤ A 的肯定回答與上下文矛盾；B 使用現在式助動詞；C 使用 be 動詞，與原問句的結構不同。"
+  ],
+  "point": {
+   "name": "Did 問句的否定簡答",
+   "formula": "Did + 主詞 + 原形動詞 ...? → No, 主詞代名詞 + didn't.",
+   "tip": "即使補充說明中出現 was 或 were，簡答仍應依照原問句使用的助動詞決定。"
+  },
+  "opts": {
+   "A": "Yes, she did：表示她完成了作業，與後面的說明不一致。",
+   "B": "No, she doesn't：使用現在簡單式助動詞，不符合 last night 的過去時間。",
+   "C": "No, she wasn't：原問句使用 Did，而不是 Was。",
+   "D": "No, she didn't：正確，符合過去式問句及否定語意。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為已經正確辨認過去式助動詞，但還沒有注意到 without doing it 表示她沒有寫作業。",
+   "B": "如果你選 B，可能是因為習慣第三人稱單數搭配 doesn't，但本題詢問的是昨天晚上的事情。",
+   "C": "如果你選 C，可能是因為受到補充說明 She was sick 的影響，但簡答需要對應前面的 Did 問句。"
+  },
+  "vocab": [
+   [
+    "finish",
+    "v.",
+    "完成",
+    "finish her homework 表示完成她的作業"
+   ],
+   [
+    "sick",
+    "adj.",
+    "生病的",
+    "was sick 表示當時生病了"
+   ],
+   [
+    "without",
+    "prep.",
+    "沒有；未做",
+    "without doing it 表示沒有做那件事"
+   ]
+  ],
+  "memo": "Did 問句的簡答使用 did 或 didn't，不要受到後面其他動詞的影響。",
+  "hints": [
+   "Lisa 昨天晚上究竟有沒有寫作業？",
+   "問句詢問的是過去發生的事情。",
+   "簡答需要使用與 Did 相對應的否定助動詞。"
+  ]
+ },
+ {
+  "id": "prac-g-response-04",
+  "kind": "practice",
+  "type": "fill",
+  "concepts": [
+   "g-response"
+  ],
+  "level": 3,
+  "stem": "A: Can your little brother ride a bike?\nB: No, ___. He's only three years old, and he hasn't learned how to ride one yet. (填入主詞代名詞及否定簡答)",
+  "answer": "he can't",
+  "accept": [
+   "he cannot",
+   "he can not",
+   "he can’t"
+  ],
+  "shuffle": false,
+  "tr": "A：你的弟弟會騎腳踏車嗎？\nB：不，他不會。他才三歲，還沒有學會怎麼騎腳踏車。",
+  "full": "A: Can your little brother ride a bike?\nB: No, he can't. He's only three years old, and he hasn't learned how to ride one yet.",
+  "steps": [
+   "① 先找出問句開頭的情態助動詞 Can，以及主詞 your little brother。",
+   "② 關鍵字 hasn't learned how to ride one yet 表示弟弟還沒有學會騎腳踏車。",
+   "③ 本題在測 Can 問句的否定簡答。",
+   "④ 使用 he 代替 your little brother，並將 can 改成否定形式 can't。",
+   "⑤ 常見錯誤是使用 he doesn't、he isn't，或只寫 can't 而漏掉題目要求的主詞代名詞。"
+  ],
+  "point": {
+   "name": "Can 問句的簡答",
+   "formula": "Can + 主詞 + 原形動詞 ...? → Yes, 主詞代名詞 + can. / No, 主詞代名詞 + can't.",
+   "tip": "Can 問句詢問能力或可能性時，簡答應保留 can 或使用其否定形式 can't。"
+  },
+  "vocab": [
+   [
+    "ride",
+    "v.",
+    "騎乘",
+    "ride a bike 表示騎腳踏車"
+   ],
+   [
+    "learn",
+    "v.",
+    "學習；學會",
+    "learn how to ride 表示學會如何騎乘"
+   ],
+   [
+    "yet",
+    "adv.",
+    "尚未；還",
+    "用於本題的否定句中，表示目前還沒有學會"
+   ]
+  ],
+  "memo": "Can 問句的否定簡答使用主詞代名詞加 can't。",
+  "hints": [
+   "問句詢問弟弟是否具備騎腳踏車的能力。",
+   "使用適合男性單數人物的人稱代名詞。",
+   "將原問句開頭的情態助動詞改成否定形式。"
+  ]
+ },
+ {
+  "id": "prac-g-response-05",
+  "kind": "practice",
+  "type": "mc",
+  "concepts": [
+   "g-response"
+  ],
+  "level": 4,
+  "stem": "Which response is NOT correct?",
+  "options": {
+   "A": "A: Are the windows open? B: Yes, they are. I opened them just now.",
+   "B": "A: Does Eric have a pet? B: No, he doesn't. He has two dogs at home.",
+   "C": "A: Were you at the party? B: No, I wasn't. I stayed at home.",
+   "D": "A: Will Tina come tomorrow? B: Yes, she will. She told me this morning."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "tr": "哪一組問答不正確？\nA：窗戶是開著的嗎？是的，我剛剛打開了它們。\nB：Eric 有養寵物嗎？沒有。他家裡養了兩隻狗。\nC：你當時有參加派對嗎？沒有，我待在家裡。\nD：Tina 明天會來嗎？是的，她今天早上告訴我了。",
+  "full": "A: Does Eric have a pet? B: Yes, he does. He has two dogs at home.",
+  "steps": [
+   "① 先閱讀每一組問答，確認簡答的文法形式。",
+   "② 關鍵字 two dogs at home 表示 Eric 家裡有兩隻狗。",
+   "③ 本題在測 Yes 或 No 是否與後面的補充說明一致。",
+   "④ B 雖然使用了文法正確的否定簡答，但 Eric 有養狗，因此應改成肯定回答 Yes, he does。",
+   "⑤ A 的開窗說明支持肯定回答；C 的待在家裡支持否定回答；D 的補充說明與未來式肯定回答一致。"
+  ],
+  "point": {
+   "name": "簡答與上下文的一致性",
+   "formula": "Yes + 肯定簡答 + 支持肯定的說明. / No + 否定簡答 + 支持否定的說明.",
+   "tip": "簡答的文法正確不代表整組問答正確，還要檢查回答的意思是否前後矛盾。"
+  },
+  "opts": {
+   "A": "問答正確，窗戶剛剛被打開，因此使用肯定回答合理。",
+   "B": "問答錯誤，Eric 明明養了兩隻狗，卻回答自己沒有養寵物。",
+   "C": "問答正確，說話者待在家裡，因此沒有參加派對。",
+   "D": "問答正確，使用 she will 回答 Will Tina 開頭的問句。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為不確定 they 可以代替什麼，但本題的 they 正確代替複數名詞 windows。",
+   "C": "如果你選 C，可能是因為注意到問句使用 Were，但回答者改用 I 作為主詞後，應搭配 wasn't。",
+   "D": "如果你選 D，可能是因為注意到補充說明使用過去式 told，但簡答仍然應依照原問句的未來式 will 決定。"
+  },
+  "vocab": [
+   [
+    "pet",
+    "n.",
+    "寵物",
+    "have a pet 表示養寵物"
+   ],
+   [
+    "just now",
+    "adv.",
+    "剛剛",
+    "表示不久前發生的事情"
+   ],
+   [
+    "stay",
+    "v.",
+    "停留；待在",
+    "stay at home 表示待在家裡"
+   ]
+  ],
+  "memo": "做簡答題時，不只要檢查文法，也要確認 Yes 或 No 與後面的事實一致。",
+  "hints": [
+   "題目要求找出不正確的整組問答。",
+   "不要只檢查助動詞，也要閱讀每個回答的第二句。",
+   "找出簡答所表達的肯定或否定意思與後面事實互相矛盾的選項。"
+  ]
+ },
+ {
+  "id": "prac-g-response-06",
+  "kind": "practice",
+  "type": "self",
+  "concepts": [
+   "g-response"
+  ],
+  "level": 5,
+  "stem": "請根據以下資訊，分別寫出完整的 Yes / No 簡答，不需要重複補充說明。\n1. Is the cake ready?（蛋糕已經做好了。）\n2. Do your parents work on Sundays?（你的父母星期日都休息。）\n3. Did Jack win the race?（Jack 昨天得到第一名。）",
+  "answer": "1. Yes, it is.\n2. No, they don't.\n3. Yes, he did.",
+  "checklist": [
+   "第一題有沒有使用 it 代替單數事物 the cake，並保留 be 動詞？",
+   "第二題有沒有使用 they 代替複數主詞 your parents？",
+   "第三題有沒有使用 he 代替 Jack，並保留過去式助動詞？",
+   "三個回答的 Yes 或 No 是否都與中文提供的事實一致？"
+  ],
+  "shuffle": false,
+  "tr": "1. 蛋糕準備好了嗎？是的，已經準備好了。\n2. 你的父母星期日有上班嗎？沒有，他們沒有上班。\n3. Jack 贏得比賽了嗎？是的，他贏了。",
+  "full": "1. Yes, it is.\n2. No, they don't.\n3. Yes, he did.",
+  "steps": [
+   "① 先閱讀每一題的問句及括號中的中文事實。",
+   "② 關鍵字 Is、Do 和 Did 分別代表三種不同的問句結構。",
+   "③ 本題在測 be 動詞、現在式助動詞及過去式助動詞的簡答。",
+   "④ 第一題使用 Yes, it is；第二題使用 No, they don't；第三題使用 Yes, he did。",
+   "⑤ 常見錯誤是直接重複原本的名詞、混淆 is、do 和 did，或選擇與中文事實不一致的 Yes 或 No。"
+  ],
+  "point": {
+   "name": "不同問句類型的簡答綜合運用",
+   "formula": "Is ...? → Yes, it is. / Do ...? → No, they don't. / Did ...? → Yes, he did.",
+   "tip": "簡答可以分成三個步驟：判斷肯定或否定、選擇主詞代名詞、確認動詞類型與時態。"
+  },
+  "vocab": [
+   [
+    "ready",
+    "adj.",
+    "準備好的",
+    "be ready 表示已經準備完成"
+   ],
+   [
+    "parent",
+    "n.",
+    "父親或母親",
+    "parents 表示父母兩人"
+   ],
+   [
+    "win",
+    "v.",
+    "贏得",
+    "win the race 表示贏得比賽"
+   ]
+  ],
+  "memo": "簡答三步驟：先判斷 Yes 或 No，再選代名詞，最後對應原問句的動詞。",
+  "hints": [
+   "先依照括號中的中文事實，判斷每一題需要肯定還是否定回答。",
+   "蛋糕、父母和 Jack 分別需要不同的人稱代名詞。",
+   "觀察三個問句開頭的動詞，簡答應保留相對應的動詞類型與時態。"
+  ]
+ }
+]

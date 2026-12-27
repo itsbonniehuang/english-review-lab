@@ -1,0 +1,2010 @@
+[
+ {
+  "id": "orig-0043",
+  "source": {
+   "paper": "第五回",
+   "section": "題組",
+   "no": 22
+  },
+  "ctx": "ctx-wendy-jessie",
+  "type": "mc",
+  "stem": "Which is true?",
+  "options": {
+   "A": "Wendy is in the library.",
+   "B": "The gym is near the library.",
+   "C": "Jessie will go to the restaurant by bus.",
+   "D": "Wendy and Jessie will have lunch at Bistro Restaurant."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "food",
+   "travel"
+  ],
+  "level": 2,
+  "tr": "下列哪一個敘述是正確的？",
+  "full": "Wendy and Jessie will have lunch at Bistro Restaurant.",
+  "steps": [
+   "先觀察題目中的 Which is true?，表示我們要找出符合文章內容的敘述。",
+   "找出對話中的關鍵資訊：in front of the library、11 a.m.、far from the gym 和 Taxi。",
+   "這題在測驗閱讀理解中的細節辨識能力，需要確認人物、地點、時間和交通方式。",
+   "Wendy 說她們應該在上午十一點於 Bistro Restaurant 見面，因此可以合理推測她們打算一起吃午餐。",
+   "在圖書館前面的是 Jessie，不是 Wendy；體育館離圖書館很遠；Jessie 打算搭計程車，而不是公車，因此 A、B、C 都不符合文章內容。"
+  ],
+  "point": {
+   "name": "閱讀理解：細節辨識與合理推論",
+   "formula": "題目關鍵字 → 回文章定位 → 核對人物、時間、地點與行動",
+   "tip": "看到與文章相同的單字，不代表整個選項就是正確的；一定要確認人物、地點和動作是否一致，並留意文章提供的線索能否支持選項的推論。"
+  },
+  "opts": {
+   "A": "Wendy 在圖書館裡：文章說的是 Jessie 在圖書館前面，人物與位置都不符合。",
+   "B": "體育館在圖書館附近：文章使用 far from，表示兩個地點相距很遠，而不是很近。",
+   "C": "Jessie 將搭公車去餐廳：對話最後提到 Taxi，表示她打算搭計程車，而不是公車。",
+   "D": "Wendy 和 Jessie 將在 Bistro Restaurant 吃午餐：兩人約好上午十一點在餐廳見面，是最符合文章線索的合理推論。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到了 library，卻不小心把 Wendy 和 Jessie 的位置搞混了，下次可以先確認是誰說出這句話。",
+   "B": "如果你選 B，可能是因為你看到了 gym 和 library 同時出現，但只要再確認 far from 的意思，就能判斷兩個地點的距離。",
+   "C": "如果你選 C，可能是因為你知道 Jessie 需要搭乘交通工具，但別忘了再看看對話最後一個字，確認她選擇的是哪一種交通工具。"
+  },
+  "vocab": [
+   [
+    "in front of",
+    "phr.",
+    "在……前面",
+    "in front of the library 表示 Jessie 位於圖書館前面，而不是圖書館裡面。"
+   ],
+   [
+    "across from",
+    "phr.",
+    "在……正對面",
+    "across from the gym 表示餐廳位於體育館正對面。"
+   ],
+   [
+    "far from",
+    "phr.",
+    "離……很遠",
+    "The library is far from the gym. 表示圖書館離體育館很遠。"
+   ],
+   [
+    "taxi",
+    "n.",
+    "計程車",
+    "Jessie 打算搭計程車前往餐廳。"
+   ]
+  ],
+  "memo": "閱讀細節題不能只看單字有沒有出現，還要核對人物、地點、時間和動作。",
+  "hints": [
+   "找出對話中提到的 library、gym、11 a.m. 和交通工具。",
+   "注意 in front of、far from 和 across from 分別表示什麼位置關係。",
+   "逐一核對選項中的人物、距離和交通方式，再想想兩個人約在餐廳見面的時間可能代表什麼。"
+  ]
+ },
+ {
+  "id": "orig-0044",
+  "source": {
+   "paper": "第五回",
+   "section": "題組",
+   "no": 25
+  },
+  "ctx": "ctx-school-symbol",
+  "type": "mc",
+  "stem": "Which might be Sara's schoolbag?",
+  "options": {
+   "A": "A schoolbag with a monkey on it.",
+   "B": "A schoolbag with a tiger on it.",
+   "C": "A schoolbag with a koala on it.",
+   "D": "A schoolbag with a lion on it."
+  },
+  "answer": "D",
+  "shuffle": false,
+  "concepts": [
+   "r-visual"
+  ],
+  "topics": [
+   "school",
+   "animals"
+  ],
+  "level": 3,
+  "tr": "下列哪一個可能是 Sara 的書包？",
+  "full": "Sara's schoolbag might have a lion on it.",
+  "steps": [
+   "先觀察題目中的 Sara's schoolbag，確認我們要找的是 Sara 書包上的動物圖案。",
+   "找出對話中的 Isn't it our school symbol? 和 Yes, it is.，可知 Sara 的書包上有學校的象徵圖案。",
+   "這題在測驗圖表閱讀與文字資訊整合，需要將人物對話與投票結果連結起來。",
+   "根據投票表格，獅子獲得 35% 的選票，是所有動物中得票率最高的，因此最可能成為學校的象徵。",
+   "猴子只有 5%、老虎有 22%、無尾熊有 23%，得票率都低於獅子，因此較不可能是學校最後選出的象徵。"
+  ],
+  "point": {
+   "name": "閱讀理解：圖表判讀與資訊整合",
+   "formula": "對話線索 + 圖表數據 → 合理推論",
+   "tip": "圖表題通常不能只看數字，也不能只讀對話；先從文字找出要比較的項目，再利用圖表找出符合條件的資訊。"
+  },
+  "opts": {
+   "A": "印有猴子圖案的書包：猴子的得票率只有 5%，並非得票率最高的動物。",
+   "B": "印有老虎圖案的書包：老虎獲得 22% 的選票，但還有其他動物的得票率比牠高。",
+   "C": "印有無尾熊圖案的書包：無尾熊獲得 23% 的選票，排名第二，並非最高票。",
+   "D": "印有獅子圖案的書包：獅子以 35% 的得票率排名第一，最可能成為學校的象徵，因此符合對話線索。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你看到猴子也出現在候選名單中，但還需要比較各種動物的得票率，才能找出最可能獲選的動物。",
+   "B": "如果你選 B，可能是因為你注意到老虎也是受歡迎的動物，但圖表題需要依據實際數據，而不是動物給人的印象來判斷。",
+   "C": "如果你選 C，可能是因為你已經找到了得票率相當高的動物，再仔細比較所有百分比，就能找出真正排名第一的動物。"
+  },
+  "vocab": [
+   [
+    "symbol",
+    "n.",
+    "象徵；標誌",
+    "school symbol 指代表學校的象徵圖案。"
+   ],
+   [
+    "vote",
+    "n.",
+    "選票",
+    "Here are their votes. 表示接下來呈現的是學生的投票結果。"
+   ],
+   [
+    "schoolbag",
+    "n.",
+    "書包",
+    "Sara's schoolbag 指 Sara 的書包。"
+   ],
+   [
+    "choose",
+    "v.",
+    "選擇",
+    "choose an animal to be the symbol of their school 表示選擇一種動物作為學校的象徵。"
+   ]
+  ],
+  "memo": "圖表題先找文字線索，再比較數據，不要只憑自己的印象選答案。",
+  "hints": [
+   "注意 Tiffany 和 Sara 的對話中提到的 school symbol。",
+   "Sara 確認自己的書包上有學校的象徵，因此需要從投票表格找線索。",
+   "比較六種動物的得票百分比，思考哪一種動物最有可能在投票中勝出。"
+  ]
+ },
+ {
+  "id": "orig-0045",
+  "source": {
+   "paper": "第四回",
+   "section": "綜合選擇",
+   "no": 30
+  },
+  "type": "mc",
+  "stem": "A: Do you know that New Year's Eve is on Thursday this year, so we can have a bridge holiday ___?\nB: Great! Then we will have a four-day holiday.",
+  "options": {
+   "A": "on that day",
+   "B": "on the next day",
+   "C": "on the day after tomorrow",
+   "D": "on the weekends"
+  },
+  "answer": "B",
+  "shuffle": false,
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "topics": [
+   "time",
+   "holidays"
+  ],
+  "level": 3,
+  "tr": "A：你知道今年的跨年夜是在星期四嗎？所以我們可以在隔天有一個彈性假日。\nB：太棒了！這樣我們就會有四天的連假。",
+  "full": "Do you know that New Year's Eve is on Thursday this year, so we can have a bridge holiday on the next day?",
+  "steps": [
+   "先觀察空格前面的 have a bridge holiday，表示空格需要填入說明放假時間的片語。",
+   "找出關鍵字 Thursday 和 a four-day holiday，確認對話涉及星期順序與連續假期。",
+   "這題在測驗時間片語的意思，以及如何根據已知日期推算其他日期。",
+   "依照題目設定，星期四之後是星期五，而 on the next day 表示前面提到的某一天的隔天，因此可以將星期四、星期五和週末連成四天假期。",
+   "on that day 指當天；on the day after tomorrow 指以今天為基準的後天；on the weekends 指週末，都無法像 on the next day 一樣明確表示星期四的隔天。"
+  ],
+  "point": {
+   "name": "時間片語：當天、隔天與後天",
+   "formula": "on that day = 在當天；on the next day = 在隔天；the day after tomorrow = 後天",
+   "tip": "the next day 是以前面提到的日期為基準，而 tomorrow 和 the day after tomorrow 通常是以說話當下的今天為基準。"
+  },
+  "opts": {
+   "A": "on that day：在當天，也就是題目提到的星期四，無法表示接在星期四後面的假日。",
+   "B": "on the next day：在隔天，指星期四之後的星期五，符合題目設定的四天連假。",
+   "C": "on the day after tomorrow：在後天，通常以今天為基準，但題目沒有告訴我們今天是星期幾，因此不適合。",
+   "D": "on the weekends：在週末，通常指星期六和星期日，無法明確表示星期五的假日。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你認為 that day 指的是接下來的假日，但 that day 其實是前面提到的那一天，不是它的隔天。",
+   "C": "如果你選 C，可能是因為你把 the next day 和 the day after tomorrow 都理解成之後的某一天，其實兩者的時間基準不同，可以試著畫一條時間線來區分。",
+   "D": "如果你選 D，可能是因為你知道週末通常會放假，但這題真正要找的是能把星期四和週末連接起來的那一天。"
+  },
+  "vocab": [
+   [
+    "New Year's Eve",
+    "n.",
+    "跨年夜；十二月三十一日",
+    "New Year's Eve is on Thursday this year. 表示今年的跨年夜是在星期四。"
+   ],
+   [
+    "bridge holiday",
+    "n.",
+    "銜接假期的彈性假日",
+    "題目中指用來連接原有假日與週末的額外假日。"
+   ],
+   [
+    "the next day",
+    "phr.",
+    "隔天；次日",
+    "以前面提到的星期四為基準，表示星期五。"
+   ],
+   [
+    "four-day",
+    "adj.",
+    "為期四天的",
+    "a four-day holiday 表示為期四天的假期，day 在複合形容詞中使用單數。"
+   ]
+  ],
+  "memo": "the next day 看前文日期，tomorrow 看今天日期，先找時間基準再往後數。",
+  "hints": [
+   "注意 Thursday 和 four-day holiday 這兩個時間線索。",
+   "試著依序寫出星期四、星期五、星期六和星期日，看看哪一天能把前後的假期連起來。",
+   "比較四個時間片語的基準，找出能表示前文所提日期之後一天的片語。"
+  ]
+ },
+ {
+  "id": "orig-0046",
+  "source": {
+   "paper": "第四回",
+   "section": "克漏字",
+   "no": 32
+  },
+  "ctx": "ctx-eli",
+  "type": "mc",
+  "stem": "(32)",
+  "options": {
+   "A": "fourty",
+   "B": "twenty eight",
+   "C": "ninty",
+   "D": "fifty-three"
+  },
+  "answer": "D",
+  "shuffle": false,
+  "concepts": [
+   "v-numbers-time"
+  ],
+  "topics": [
+   "numbers",
+   "life"
+  ],
+  "level": 2,
+  "tr": "他五十三歲。",
+  "full": "He is fifty-three years old.",
+  "steps": [
+   "先觀察空格所在的句子 He is ___ years old.，可知空格需要填入表示年齡的數字。",
+   "注意四個選項中的數字拼字，以及十位數和個位數之間是否有連字號。",
+   "這題在測驗英文基數的正確拼法，而不是根據文章推算 Eli 的實際年齡。",
+   "英文的非整十兩位數，如 21 到 99 之間的 twenty-one、thirty-five 等，書寫時需要在十位數和個位數之間加上連字號，fifty-three 符合正確拼字規則。",
+   "fourty 應改為 forty；twenty eight 應改為 twenty-eight；ninty 應改為 ninety，因此只有 D 的拼法完全正確。"
+  ],
+  "point": {
+   "name": "英文基數：數字拼字與連字號",
+   "formula": "非整十兩位數 = 十位數 + 連字號（-）+ 個位數；年齡 = be + 數字 + years old",
+   "tip": "特別記住 forty 沒有 u、fifty 不是 fivety、ninety 保留 nine 的 e；非整十的兩位數要加連字號，例如 twenty-eight。"
+  },
+  "opts": {
+   "A": "fourty：想表示四十，但正確拼法是 forty，不能保留 four 裡面的 u。",
+   "B": "twenty eight：想表示二十八，但標準書寫方式是 twenty-eight，十位數和個位數之間需要連字號。",
+   "C": "ninty：想表示九十，但正確拼法是 ninety，不能省略字母 e。",
+   "D": "fifty-three：五十三，十位數與個位數的拼字都正確，也有使用連字號，因此符合英文數字的書寫規則。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你依照 four 的拼法加上 ty，這是很常見的拼字混淆，只要特別記住四十是 forty 就可以了。",
+   "B": "如果你選 B，可能是因為你已經知道二十八的英文怎麼念，但忘記英文書寫時需要在十位數和個位數之間加上連字號。",
+   "C": "如果你選 C，可能是因為你按照 ninety 的發音來拼字，下次可以用 nine 加上 ty 的方式幫助自己記住正確拼法。"
+  },
+  "vocab": [
+   [
+    "forty",
+    "adj.",
+    "四十的",
+    "表示數量或年齡時使用，正確拼法不含字母 u。"
+   ],
+   [
+    "twenty-eight",
+    "adj.",
+    "二十八的",
+    "十位數與個位數之間需要使用連字號。"
+   ],
+   [
+    "ninety",
+    "adj.",
+    "九十的",
+    "由 nine 加上 ty 組成，必須保留字母 e。"
+   ],
+   [
+    "years old",
+    "phr.",
+    "……歲",
+    "He is fifty-three years old. 表示他五十三歲。"
+   ]
+  ],
+  "memo": "四十沒有 u，九十保留 e，非整十的兩位數中間要加連字號。",
+  "hints": [
+   "注意空格後面的 years old，以及四個選項的英文拼字。",
+   "回想 forty、fifty、ninety 這類整十數字的特殊拼法。",
+   "逐一檢查每個選項的字母是否正確，以及非整十的兩位數是否有連字號。"
+  ]
+ },
+ {
+  "id": "orig-0047",
+  "source": {
+   "paper": "第四回",
+   "section": "克漏字",
+   "no": 35
+  },
+  "ctx": "ctx-eli",
+  "type": "mc",
+  "stem": "What's the main idea of the reading?",
+  "options": {
+   "A": "Eli's work in the library.",
+   "B": "A woman helps Eli become happy.",
+   "C": "It's about what Eli likes to do.",
+   "D": "Eli becomes a happy man and loses weight."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "r-main-idea"
+  ],
+  "topics": [
+   "life",
+   "feelings"
+  ],
+  "level": 3,
+  "tr": "這篇文章的主要大意是什麼？",
+  "full": "A woman helps Eli become happy.",
+  "steps": [
+   "先觀察題目中的 main idea，表示這題要找的是整篇文章的主要大意，而不是單一細節。",
+   "找出文章中的關鍵線索：very unhappy、a special woman、became a new man 和 Though he is still fat。",
+   "這題在測驗閱讀理解中的主旨判斷，需要理解主角改變前後的差異，以及造成改變的原因。",
+   "Eli 以前很不快樂，但在遇見一位特別的女性之後，他變得開朗，因此文章的核心是這位女性如何帶給 Eli 正面的改變。",
+   "圖書館的工作和興趣只是背景資訊；文章最後也明確表示 Eli 仍然胖胖的，因此不能說他成功減重。"
+  ],
+  "point": {
+   "name": "閱讀理解：文章主旨與轉折訊號",
+   "formula": "人物原本的狀態 → 重要事件或轉折 → 人物最後的改變",
+   "tip": "看到 But、However、Though 等轉折字時要特別注意，因為文章的核心訊息常常出現在轉折之後；主旨必須能概括整篇文章，而不是只描述其中一句話。"
+  },
+  "opts": {
+   "A": "Eli 在圖書館的工作：這只是文章開頭介紹 Eli 的背景資訊，並非整篇文章的重點。",
+   "B": "一位女性幫助 Eli 變得快樂：完整概括了 Eli 原本不快樂、遇見一位女性，以及最後變得開朗的主要故事。",
+   "C": "這篇文章是關於 Eli 喜歡做的事情：美食和拉小提琴只是他的興趣，並非文章主要描述的改變。",
+   "D": "Eli 變成快樂的人並且成功減重：變得快樂符合文章內容，但文章明確表示他仍然胖胖的，因此減重的部分不正確。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到文章第一句介紹 Eli 的工作，但主旨題需要繼續閱讀後面的內容，才能知道作者真正想說的故事。",
+   "C": "如果你選 C，可能是因為你記住了 Eli 喜歡吃美食和拉小提琴，但可以再想想文章花了更多篇幅描述他的興趣，還是他的人生改變。",
+   "D": "如果你選 D，可能是因為你已經掌握 Eli 變得快樂的重點，但還需要確認選項中的每一項敘述，尤其是文章最後有沒有提到他的體重改變。"
+  },
+  "vocab": [
+   [
+    "main idea",
+    "n.",
+    "主要大意；主旨",
+    "What's the main idea of the reading? 是詢問整篇文章最重要的訊息。"
+   ],
+   [
+    "feel blue",
+    "phr.",
+    "感到憂鬱；心情低落",
+    "He felt blue all the time. 表示 Eli 以前總是心情不好。"
+   ],
+   [
+    "become",
+    "v.",
+    "變成；變得",
+    "become a new man 表示 Eli 的心態或個性有了很大的改變。"
+   ],
+   [
+    "outgoing",
+    "adj.",
+    "外向的；開朗的",
+    "文章最後用 out-going 描述 Eli 現在變得開朗，現代英文常寫作 outgoing。"
+   ]
+  ],
+  "memo": "主旨題找整篇文章的核心改變，不要把開頭的背景資訊當成全文重點。",
+  "hints": [
+   "注意文章標題 Eli Becomes a New Man，以及文章中兩次出現的 But。",
+   "主旨應該能概括 Eli 改變前的狀態、造成改變的事件，以及改變後的結果。",
+   "比較各選項是否涵蓋整篇故事，並利用最後一句確認 Eli 哪些地方改變了、哪些地方沒有改變。"
+  ]
+ },
+ {
+  "id": "orig-0048",
+  "source": {
+   "paper": "第四回",
+   "section": "克漏字",
+   "no": 36
+  },
+  "ctx": "ctx-annie",
+  "type": "mc",
+  "stem": "(36)",
+  "options": {
+   "A": "hide",
+   "B": "hides",
+   "C": "are hiding",
+   "D": "is hiding"
+  },
+  "answer": "C",
+  "shuffle": false,
+  "concepts": [
+   "g-progressive",
+   "g-sv-agree"
+  ],
+  "topics": [
+   "friends",
+   "birthday"
+  ],
+  "level": 3,
+  "tr": "Annie 的朋友 Mia、Lisa 和 Bill 正在餐廳裡把禮物藏在各個地方。",
+  "full": "Annie's friends, Mia, Lisa, and Bill are hiding the gifts here and there at a restaurant.",
+  "steps": [
+   "先找出句子的主詞 Annie's friends, Mia, Lisa, and Bill，以及空格後面的受詞 the gifts。",
+   "注意 friends 是複數，而且前一句 Today is Annie's birthday. 和後面的禮物描述都在呈現今天生日派對的情境。",
+   "這題同時測驗現在進行式和主詞動詞一致，也就是要判斷動作發生的時間，以及主詞是單數還是複數。",
+   "文章描述朋友們正在為今天的生日派對藏禮物，適合使用現在進行式 be + V-ing；主詞是三位朋友，屬於複數，因此使用 are hiding。",
+   "hide 是現在簡單式，通常描述習慣或一般事實；hides 是第三人稱單數的現在簡單式；is hiding 雖然是現在進行式，但不適用於這裡的複數主詞。"
+  ],
+  "point": {
+   "name": "現在進行式與主詞動詞一致",
+   "formula": "主詞 + am / is / are + V-ing；I + am；He / She / It + is；You / We / They + are",
+   "tip": "先判斷動作是不是正在進行，再判斷主詞的單複數；另外，hide 變成現在分詞時，要去掉字尾不發音的 e，再加上 ing，成為 hiding。"
+  },
+  "opts": {
+   "A": "hide：藏起來，是現在簡單式的原形動詞，雖然可以搭配複數主詞，但不如現在進行式符合文章正在準備生日派對的情境。",
+   "B": "hides：藏起來，是第三人稱單數的現在簡單式，不適用於 Mia、Lisa 和 Bill 這個複數主詞。",
+   "C": "are hiding：正在藏起來，符合現在進行式的句型，也正確使用與複數主詞搭配的 are。",
+   "D": "is hiding：正在藏起來，雖然使用了現在進行式，但 is 應搭配第三人稱單數主詞，而不是三位朋友。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你已經知道複數主詞後面可以使用原形動詞，這個觀念很好，再多注意文章描述的是平常的習慣，還是目前正在發生的事情。",
+   "B": "如果你選 B，可能是因為你記得第三人稱現在簡單式的動詞需要加 s，但這個規則只適用於第三人稱單數主詞，下次可以先數一數主詞有幾個人。",
+   "D": "如果你選 D，可能是因為你已經正確判斷出這裡需要現在進行式，只要再確認主詞是單數還是複數，就能選出適合的 be 動詞。"
+  },
+  "vocab": [
+   [
+    "hide",
+    "v.",
+    "藏起來；隱藏",
+    "hide the gifts 表示把禮物藏起來，現在分詞為 hiding。"
+   ],
+   [
+    "gift",
+    "n.",
+    "禮物",
+    "the gifts 指朋友們為 Annie 準備的生日禮物。"
+   ],
+   [
+    "here and there",
+    "phr.",
+    "到處；各個地方",
+    "hide the gifts here and there 表示把禮物分別藏在不同的地方。"
+   ],
+   [
+    "carefully",
+    "adv.",
+    "仔細地；小心地",
+    "If you look carefully 表示如果你仔細觀察，就能發現藏起來的禮物。"
+   ]
+  ],
+  "memo": "現在進行式先看動作，再看主詞：正在做用 be + V-ing，多人搭配複數 be 動詞。",
+  "hints": [
+   "找出空格前面的完整主詞，注意 friends 和三個人名。",
+   "想想文章描述的是朋友們平常的習慣，還是今天生日派對中正在進行的活動。",
+   "如果使用現在進行式，就需要 be 動詞加上 V-ing，再根據主詞的人數選擇適合的 be 動詞。"
+  ]
+ },
+ {
+  "id": "orig-0049",
+  "source": {
+   "paper": "第四回",
+   "section": "克漏字",
+   "no": 39
+  },
+  "ctx": "ctx-annie",
+  "type": "mc",
+  "stem": "(39)",
+  "options": {
+   "A": "It's a new toy.",
+   "B": "It's a gift from Bill and Mia.",
+   "C": "It's an old toy.",
+   "D": "They bought it at a toy store."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "topics": [
+   "birthday",
+   "friends"
+  ],
+  "level": 3,
+  "tr": "它是一個舊玩具。",
+  "full": "It's an old toy.",
+  "steps": [
+   "先閱讀空格前後的句子，確認空格中的 it 指的是前一句提到的 a blue doll，也就是一個藍色的玩偶。",
+   "找出空格後面的關鍵線索：Annie lost the doll three days ago 和 one of them found it。",
+   "這題在測驗克漏字的上下文邏輯，需要根據前後文判斷哪一句話最適合放入空格。",
+   "Annie 三天前弄丟了這個玩偶，後來其中一位朋友找到了它，表示這個玩偶原本就屬於 Annie，因此是她原有的舊玩具。",
+   "文章沒有說這是新玩具，也沒有說是 Bill 和 Mia 一起送的，更沒有提到朋友們在玩具店購買它，因此 A、B、D 都缺乏文章線索支持。"
+  ],
+  "point": {
+   "name": "克漏字：上下文邏輯與代名詞指涉",
+   "formula": "確認代名詞指涉的事物 → 閱讀空格前後文 → 找出符合線索的句子",
+   "tip": "遇到整句填空題時，不要只讀空格前面的句子，後面的句子也可能是在解釋空格中的內容；另外，old toy 不一定是破舊的玩具，也可以指原本就擁有的玩具。"
+  },
+  "opts": {
+   "A": "It's a new toy.：它是一個新玩具，但 Annie 三天前就已經擁有這個玩偶，因此不符合文章想強調的內容。",
+   "B": "It's a gift from Bill and Mia.：它是 Bill 和 Mia 送的禮物，但文章只說其中一位朋友找到了玩偶，沒有指出是哪兩位朋友送的。",
+   "C": "It's an old toy.：它是一個舊玩具，符合 Annie 原本就擁有這個玩偶，後來弄丟又被朋友找回來的情節。",
+   "D": "They bought it at a toy store.：他們在玩具店買了它，但文章說的是朋友找回 Annie 弄丟的玩偶，而不是另外購買一個玩偶。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你想到生日禮物通常是新買的東西，但這題有一個特別的故事，可以再看看 Annie 三天前發生了什麼事。",
+   "B": "如果你選 B，可能是因為你注意到 Bill 和 Mia 都是參加派對的朋友，但閱讀題需要確認文章是否真的有指出送禮者的身分。",
+   "D": "如果你選 D，可能是因為你將玩偶和玩具店聯想在一起，這是合理的生活經驗，但這題需要依據文章中的 lost 和 found 來判斷。"
+  },
+  "vocab": [
+   [
+    "doll",
+    "n.",
+    "玩偶；洋娃娃",
+    "a blue doll 指藏在桌子下方的藍色玩偶。"
+   ],
+   [
+    "lose",
+    "v.",
+    "遺失；弄丟",
+    "Annie lost the doll three days ago. 表示 Annie 三天前弄丟了玩偶，lost 是 lose 的過去式。"
+   ],
+   [
+    "find",
+    "v.",
+    "找到；發現",
+    "one of them found it 表示其中一位朋友找到了玩偶，found 是 find 的過去式。"
+   ],
+   [
+    "ago",
+    "adv.",
+    "以前；……之前",
+    "three days ago 表示三天前，通常搭配過去簡單式。"
+   ]
+  ],
+  "memo": "克漏字整句填空要前後一起讀，後一句常常就是前一句的解釋。",
+  "hints": [
+   "先確認四個選項中的 it 指的是文章中的哪一樣東西。",
+   "注意空格後面的 lost 和 found，想想這兩個動詞之間的關係。",
+   "思考這個玩偶在生日派對之前是否就已經屬於 Annie，再排除文章沒有提到的購買方式或送禮者。"
+  ]
+ },
+ {
+  "id": "orig-0050",
+  "source": {
+   "paper": "第四回",
+   "section": "克漏字",
+   "no": 40
+  },
+  "ctx": "ctx-annie",
+  "type": "mc",
+  "stem": "(40)",
+  "options": {
+   "A": "will be",
+   "B": "is",
+   "C": "will",
+   "D": "are"
+  },
+  "answer": "A",
+  "shuffle": false,
+  "concepts": [
+   "g-future"
+  ],
+  "topics": [
+   "birthday",
+   "feelings"
+  ],
+  "level": 3,
+  "tr": "Annie 將會對這件事感到非常開心。",
+  "full": "Annie will be very happy about that.",
+  "steps": [
+   "先觀察空格前面的主詞 Annie，以及空格後面的 very happy，確認 happy 是形容詞。",
+   "找出文章中的情境線索：朋友們正在藏禮物，而 Annie 遺失的玩偶已經被其中一位朋友找到了。",
+   "這題在測驗未來式，以及形容詞前面需要搭配 be 動詞的句型。",
+   "文章正在描述朋友們為生日派對準備驚喜的情境，依照題目預期的語意，Annie 發現玩偶後將會很開心，因此使用未來式 will be，後面接形容詞 happy。",
+   "is 表示目前的狀態，雖然文法正確，但不如 will be 符合預測 Annie 之後反應的情境；will 後面不能直接接形容詞；are 則不適用於單數主詞 Annie。"
+  ],
+  "point": {
+   "name": "未來式：will be + 形容詞",
+   "formula": "主詞 + will + 原形動詞；主詞 + will be + 形容詞",
+   "tip": "will 是助動詞，後面必須接原形動詞；如果要描述未來的心情或狀態，例如開心、忙碌或疲倦，就要使用 will be happy、will be busy 或 will be tired。"
+  },
+  "opts": {
+   "A": "will be：將會是；將會感到，後面可以接形容詞 happy，符合預測 Annie 發現玩偶後心情的語境。",
+   "B": "is：是；感到，文法上可以搭配 Annie 和 happy，但表示目前的狀態，不如未來式符合這題預期的驚喜情境。",
+   "C": "will：將會，是助動詞，後面必須接原形動詞，不能直接接形容詞 happy。",
+   "D": "are：是，通常搭配 you 或複數主詞，而 Annie 是第三人稱單數主詞，因此不適合。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你已經知道單數主詞可以搭配 is，這個文法觀念是正確的，只要再留意文章是在描述 Annie 現在的心情，還是在預測她收到驚喜後的反應。",
+   "C": "如果你選 C，可能是因為你已經掌握了未來式需要使用 will，但 happy 是形容詞，不是動詞，因此還需要補上適合的原形動詞。",
+   "D": "如果你選 D，可能是因為你記得形容詞前面需要 be 動詞，再確認一下 Annie 是一個人，以及句子要表達的時間，就能選出更適合的形式。"
+  },
+  "vocab": [
+   [
+    "happy",
+    "adj.",
+    "開心的；快樂的",
+    "very happy 表示非常開心，happy 是形容詞，需要搭配適當的動詞。"
+   ],
+   [
+    "be happy about",
+    "phr.",
+    "對……感到開心",
+    "be happy about that 表示對找回遺失玩偶這件事感到開心。"
+   ],
+   [
+    "will",
+    "v.",
+    "將會（助動詞）",
+    "will be very happy 表示預期某人之後會感到非常開心。"
+   ],
+   [
+    "can't wait to",
+    "phr.",
+    "迫不及待想要……",
+    "They can't wait to have fun at the party. 表示他們迫不及待想在派對上玩得開心。"
+   ]
+  ],
+  "memo": "未來的動作用 will + 原形動詞，未來的狀態用 will be + 形容詞。",
+  "hints": [
+   "注意空格後面的 happy 是什麼詞性。",
+   "想想文章是在描述 Annie 已經出現的反應，還是在預測她發現驚喜之後的心情。",
+   "未來式的助動詞後面需要接原形動詞，不能直接接表示心情的形容詞。"
+  ]
+ },
+ {
+  "id": "orig-0051",
+  "source": {
+   "paper": "第四回",
+   "section": "綜合選擇",
+   "no": 26
+  },
+  "type": "mc",
+  "stem": "Choose the CORRECT sentence.",
+  "options": {
+   "A": "Lets' don't run in the classroom.",
+   "B": "Bill enjoys to sing and dancing in the bathroom.",
+   "C": "The juice are orange juice and apple juice.",
+   "D": "Listen! Someone is singing in the music classroom."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "g-progressive"
+  ],
+  "topics": [
+   "school",
+   "daily-life"
+  ],
+  "level": 4,
+  "tr": "請選出文法正確的句子。",
+  "full": "Listen! Someone is singing in the music classroom.",
+  "steps": [
+   "先觀察題目中的 CORRECT sentence，表示這題需要檢查四個完整句子的文法，而不是只判斷句意。",
+   "找出各選項的文法關鍵字：Lets' don't、enjoys、juice are，以及 Listen! 和 Someone。",
+   "這題綜合測驗現在進行式、祈使句、動名詞、不可數名詞，以及主詞動詞一致。",
+   "Listen! 表示說話者正在提醒別人聽目前發生的事情，適合使用現在進行式；someone 在文法上視為單數，因此 Someone is singing 的結構正確。",
+   "A 的正確句型應為 Let's not run；B 的 enjoy 後面應接 V-ing，且兩個並列動作應使用一致的形式；C 的 juice 是不可數名詞，應搭配 is，而不是 are。"
+  ],
+  "point": {
+   "name": "現在進行式與綜合文法辨識",
+   "formula": "Listen! / Look! + 主詞 + am / is / are + V-ing；Someone + is + V-ing",
+   "tip": "Listen! 和 Look! 常提醒我們注意正在發生的動作；someone、everyone、anyone 和 nobody 在文法上都視為單數，因此現在進行式要搭配 is。"
+  },
+  "opts": {
+   "A": "Lets' don't run in the classroom.：想表達我們不要在教室裡跑步，但 Let's 的撇號位置錯誤，否定句型也應改為 Let's not run in the classroom.",
+   "B": "Bill enjoys to sing and dancing in the bathroom.：想表達 Bill 喜歡在浴室唱歌和跳舞，但 enjoy 後面應接 V-ing，正確句子為 Bill enjoys singing and dancing in the bathroom.",
+   "C": "The juice are orange juice and apple juice.：想表達果汁有柳橙汁和蘋果汁，但 juice 通常是不可數名詞，不能直接搭配 are；更自然的說法是 There are two kinds of juice: orange juice and apple juice.",
+   "D": "Listen! Someone is singing in the music classroom.：聽！有人正在音樂教室裡唱歌，現在進行式和單數主詞搭配的 be 動詞都正確。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你記得 Don't run. 是正確的否定祈使句，但加入 Let's 之後，否定形式會改成 Let's not + 原形動詞。",
+   "B": "如果你選 B，可能是因為你把 enjoy 和 like 的用法混在一起，like 可以接 to V 或 V-ing，但 enjoy 後面接動作時應使用 V-ing。",
+   "C": "如果你選 C，可能是因為你看到柳橙汁和蘋果汁兩種飲料，就認為主詞是複數，但真正的主詞是不可數名詞 juice，要特別注意主詞本身的文法性質。"
+  },
+  "vocab": [
+   [
+    "enjoy",
+    "v.",
+    "享受；喜歡",
+    "enjoy singing and dancing 表示喜歡唱歌和跳舞，enjoy 後面接動作時使用 V-ing。"
+   ],
+   [
+    "juice",
+    "n.",
+    "果汁",
+    "juice 通常是不可數名詞，如果要表示兩種果汁，可以使用 two kinds of juice。"
+   ],
+   [
+    "someone",
+    "pron.",
+    "某人；有人",
+    "Someone is singing. 表示有人正在唱歌，someone 在文法上視為單數。"
+   ],
+   [
+    "music classroom",
+    "n.",
+    "音樂教室",
+    "in the music classroom 表示在音樂教室裡。"
+   ]
+  ],
+  "memo": "Let's not、enjoy V-ing、不可數名詞搭配單數動詞、someone 搭配單數動詞，四個規則分開記。",
+  "hints": [
+   "分別圈出四個選項中的 Let's、enjoy、juice 和 Someone。",
+   "回想 Let's 的否定句型、enjoy 後面的動詞形式，以及不可數名詞的用法。",
+   "逐句檢查主詞和動詞是否一致，並思考 Listen! 通常是在提醒別人注意什麼時間發生的動作。"
+  ]
+ },
+ {
+  "id": "orig-0052",
+  "source": {
+   "paper": "第四回",
+   "section": "綜合選擇",
+   "no": 13
+  },
+  "type": "mc",
+  "stem": "After her daughters ___ to school, she goes jogging every day.",
+  "options": {
+   "A": "go",
+   "B": "goes",
+   "C": "going",
+   "D": "are going"
+  },
+  "answer": "A",
+  "shuffle": false,
+  "concepts": [
+   "g-sv-agree"
+  ],
+  "topics": [
+   "family",
+   "daily-life"
+  ],
+  "level": 3,
+  "tr": "她每天在女兒們去上學之後，就會去慢跑。",
+  "full": "After her daughters go to school, she goes jogging every day.",
+  "steps": [
+   "先利用逗號將句子分成兩個部分：After her daughters ___ to school 和 she goes jogging every day。",
+   "找出空格所在部分的主詞 her daughters，以及表示每天固定習慣的時間片語 every day。",
+   "這題在測驗現在簡單式、主詞動詞一致，以及 after 引導的時間副詞子句。",
+   "整句描述每天固定發生的事情，因此使用現在簡單式；空格前面的 daughters 是複數主詞，相當於 they，所以動詞使用原形 go。",
+   "goes 適用於第三人稱單數主詞；going 單獨使用無法成為這個子句的完整動詞；are going 雖然可以搭配複數主詞，但現在進行式不如現在簡單式符合每天固定習慣的語境。"
+  ],
+  "point": {
+   "name": "現在簡單式：主詞動詞一致與 after 子句",
+   "formula": "After + 主詞 + 現在簡單式動詞, 主詞 + 現在簡單式動詞；He / She / It + V-s / V-es；I / You / We / They + 原形動詞",
+   "tip": "一個句子有兩個子句時，要分別找出各自的主詞，不能因為後面的主詞是 she，就把前面複數主詞的動詞也加上 s 或 es。"
+  },
+  "opts": {
+   "A": "go：去，是原形動詞，符合複數主詞 her daughters，也符合每天固定上學的現在簡單式語境。",
+   "B": "goes：去，是第三人稱單數的現在簡單式動詞，但空格前面的 daughters 是複數，因此不適合。",
+   "C": "going：去，是 V-ing 形式，但這裡 after 後面已有主詞 her daughters，需要能構成完整子句的動詞，不能單獨使用 going。",
+   "D": "are going：正在前往，主詞與 be 動詞的搭配正確，但現在進行式不如現在簡單式適合描述每天固定發生的先後活動。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你受到後面 she goes jogging 的影響，但逗號前後有不同的主詞，記得分開判斷每個動詞的形式。",
+   "C": "如果你選 C，可能是因為你記得 after 後面可以接 V-ing，這個觀念沒有錯，但本題 after 後面已經有自己的主詞，因此需要使用完整的子句。",
+   "D": "如果你選 D，可能是因為你已經正確判斷 daughters 是複數，但還需要注意 every day 表示固定習慣，並不特別強調某個動作正在進行。"
+  },
+  "vocab": [
+   [
+    "after",
+    "conj.",
+    "在……之後",
+    "After her daughters go to school 表示在她的女兒們去上學之後。"
+   ],
+   [
+    "daughter",
+    "n.",
+    "女兒",
+    "her daughters 表示她的女兒們，字尾的 s 代表複數。"
+   ],
+   [
+    "go jogging",
+    "phr.",
+    "去慢跑",
+    "she goes jogging 表示她去慢跑，go + V-ing 可以用來表示從事某些活動。"
+   ],
+   [
+    "every day",
+    "phr.",
+    "每天",
+    "every day 表示固定的時間頻率，是現在簡單式常見的時間線索。"
+   ]
+  ],
+  "memo": "看到 every day 先想到現在簡單式；一句有兩個主詞，動詞就要分開判斷。",
+  "hints": [
+   "圈出空格前面的 her daughters，以及句尾的 every day。",
+   "想想每天固定發生的事情通常使用哪一種時態。",
+   "將 her daughters 換成適合的人稱代名詞，再根據這個主詞判斷動詞是否需要加 s 或 es。"
+  ]
+ },
+ {
+  "id": "orig-0053",
+  "source": {
+   "paper": "第四回",
+   "section": "綜合選擇",
+   "no": 16
+  },
+  "type": "mc",
+  "stem": "A: I don't want the ___. It's really heavy.\nB: If you don't want it, you can put it in the donation box.",
+  "options": {
+   "A": "chart",
+   "B": "charge",
+   "C": "change",
+   "D": "chance"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "money",
+   "daily-life"
+  ],
+  "level": 3,
+  "tr": "A：我不想要這些零錢，它們真的很重。\nB：如果你不想要，可以把它們放進捐款箱裡。",
+  "full": "I don't want the change. It's really heavy.",
+  "steps": [
+   "先觀察空格前面的 the，以及後面的 It's really heavy.，可知空格應填入一個可以具有重量的事物。",
+   "找出對話中的另一個重要線索 donation box，意思是捐款箱。",
+   "這題在測驗單字的語境判斷，以及外觀相似單字的意思辨識，特別是 change 的不同意思。",
+   "能放進捐款箱、累積起來又可能很重的東西，最符合零錢或硬幣的特徵，而 change 當名詞時可以表示零錢，因此適合填入空格。",
+   "chart 是圖表；charge 可以表示費用或收費；chance 是機會，這些意思都不如零錢符合重量與捐款箱的雙重線索。"
+  ],
+  "point": {
+   "name": "單字語境辨識：change 的一字多義",
+   "formula": "change (v.) = 改變；change (n.) = 改變、變化或零錢",
+   "tip": "看到 change 不要只想到改變；如果句子出現 money、coins、pay、cash 或 donation box 等與金錢有關的單字，change 很可能表示零錢或找回的錢。"
+  },
+  "opts": {
+   "A": "chart：圖表，例如長條圖或統計圖表，通常不是放入捐款箱中的物品，不符合對話情境。",
+   "B": "charge：費用；收費，雖然與金錢有關，但費用本身是抽象概念，不能直接拿起來放進捐款箱。",
+   "C": "change：零錢；找回的錢，在本題指硬幣形式的零錢，符合重量較重且可以放入捐款箱的線索。",
+   "D": "chance：機會；可能性，是抽象概念，沒有實際重量，也不能放進捐款箱。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為 chart 和其他選項的拼字很相似，但可以試著將圖表的意思代入第二句，看看是否符合捐款箱的用途。",
+   "B": "如果你選 B，可能是因為你知道 charge 和金錢有關，這個聯想方向很好，但還需要區分費用這個抽象概念與可以實際拿在手上的金錢。",
+   "D": "如果你選 D，可能是因為 chance 和 change 只有一個字母不同，很容易混淆，下次可以將兩個單字分別放進與金錢和機會有關的例句中練習。"
+  },
+  "vocab": [
+   [
+    "change",
+    "n.",
+    "零錢；找回的錢；改變",
+    "the change 在本題指硬幣形式的零錢，表示零錢時通常是不可數名詞。"
+   ],
+   [
+    "heavy",
+    "adj.",
+    "重的；沉重的",
+    "It's really heavy. 表示這些零錢累積起來真的很重。"
+   ],
+   [
+    "donation box",
+    "n.",
+    "捐款箱",
+    "put it in the donation box 表示把零錢放進捐款箱裡。"
+   ],
+   [
+    "chance",
+    "n.",
+    "機會；可能性",
+    "chance 和 change 的拼字相似，但 chance 表示機會，例如 have a chance to win。"
+   ]
+  ],
+  "memo": "Change 不只代表改變，買東西找回來的零錢也叫 change。",
+  "hints": [
+   "注意對話中的 heavy 和 donation box 這兩個關鍵字。",
+   "空格中的東西應該具有實際重量，而且可以被放進捐款箱。",
+   "比較四個單字的名詞意思，特別留意有些單字除了最常見的意思之外，還有與金錢有關的其他意思。"
+  ]
+ },
+ {
+  "id": "orig-0054",
+  "source": {
+   "paper": "第四回",
+   "section": "綜合選擇",
+   "no": 17
+  },
+  "type": "mc",
+  "stem": "I got a ___ with a beautiful Big Ben on it from the UK last week.",
+  "options": {
+   "A": "footprint",
+   "B": "hairy",
+   "C": "clerk",
+   "D": "postcard"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "travel",
+   "countries"
+  ],
+  "level": 2,
+  "tr": "我上星期收到了一張來自英國、上面印有美麗大笨鐘圖案的明信片。",
+  "full": "I got a postcard with a beautiful Big Ben on it from the UK last week.",
+  "steps": [
+   "先觀察空格前面的不定冠詞 a，表示空格需要填入一個可以用 a 修飾的單數可數名詞。",
+   "找出句子中的關鍵線索：with a beautiful Big Ben on it、from the UK 和 got。",
+   "這題在測驗單字的詞性辨識與語境判斷，需要同時確認單字的文法功能和意思是否符合句子。",
+   "Big Ben 是英國倫敦著名的地標，而旅遊明信片上經常印有當地著名景點的照片或圖案，因此 postcard 符合收到一件來自英國、上面印有地標圖案的物品這個情境。",
+   "footprint 是腳印，不是常見的旅遊紀念品；hairy 是形容詞，不能單獨放在 a 後面當作這裡的名詞；clerk 是店員或職員，指人而不是印有景點圖案的物品。"
+  ],
+  "point": {
+   "name": "單字語境辨識與 with 介系詞片語",
+   "formula": "a / an + 單數可數名詞；a + 名詞 + with + 圖案或特徵 + on it",
+   "tip": "with 在這裡不是和某人一起的意思，而是表示帶有某種特徵；例如 a bag with a cat on it 表示一個上面有貓咪圖案的包包。"
+  },
+  "opts": {
+   "A": "footprint：腳印；足跡，雖然是可數名詞，但不符合收到一件來自英國、上面印有大笨鐘圖案的物品這個情境。",
+   "B": "hairy：多毛的；毛茸茸的，是形容詞，不能單獨放在 a 後面作為這個句子所需要的名詞。",
+   "C": "clerk：店員；職員，是指人的可數名詞，但不符合句子描述物品上印有景點圖案的語意。",
+   "D": "postcard：明信片，是單數可數名詞，明信片上經常印有著名景點的照片或圖案，符合完整句意。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你知道 footprint 是可以用 a 修飾的名詞，但還需要將它的中文意思代入整句，確認是否符合收到旅遊紀念品的情境。",
+   "B": "如果你選 B，可能是因為你對 hairy 的詞性還不太熟悉，可以先利用空格前面的 a 判斷這裡需要的是名詞，而不是單獨的形容詞。",
+   "C": "如果你選 C，可能是因為你記得 clerk 是可數名詞，但這題描述的是一件上面有圖案的物品，可以再確認選項代表的是人還是東西。"
+  },
+  "vocab": [
+   [
+    "postcard",
+    "n.",
+    "明信片",
+    "a postcard with a beautiful Big Ben on it 指一張印有大笨鐘圖案的明信片。"
+   ],
+   [
+    "footprint",
+    "n.",
+    "腳印；足跡",
+    "footprint 是腳留下的印記，例如 a footprint in the sand 表示沙灘上的一個腳印。"
+   ],
+   [
+    "hairy",
+    "adj.",
+    "多毛的；毛茸茸的",
+    "hairy 是形容詞，例如 a hairy dog 表示一隻毛茸茸的狗。"
+   ],
+   [
+    "with",
+    "prep.",
+    "具有；帶有；和……一起",
+    "with a beautiful Big Ben on it 用來描述物品上帶有大笨鐘的圖案。"
+   ]
+  ],
+  "memo": "單字選擇題先用詞性排除，再把意思代入整句，確認是否符合生活情境。",
+  "hints": [
+   "注意空格前面的 a，以及後面的 with a beautiful Big Ben on it。",
+   "空格需要一個單數可數名詞，而且應該是可以印上照片或圖案的物品。",
+   "想想人們出國旅遊時，可能會寄送或帶回哪一類印有當地著名景點圖案的物品。"
+  ]
+ },
+ {
+  "id": "orig-0055",
+  "source": {
+   "paper": "第四回",
+   "section": "綜合選擇",
+   "no": 18
+  },
+  "type": "mc",
+  "stem": "To make delicious cakes, you need to follow the ___.",
+  "options": {
+   "A": "roles",
+   "B": "steps",
+   "C": "pots",
+   "D": "rulers"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "v-collocation"
+  ],
+  "topics": [
+   "food",
+   "cooking"
+  ],
+  "level": 2,
+  "tr": "為了做出美味的蛋糕，你需要按照步驟進行。",
+  "full": "To make delicious cakes, you need to follow the steps.",
+  "steps": [
+   "先觀察空格前面的動詞 follow，確認空格需要填入一個可以與 follow 搭配的名詞。",
+   "找出句子中的關鍵字 make delicious cakes，表示這個句子的情境是製作美味的蛋糕。",
+   "這題在測驗單字的固定搭配，也就是哪些英文單字經常一起使用，以及它們在特定情境中的意思。",
+   "製作蛋糕通常需要依照食譜的順序完成不同的步驟，而 follow the steps 就是按照步驟進行的意思，因此符合句意。",
+   "roles 表示角色；pots 表示鍋子；rulers 表示尺或統治者，這些單字都無法與 follow 搭配成符合製作蛋糕情境的片語。"
+  ],
+  "point": {
+   "name": "固定搭配：follow + 名詞",
+   "formula": "follow the steps = 按照步驟；follow the rules = 遵守規則；follow the instructions = 按照指示",
+   "tip": "follow 不一定是跟在某人後面的意思，也可以表示遵循某個順序、規則或指示；另外，role 是角色，rule 是規則，ruler 是尺或統治者，要注意拼字與意思的差異。"
+  },
+  "opts": {
+   "A": "roles：角色；職責，通常用來描述某人在團體中的身分或任務，不適合表示製作蛋糕時需要遵循的程序。",
+   "B": "steps：步驟，follow the steps 表示按照步驟進行，符合依照食譜製作蛋糕的情境。",
+   "C": "pots：鍋子，雖然是烹飪時可能使用的器具，但應該使用鍋子，而不是遵循鍋子，因此不符合 follow 的用法。",
+   "D": "rulers：尺；統治者，與製作蛋糕的步驟無關，也要注意 rulers 並不是規則 rules 的複數形式。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你把 roles 和 rules 的拼字或意思混淆了，下次可以特別記住 role 是角色，而 rule 才是規則。",
+   "C": "如果你選 C，可能是因為你注意到製作蛋糕與廚房器具有關，這個聯想方向很好，但還需要確認名詞是否能與前面的動詞 follow 搭配。",
+   "D": "如果你選 D，可能是因為你想到 follow the rules 這個常見片語，但 rulers 和 rules 是不同的單字，可以透過例句練習區分它們。"
+  },
+  "vocab": [
+   [
+    "follow",
+    "v.",
+    "跟隨；遵循",
+    "follow the steps 表示依照指定的步驟進行。"
+   ],
+   [
+    "step",
+    "n.",
+    "步驟；腳步",
+    "the steps 在本題指製作蛋糕時需要依序完成的程序。"
+   ],
+   [
+    "delicious",
+    "adj.",
+    "美味的；好吃的",
+    "delicious cakes 表示美味的蛋糕。"
+   ],
+   [
+    "rule",
+    "n.",
+    "規則",
+    "follow the rules 表示遵守規則，注意不要與 role 或 ruler 混淆。"
+   ]
+  ],
+  "memo": "Follow 不只表示跟隨，也能表示遵循：follow the steps、follow the rules。",
+  "hints": [
+   "注意空格前面的 follow，以及句子開頭的 make delicious cakes。",
+   "想想 follow 除了跟隨某人之外，還可以表示遵循什麼。",
+   "製作蛋糕時，通常需要依照食譜中的程序一步一步完成，找出能表示這些程序的名詞。"
+  ]
+ },
+ {
+  "id": "orig-0056",
+  "source": {
+   "paper": "第三回",
+   "section": "閱讀測驗",
+   "no": 39
+  },
+  "ctx": "ctx-stacy",
+  "type": "mc",
+  "stem": "What bothers Stacy?",
+  "options": {
+   "A": "She doesn't want to add her mother as a friend on social media.",
+   "B": "She is afraid that her mother will be angry at what she has posted on Instagram.",
+   "C": "She worries that she may not be able to make friends if her mother is watching her.",
+   "D": "She doesn't know how to settle down the argument with her mother."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "family",
+   "social-media"
+  ],
+  "level": 3,
+  "tr": "什麼事情讓 Stacy 感到困擾？",
+  "full": "She doesn't want to add her mother as a friend on social media.",
+  "steps": [
+   "先觀察題目中的 bothers，意思是使某人感到困擾，因此我們要找出 Stacy 寫信求助的主要原因。",
+   "回到 Stacy 的信中，找出 I don't want my mother to follow me on Instagram 和 I just want my personal space 這兩個重要線索。",
+   "這題在測驗閱讀理解中的細節辨識與同義改寫，需要找出與原文意思相近的選項，而不是只尋找完全相同的單字。",
+   "Stacy 不希望媽媽追蹤自己的 Instagram 帳號，因為她想保有個人空間，而 A 雖然使用 add her mother as a friend 的說法，仍是四個選項中最接近她困擾的敘述。",
+   "Stacy 擔心的是拒絕追蹤請求會讓媽媽生氣或受傷，而不是媽媽對貼文內容生氣；她也沒有提到無法交朋友，或已經與媽媽發生爭吵。"
+  ],
+  "point": {
+   "name": "閱讀理解：細節辨識與同義改寫",
+   "formula": "找出題目詢問的問題 → 定位原文 → 比較選項與原文的實際意思",
+   "tip": "閱讀測驗常用不同的單字重新表達原文，例如 follow someone 和 add someone as a friend 都與建立社群媒體上的連結有關，雖然兩者的實際功能不完全相同，但仍要判斷哪個選項最接近文章的核心意思。"
+  },
+  "opts": {
+   "A": "她不想在社群媒體上將媽媽加入好友：最接近 Stacy 不希望媽媽追蹤自己的 Instagram 帳號、想保有個人空間的困擾。",
+   "B": "她害怕媽媽會因為她在 Instagram 上發布的內容而生氣：文章說她擔心拒絕媽媽的追蹤請求會讓媽媽生氣或受傷，而不是擔心貼文內容引起媽媽生氣。",
+   "C": "她擔心如果媽媽一直看著她，她可能無法交到朋友：Stacy 希望能自在地與朋友分享生活，但沒有表示媽媽的關注會讓她無法交朋友。",
+   "D": "她不知道如何平息與媽媽的爭吵：文章沒有提到兩人已經發生爭吵，Stacy 目前是在思考如何向媽媽表達自己的想法。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你注意到文章中的 angry 和 Instagram，但可以再仔細閱讀 if I don't accept her request，確認 Stacy 擔心媽媽生氣的真正原因。",
+   "C": "如果你選 C，可能是因為你注意到 Stacy 希望保有與朋友相處的空間，但希望自在地與朋友分享生活，並不等於擔心自己交不到朋友。",
+   "D": "如果你選 D，可能是因為你認為 Stacy 和媽媽之間已經產生衝突，但文章描述的是她對可能發生的情況感到擔心，而不是已經發生的爭吵。"
+  },
+  "vocab": [
+   [
+    "bother",
+    "v.",
+    "使困擾；打擾",
+    "What bothers Stacy? 是在詢問什麼事情讓 Stacy 感到煩惱。"
+   ],
+   [
+    "request",
+    "n.",
+    "請求；要求",
+    "a follow request 指社群媒體上的追蹤請求。"
+   ],
+   [
+    "personal space",
+    "n.",
+    "個人空間",
+    "I just want my personal space. 表示 Stacy 只是希望保有自己的私人空間。"
+   ],
+   [
+    "accept",
+    "v.",
+    "接受",
+    "accept her request 表示接受媽媽提出的追蹤請求。"
+   ]
+  ],
+  "memo": "閱讀細節題要確認事情發生的真正原因，不能只因選項出現原文單字就選它。",
+  "hints": [
+   "找出 Stacy 收到 Instagram 追蹤請求之後，對這件事有什麼想法。",
+   "注意 I don't want 和 I just want 後面分別接了什麼內容。",
+   "區分 Stacy 真正想保有的東西、她擔心媽媽可能出現的反應，以及文章中尚未發生的事情。"
+  ]
+ },
+ {
+  "id": "orig-0057",
+  "source": {
+   "paper": "第三回",
+   "section": "閱讀測驗",
+   "no": 40
+  },
+  "ctx": "ctx-stacy",
+  "type": "mc",
+  "stem": "Which of the following is Dr. Emily's advice to Stacy?",
+  "options": {
+   "A": "Stacy should allow her mother to follow her.",
+   "B": "Stacy should avoid her mother on social media.",
+   "C": "Stacy should stop posting photos on Instagram.",
+   "D": "Stacy should communicate with her mother."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "r-main-idea"
+  ],
+  "topics": [
+   "family",
+   "social-media"
+  ],
+  "level": 3,
+  "tr": "下列哪一項是 Emily 博士給 Stacy 的建議？",
+  "full": "Stacy should communicate with her mother.",
+  "steps": [
+   "先觀察題目中的 Dr. Emily's advice，確認我們要閱讀的是 Emily 的回信，而不是 Stacy 原本寫來求助的信。",
+   "找出回信中的關鍵句：think about what you are posting、think twice about what you're sharing 和 Tell your mom how you feel。",
+   "這題在測驗閱讀理解中的重點整理與同義改寫，需要辨認作者真正提出的建議。",
+   "Emily 建議 Stacy 思考自己發布的內容，並且告訴媽媽自己的感受，而 communicate with her mother 就是與媽媽溝通的意思，符合回信中的明確建議。",
+   "Emily 沒有要求 Stacy 一定要接受媽媽的追蹤請求，也沒有建議她避開媽媽或完全停止發布照片，因此其他選項都超出了回信的內容。"
+  ],
+  "point": {
+   "name": "閱讀理解：辨識作者的建議",
+   "formula": "定位提供建議的人 → 找出建議句型 → 比較選項是否忠實呈現原文",
+   "tip": "建議不一定會使用 should，也可能使用 You can...、Maybe you can... 或直接以原形動詞開頭的祈使句；要注意建議的程度，think twice 不等於 stop，思考再三不代表完全禁止。"
+  },
+  "opts": {
+   "A": "Stacy 應該允許媽媽追蹤自己：Emily 建議她先思考發布的內容，但沒有明確要求她一定要接受媽媽的追蹤請求。",
+   "B": "Stacy 應該在社群媒體上避開媽媽：這比較接近 Stacy 原本的想法，而不是 Emily 在回信中提出的建議。",
+   "C": "Stacy 應該停止在 Instagram 上發布照片：Emily 建議她仔細思考自己分享的內容，而不是要求她完全停止發布照片。",
+   "D": "Stacy 應該與媽媽溝通：回信中的 Tell your mom how you feel. 就是在建議 Stacy 向媽媽表達自己的感受，因此符合文章內容。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你認為 Emily 希望 Stacy 改變拒絕媽媽追蹤的想法，但可以再確認回信是否真的要求她一定要接受追蹤請求。",
+   "B": "如果你選 B，可能是因為你記住了 Stacy 想保有個人空間的想法，但這題詢問的是 Emily 的建議，記得區分寫信者與回信者的立場。",
+   "C": "如果你選 C，可能是因為你注意到 Emily 提醒 Stacy 要小心分享的內容，但提醒某人仔細思考並不等於要求某人完全停止這個行為。"
+  },
+  "vocab": [
+   [
+    "advice",
+    "n.",
+    "建議；忠告",
+    "Dr. Emily's advice 指 Emily 博士提供給 Stacy 的建議，advice 是不可數名詞。"
+   ],
+   [
+    "communicate with",
+    "phr.",
+    "與……溝通",
+    "communicate with her mother 表示與媽媽交流想法及感受。"
+   ],
+   [
+    "think twice",
+    "phr.",
+    "再三考慮；三思",
+    "think twice about what you're sharing 表示在分享內容之前應該仔細考慮。"
+   ],
+   [
+    "private",
+    "adj.",
+    "私人的；不公開的",
+    "nothing you post online is private 是 Emily 提醒 Stacy 不應假設網路上發布的內容能完全保密。"
+   ]
+  ],
+  "memo": "找建議先確認是誰提出的，再區分提醒、建議與禁止，避免把原文意思擴大。",
+  "hints": [
+   "這題問的是 Emily 的建議，所以請把閱讀重點放在第二封信。",
+   "找出回信中直接要求 Stacy 採取行動的句子，特別注意 Tell 開頭的句子。",
+   "思考向某人表達自己的感受屬於哪一種人際互動，並排除文章沒有明確要求的行為。"
+  ]
+ },
+ {
+  "id": "orig-0058",
+  "source": {
+   "paper": "第三回",
+   "section": "題組",
+   "no": 31
+  },
+  "ctx": "ctx-joestar",
+  "type": "mc",
+  "stem": "Who ISN'T in the living room?",
+  "options": {
+   "A": "Jonathan's grandson",
+   "B": "Mrs. Joestar.",
+   "C": "Mr. Joestar.",
+   "D": "Lisa's grandpa"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "family",
+   "home"
+  ],
+  "level": 3,
+  "tr": "誰不在客廳裡？",
+  "full": "Mrs. Joestar isn't in the living room.",
+  "steps": [
+   "先觀察題目中特別以大寫呈現的 ISN'T，表示這是一道否定問句，我們要找的是不在客廳的人。",
+   "找出文章中的地點關鍵字 In the living room、In the kitchen 和 in her bedroom，並確認每個地點有哪些家庭成員。",
+   "這題在測驗閱讀細節辨識、家庭成員關係，以及否定問句的理解。",
+   "客廳裡有 Mr. Joestar、他的父親 Sir Jonathan，以及他的兒子 George II；Mrs. Joestar 則正在廚房與女兒 Lisa 一起準備晚餐，因此她不在客廳。",
+   "Jonathan's grandson 是 George II，Lisa's grandpa 是 Sir Jonathan，而 Mr. Joestar 正在客廳清理地板，因此 A、C、D 都是在客廳的人。"
+  ],
+  "point": {
+   "name": "閱讀理解：否定問句與家庭成員關係",
+   "formula": "Who isn't + 地點？= 誰不在某個地點？；人物姓名 → 家庭關係 → 所在位置",
+   "tip": "看到 NOT、ISN'T、EXCEPT 等否定字時，要特別提醒自己是在找不符合條件的選項；如果選項使用親屬稱謂而不是人名，可以先畫簡單的家庭關係圖。"
+  },
+  "opts": {
+   "A": "Jonathan's grandson：Jonathan 的孫子，也就是 George II，他正在客廳裝飾聖誕樹，因此不是本題要找的人。",
+   "B": "Mrs. Joestar：Joestar 太太，她正在廚房與女兒 Lisa 一起準備聖誕火雞晚餐，因此不在客廳。",
+   "C": "Mr. Joestar：Joestar 先生，他正在客廳清理聖誕樹周圍的地板，因此不符合題目的否定條件。",
+   "D": "Lisa's grandpa：Lisa 的爺爺，也就是 Sir Jonathan，他正在客廳與 George II 一起裝飾聖誕樹，因此不是正確選項。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你還沒有將 Jonathan 的孫子與 George II 的身分連結起來，可以試著依照文章中的父子關係畫出三代家庭關係圖。",
+   "C": "如果你選 C，可能是因為你正確找到了在客廳的人，但不小心忽略題目中的 ISN'T，下次看到大寫的否定字時可以先將它圈起來。",
+   "D": "如果你選 D，可能是因為你對 Lisa 的爺爺是哪一位家庭成員還不太確定，可以先找出 Lisa 的父母，再往上一代確認她的爺爺。"
+  },
+  "vocab": [
+   [
+    "living room",
+    "n.",
+    "客廳",
+    "In the living room 表示文章接下來描述的是在客廳裡的家庭成員。"
+   ],
+   [
+    "grandson",
+    "n.",
+    "孫子；外孫",
+    "Jonathan's grandson 在本題指 George II。"
+   ],
+   [
+    "grandpa",
+    "n.",
+    "爺爺；外公",
+    "Lisa's grandpa 在本題指她父親的爸爸 Sir Jonathan。"
+   ],
+   [
+    "decorate",
+    "v.",
+    "裝飾；布置",
+    "decorate the Christmas tree 表示裝飾聖誕樹。"
+   ]
+  ],
+  "memo": "看到 ISN'T 就要反向找答案，遇到親屬稱謂則先換成人名再核對位置。",
+  "hints": [
+   "注意題目中的 ISN'T，你要找的是不在客廳的人。",
+   "將文章中的家庭成員依照客廳、廚房和臥室分成三組。",
+   "先把選項中的 grandson 和 grandpa 換成文章中的人名，再確認哪一個選項不屬於客廳那一組。"
+  ]
+ },
+ {
+  "id": "orig-0059",
+  "source": {
+   "paper": "第三回",
+   "section": "題組",
+   "no": 32
+  },
+  "ctx": "ctx-joestar",
+  "type": "mc",
+  "stem": "What is George II's sister doing?",
+  "options": {
+   "A": "She's decorating the Christmas tree.",
+   "B": "She's talking to her friend in the bedroom.",
+   "C": "She's helping her mom in the kitchen.",
+   "D": "She's cleaning up the floor in the living room."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "family",
+   "holidays"
+  ],
+  "level": 3,
+  "tr": "George II 的姊妹正在做什麼？",
+  "full": "She's helping her mom in the kitchen.",
+  "steps": [
+   "先觀察題目中的 George II's sister 和 What is ... doing?，確認我們要先找出 George II 的姊妹是誰，再找出她正在做的事情。",
+   "找出文章中的家庭關係線索：Mr. Joestar 的兒子是 George II，而 Mrs. Joestar 的女兒是 Lisa。",
+   "這題在測驗閱讀理解中的人物關係辨識與動作配對，也需要理解現在進行式所描述的活動。",
+   "George II 和 Lisa 是 Joestar 夫婦的孩子，因此 Lisa 是 George II 的姊妹；文章說 Lisa 正在廚房與媽媽一起準備聖誕火雞晚餐，所以她正在廚房幫媽媽。",
+   "裝飾聖誕樹的是 George II 和 Sir Jonathan；在臥室與朋友講電話的是 Lisa 的奶奶；清理客廳地板的是 Mr. Joestar，這些都不是 Lisa 正在做的事情。"
+  ],
+  "point": {
+   "name": "閱讀理解：人物關係與動作配對",
+   "formula": "What + am / is / are + 主詞 + doing？→ 主詞 + am / is / are + V-ing",
+   "tip": "如果題目沒有直接使用文章中的人名，而是使用 someone's sister、someone's son 等親屬稱謂，要先找出對應的人物，再回到文章確認其動作與所在位置。"
+  },
+  "opts": {
+   "A": "她正在裝飾聖誕樹：文章說正在裝飾聖誕樹的是 George II 和 Sir Jonathan，而不是 Lisa。",
+   "B": "她正在臥室裡與朋友聊天：文章說正在臥室與老朋友講電話的是 Lisa 的奶奶，而不是 Lisa。",
+   "C": "她正在廚房幫媽媽的忙：Lisa 是 George II 的姊妹，文章指出她正在廚房與媽媽一起準備火雞晚餐，因此符合題意。",
+   "D": "她正在客廳清理地板：文章說正在清理聖誕樹周圍地板的是 Mr. Joestar，而不是 Lisa。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你直接找到了 George II 正在做的事情，但題目問的是 George II 的姊妹，記得先確認所有格後面的親屬稱謂。",
+   "B": "如果你選 B，可能是因為你注意到文章提及另一位女性正在與朋友聊天，但可以再確認這位女性是 Lisa 本人，還是 Lisa 的其他家庭成員。",
+   "D": "如果你選 D，可能是因為你記住了文章中清理客廳的活動，但閱讀細節題還需要把每個動作與執行該動作的人物正確配對。"
+  },
+  "vocab": [
+   [
+    "sister",
+    "n.",
+    "姊姊；妹妹",
+    "George II's sister 在本題指 Lisa，文章沒有說明兩人的年齡，因此無法確定 Lisa 是姊姊還是妹妹。"
+   ],
+   [
+    "help",
+    "v.",
+    "幫助；幫忙",
+    "help her mom in the kitchen 表示在廚房幫媽媽的忙。"
+   ],
+   [
+    "turkey",
+    "n.",
+    "火雞；火雞肉",
+    "a Christmas turkey dinner 指以火雞為主的聖誕晚餐。"
+   ],
+   [
+    "clean up",
+    "phr.",
+    "清理；打掃",
+    "clean up the floor 表示清理地板。"
+   ]
+  ],
+  "memo": "閱讀人物動作題，先確認題目問的是誰，再找出這個人正在做什麼。",
+  "hints": [
+   "注意題目問的是 George II's sister，而不是 George II 本人。",
+   "找出 Joestar 夫婦的兒子和女兒分別是誰，確認題目所指的人物。",
+   "回到文章中描述這位家庭成員的句子，將她的活動和所在位置與四個選項逐一比較。"
+  ]
+ },
+ {
+  "id": "orig-0060",
+  "source": {
+   "paper": "第三回",
+   "section": "題組",
+   "no": 33
+  },
+  "ctx": "ctx-joestar",
+  "type": "mc",
+  "stem": "According to the following conversation, who can B be?\nA: Merry Christmas, my friend. Are you having Christmas dinner now?\nB: Merry Christmas! My son's wife is cooking turkey with my granddaughter. How about you?\nA: That's nice. Oh, our Christmas dinner is ready. Talk to you soon!",
+  "options": {
+   "A": "Lisa's grandpa.",
+   "B": "Mrs. Joestar's friend",
+   "C": "George II's grandma.",
+   "D": "Sir Jonathan's friend."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "family",
+   "holidays"
+  ],
+  "level": 4,
+  "tr": "根據以下對話，B 可能是誰？\nA：聖誕快樂，我的朋友。你現在正在吃聖誕晚餐嗎？\nB：聖誕快樂！我的媳婦正在和我的孫女一起煮火雞。你呢？\nA：真不錯。喔，我們的聖誕晚餐準備好了。下次再聊！",
+  "full": "B could be George II's grandma.",
+  "steps": [
+   "先觀察題目中的 who can B be?，確認這題要根據額外提供的對話，推測說話者 B 在原文中的身分。",
+   "找出 B 說的兩個家庭關係線索：my son's wife 和 my granddaughter，並注意對話中的 my friend 和 Talk to you soon。",
+   "這題在測驗閱讀理解中的人物身分推論，需要同時理解親屬稱謂、所有格，以及不同對話與文章之間的關聯。",
+   "my son's wife 指自己的媳婦，也就是 Mrs. Joestar；my granddaughter 指自己的孫女，也就是 Lisa，因此 B 應該是 Mr. Joestar 的父親或母親，再根據原文只有 Lisa 的奶奶正在與老朋友講電話，可知 B 是 Lisa 的奶奶，也就是 George II 的奶奶。",
+   "Lisa 的爺爺雖然也符合媳婦與孫女的親屬關係，但他正在客廳裝飾聖誕樹；Mrs. Joestar 的朋友和 Sir Jonathan 的朋友則沒有文章線索能證明他們與 Lisa 及 Mrs. Joestar 具有這些親屬關係。"
+  ],
+  "point": {
+   "name": "閱讀理解：多重線索與親屬身分推論",
+   "formula": "my son's wife = 我的媳婦；my granddaughter = 我的孫女或外孫女；親屬關係 + 人物活動 → 確認說話者身分",
+   "tip": "有些閱讀題只靠一個線索無法確定答案，例如爺爺和奶奶都可以稱同一個女孩為 my granddaughter，因此必須再結合人物正在做的事情，才能排除其他可能的人選。"
+  },
+  "opts": {
+   "A": "Lisa's grandpa：Lisa 的爺爺，雖然也能稱 Mrs. Joestar 為自己的媳婦、Lisa 為自己的孫女，但文章說他正在客廳裝飾聖誕樹，而不是與朋友講電話。",
+   "B": "Mrs. Joestar's friend：Joestar 太太的朋友，文章沒有指出這位朋友與 Mrs. Joestar 和 Lisa 具有媳婦及孫女的親屬關係，因此不符合線索。",
+   "C": "George II's grandma：George II 的奶奶，她同時也是 Lisa 的奶奶，符合 B 提到的媳婦與孫女關係，而且原文指出她正在臥室與老朋友講電話。",
+   "D": "Sir Jonathan's friend：Sir Jonathan 的朋友，文章沒有提到這位朋友正在與家庭成員講電話，也沒有提供符合 B 所描述的親屬關係。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你已經正確理解了 son's wife 和 granddaughter 的家庭關係，這個推論很有道理，只要再回到文章確認爺爺和奶奶各自正在做什麼，就能進一步縮小答案範圍。",
+   "B": "如果你選 B，可能是因為你注意到對話中的 my friend，但還需要確認這位說話者與正在煮火雞的兩個人之間，是否符合 B 所描述的親屬關係。",
+   "D": "如果你選 D，可能是因為你注意到 Sir Jonathan 是家中的長輩，但題目要找的是說話者本人，不能只依據朋友這個稱呼判斷，還要核對家庭關係與人物活動。"
+  },
+  "vocab": [
+   [
+    "daughter-in-law",
+    "n.",
+    "媳婦",
+    "對話中的 my son's wife 就是 my daughter-in-law，指自己兒子的妻子。"
+   ],
+   [
+    "granddaughter",
+    "n.",
+    "孫女；外孫女",
+    "my granddaughter 在本題指正在與媽媽一起煮火雞的 Lisa。"
+   ],
+   [
+    "according to",
+    "phr.",
+    "根據；依照",
+    "According to the following conversation 表示需要根據接下來提供的對話判斷答案。"
+   ],
+   [
+    "talk to",
+    "phr.",
+    "與……說話；和……聊天",
+    "Talk to you soon! 是與朋友道別時的常見說法，表示下次再聊。"
+   ]
+  ],
+  "memo": "身分推論題不能只靠一個線索，親屬關係和人物活動都符合，才能確定答案。",
+  "hints": [
+   "圈出 B 說的 my son's wife 和 my granddaughter，想想這兩個人分別是誰。",
+   "根據這兩個親屬稱謂，找出家中哪些長輩可能符合說話者 B 的身分。",
+   "如果有不只一位長輩符合親屬關係，就回到原文比較他們正在進行的活動，思考誰最可能正在與朋友進行這段對話。"
+  ]
+ },
+ {
+  "id": "orig-0061",
+  "source": {
+   "paper": "第三回",
+   "section": "單字",
+   "no": 4
+  },
+  "type": "mc",
+  "stem": "The cat family is a big one. The lion and the tiger are also ___ of it.",
+  "options": {
+   "A": "parties",
+   "B": "animals",
+   "C": "brothers",
+   "D": "members"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "animals",
+   "nature"
+  ],
+  "level": 2,
+  "tr": "貓科是一個龐大的動物家族，獅子和老虎也是其中的成員。",
+  "full": "The lion and the tiger are also members of it.",
+  "steps": [
+   "先觀察空格前面的主詞 The lion and the tiger，以及空格後面的 of it，確認句子在描述獅子和老虎與某個群體的關係。",
+   "找出前一句的關鍵字 the cat family，並確認 it 指的就是這個動物家族。",
+   "這題在測驗單字的語境判斷，以及表示某人或某物屬於某個群體的固定搭配。",
+   "獅子和老虎都屬於貓科動物，而 member 表示某個群體中的成員，members of it 就表示這個動物家族中的成員。",
+   "parties 通常表示派對或團體；animals 雖然表示動物，但 animals of it 不是這裡適合的表達方式；brothers 表示兄弟，無法正確描述動物分類上的成員關係。"
+  ],
+  "point": {
+   "name": "固定搭配：member of + 群體",
+   "formula": "a member of + 群體 = ……的一員；members of + 群體 = ……的成員",
+   "tip": "member 不只能用來形容社團或家庭中的人，也可以表示某個動物分類或其他群體中的成員，例如 a member of the cat family。"
+  },
+  "opts": {
+   "A": "parties：派對；政黨；當事方，無法用來表示獅子和老虎是貓科動物家族中的成員。",
+   "B": "animals：動物，雖然獅子和老虎確實是動物，但 animals of it 不適合用來表達牠們屬於某個動物家族。",
+   "C": "brothers：兄弟，通常表示家庭中的男性手足，不能正確表達獅子和老虎同屬貓科的分類關係。",
+   "D": "members：成員，members of it 表示這個群體中的成員，符合獅子和老虎都屬於貓科動物的句意。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你知道 party 有時可以表示團體，但這裡要描述的是屬於某個群體的個別成員，可以再比較 party 和 member 的差異。",
+   "B": "如果你選 B，可能是因為你注意到獅子和老虎都是動物，這個判斷沒有錯，但還需要找出能自然搭配 of it、表示群體歸屬關係的名詞。",
+   "C": "如果你選 C，可能是因為你看到 family 就聯想到兄弟姊妹，但這裡的 family 指的是動物分類中的科，而不是一般人類家庭。"
+  },
+  "vocab": [
+   [
+    "member",
+    "n.",
+    "成員；會員",
+    "members of the cat family 表示貓科動物家族中的成員。"
+   ],
+   [
+    "family",
+    "n.",
+    "家庭；家族；科",
+    "the cat family 在本題指生物分類中的貓科，而不是一般家庭。"
+   ],
+   [
+    "lion",
+    "n.",
+    "獅子",
+    "獅子是貓科動物的一員。"
+   ],
+   [
+    "tiger",
+    "n.",
+    "老虎",
+    "老虎和獅子同樣屬於貓科動物。"
+   ]
+  ],
+  "memo": "表示屬於某個群體的一員，可以使用 a member of + 群體。",
+  "hints": [
+   "注意前一句的 the cat family，以及空格後面的 of it。",
+   "想想 it 指的是什麼，以及獅子和老虎與這個群體之間的關係。",
+   "找出能表示某個個體屬於一個群體，並且能自然搭配 of 的名詞。"
+  ]
+ },
+ {
+  "id": "orig-0062",
+  "source": {
+   "paper": "第三回",
+   "section": "單字",
+   "no": 8
+  },
+  "type": "mc",
+  "stem": "The sea ___ is rising. We are losing our home.",
+  "options": {
+   "A": "fun",
+   "B": "level",
+   "C": "trouble",
+   "D": "height"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "v-collocation"
+  ],
+  "topics": [
+   "environment",
+   "nature"
+  ],
+  "level": 2,
+  "tr": "海平面正在上升，我們正在失去自己的家園。",
+  "full": "The sea level is rising.",
+  "steps": [
+   "先觀察空格前面的 sea 和後面的 is rising，確認空格需要填入能與 sea 組成名詞片語的單字。",
+   "找出第二句的關鍵線索 We are losing our home.，表示前面描述的現象可能正在威脅居住環境。",
+   "這題在測驗英文單字的固定搭配，以及與自然環境有關的常見詞彙。",
+   "sea level 是海平面的意思，而 rise 表示上升，因此 The sea level is rising. 表示海平面正在上升，可能導致沿海地區或低窪地區被海水淹沒。",
+   "fun 表示樂趣；trouble 表示麻煩；height 雖然表示高度，但 sea height 不是描述海平面上升時一般使用的固定搭配。"
+  ],
+  "point": {
+   "name": "固定搭配：sea level 與 rise",
+   "formula": "sea level = 海平面；sea level + rise = 海平面上升",
+   "tip": "level 常用來描述水位、液面或某種程度，例如 water level 是水位；height 則通常表示人、建築物或其他物體的高度，兩者不能在所有情境中互換。"
+  },
+  "opts": {
+   "A": "fun：樂趣；好玩的事，sea fun 無法表達會上升並威脅人們家園的自然現象。",
+   "B": "level：水平；水位；程度，sea level 是表示海平面的固定搭配，符合句子的環境議題情境。",
+   "C": "trouble：麻煩；困難，雖然海平面上升可能造成麻煩，但 sea trouble 並不是描述這個自然現象的適當用語。",
+   "D": "height：高度，雖然意思與高低有關，但英文通常使用 sea level 表示海平面，而不是 sea height。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你看到 sea 就聯想到海邊的休閒活動，但第二句提到失去家園，可以幫助你判斷這裡描述的是環境問題。",
+   "C": "如果你選 C，可能是因為你注意到失去家園是一件麻煩的事情，但空格需要填入正在上升的事物，而不是描述這個現象造成的困難。",
+   "D": "如果你選 D，可能是因為你知道 height 表示高度，這個聯想很接近正確方向，只要再記住英文描述海平面和水位時常使用的固定搭配即可。"
+  },
+  "vocab": [
+   [
+    "sea level",
+    "n.",
+    "海平面",
+    "The sea level is rising. 表示海平面正在上升。"
+   ],
+   [
+    "rise",
+    "v.",
+    "上升；升高",
+    "is rising 是現在進行式，表示海平面正在持續上升。"
+   ],
+   [
+    "lose",
+    "v.",
+    "失去；遺失",
+    "We are losing our home. 表示我們正在失去自己的家園。"
+   ],
+   [
+    "height",
+    "n.",
+    "高度；身高",
+    "height 常用來描述物體的高度，例如 the height of a building。"
+   ]
+  ],
+  "memo": "海平面和水位常用 level，物體的高度和人的身高常用 height。",
+  "hints": [
+   "注意 sea、is rising 和 losing our home 這三個線索。",
+   "想想什麼與海水有關的自然現象，可能讓人們失去家園。",
+   "比較表示水平、水位和物體高度的英文單字，找出最符合海洋環境常見用語的固定搭配。"
+  ]
+ },
+ {
+  "id": "orig-0063",
+  "source": {
+   "paper": "第三回",
+   "section": "閱讀測驗",
+   "no": 46
+  },
+  "ctx": "ctx-james",
+  "type": "mc",
+  "stem": "What is special about James's party?",
+  "options": {
+   "A": "Everyone has to wear school uniforms.",
+   "B": "It is based on the Harry Potter stories.",
+   "C": "It is a Christmas party.",
+   "D": "It is only for people who like movies."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "r-main-idea"
+  ],
+  "topics": [
+   "entertainment",
+   "parties"
+  ],
+  "level": 3,
+  "tr": "James 的派對有什麼特別之處？",
+  "full": "It is based on the Harry Potter stories.",
+  "steps": [
+   "先觀察題目中的 What is special about，表示我們要找出 James 的派對與一般派對不同的特色。",
+   "找出文章開頭的關鍵句：he's hosting one based on his favorite movie and book characters, Harry Potter and his friends。",
+   "這題在測驗閱讀理解中的主旨判斷，需要找出能概括整場派對特色的共同主題。",
+   "文章提到角色扮裝、巫師餅乾和魁地奇比賽，這些活動都與《哈利波特》的故事有關，因此這是一場以《哈利波特》為主題的派對。",
+   "文章要求參加者穿著喜愛角色的服裝，而不是一律穿制服；聖誕節只是 James 用來比較的節日；文章也沒有規定只有喜歡電影的人才能參加。"
+  ],
+  "point": {
+   "name": "閱讀理解：找出共同主題與文章主旨",
+   "formula": "文章開頭的主題句 + 後文的相關細節 → 文章核心特色",
+   "tip": "主旨題的正確選項通常可以同時解釋文章中的多個細節；另外，要留意 only、everyone、always 等字是否讓選項的意思超出原文範圍。"
+  },
+  "opts": {
+   "A": "每個人都必須穿學校制服：文章要求大家穿著自己喜愛角色的服裝，並沒有規定所有人都要穿學校制服。",
+   "B": "派對以《哈利波特》的故事為主題：文章中的角色服裝、點心和遊戲都與《哈利波特》有關，完整概括了派對的特色。",
+   "C": "這是一場聖誕派對：文章最後只是說 James 覺得這場派對比聖誕節還棒，並沒有說派對是為了慶祝聖誕節。",
+   "D": "這場派對只開放給喜歡電影的人：文章同時提到電影和書籍，而且沒有對參加者是否喜歡電影作出這樣的限制。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你知道《哈利波特》的角色經常穿著魔法學校制服，但這題需要根據文章中的 costume 要求判斷，而不是依照對電影的印象。",
+   "C": "如果你選 C，可能是因為你注意到文章最後出現 Christmas，但可以再看看 even better than 的比較用法，確認作者是否真的在描述聖誕派對。",
+   "D": "如果你選 D，可能是因為你注意到文章多次提及電影，但選項中的 only 增加了原文沒有提到的限制，閱讀時可以特別留意這類字眼。"
+  },
+  "vocab": [
+   [
+    "host",
+    "v.",
+    "主辦；舉辦",
+    "he's hosting one 表示 James 正在籌辦一場派對，其中 one 指前面提到的 party。"
+   ],
+   [
+    "be based on",
+    "phr.",
+    "以……為基礎；以……為主題",
+    "be based on the Harry Potter stories 表示以《哈利波特》的故事為主題。"
+   ],
+   [
+    "character",
+    "n.",
+    "角色；人物",
+    "movie and book characters 指電影與書籍中的角色。"
+   ],
+   [
+    "costume",
+    "n.",
+    "角色服裝；扮裝服",
+    "wear a costume of their favorite character 表示穿著自己喜愛角色的服裝。"
+   ]
+  ],
+  "memo": "主旨題要找能串起最多文章細節的共同主題，而不是只選一個熟悉的單字。",
+  "hints": [
+   "注意文章第一段開頭如何介紹 James 今晚要舉辦的派對。",
+   "將文章提到的服裝、餅乾和戶外遊戲放在一起思考，看看它們有什麼共同點。",
+   "找出能概括整場派對特色的選項，並排除文章沒有提到的服裝規定或參加資格。"
+  ]
+ },
+ {
+  "id": "orig-0064",
+  "source": {
+   "paper": "第三回",
+   "section": "閱讀測驗",
+   "no": 48
+  },
+  "ctx": "ctx-james",
+  "type": "mc",
+  "stem": "What costume will James wear to the party?",
+  "options": {
+   "A": "Harry Potter",
+   "B": "Dumbledore",
+   "C": "Hermione",
+   "D": "A Quidditch player"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "entertainment",
+   "parties"
+  ],
+  "level": 2,
+  "tr": "James 將穿著哪個角色的服裝參加派對？",
+  "full": "James will dress up as Dumbledore for the party.",
+  "steps": [
+   "先觀察題目中的 James 和 What costume，確認我們要找的是 James 本人將扮演的角色，而不是其他參加者的服裝。",
+   "找出第一段中的關鍵線索：He loves to dress up like his favorite character. No, it isn't Harry, the boy wizard.",
+   "這題在測驗閱讀理解中的細節定位、否定句理解，以及人物與描述的配對。",
+   "文章接著指出 James 最喜歡的角色是 Dumbledore，也就是霍格華茲魔法學校的校長，並描述他的服裝有長長的假白鬍子和黑色帽子，因此可以確認 James 將扮演這個角色。",
+   "文章明確排除了 Harry；Hermione 是文章預期其他參加者可能扮演的角色；Quidditch 則是派對可能進行的遊戲，沒有說 James 要扮演球員。"
+  ],
+  "point": {
+   "name": "閱讀理解：否定線索與人物細節",
+   "formula": "定位人物 → 注意否定與轉折 → 核對後續描述",
+   "tip": "閱讀時看到 No、not、isn't 或 but，要特別注意作者是否正在排除前面提到的資訊；另外，dress up as + 角色表示打扮成某個角色。"
+  },
+  "opts": {
+   "A": "Harry Potter：哈利波特，文章明確說 James 最喜歡的角色並不是 Harry，因此不符合題意。",
+   "B": "Dumbledore：鄧不利多，霍格華茲魔法學校的校長，文章直接指出他是 James 最喜歡的角色，並描述了相應的服裝。",
+   "C": "Hermione：妙麗，文章提到派對上可能會有許多扮演妙麗的人，但沒有說 James 本人會扮演她。",
+   "D": "A Quidditch player：魁地奇球員，文章提到天氣好的話可能會玩魁地奇，但沒有將這項活動與 James 的角色服裝連結起來。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為 Harry Potter 是整篇文章最常出現的名字，也是故事的主角，但可以再注意 No, it isn't Harry. 這句話所提供的否定線索。",
+   "C": "如果你選 C，可能是因為你記得文章有提到 Hermione，但要再確認作者是在描述 James 本人的服裝，還是其他派對參加者可能穿著的服裝。",
+   "D": "如果你選 D，可能是因為你注意到派對中可能會進行魁地奇比賽，但參加某項遊戲與穿著某個角色的服裝是兩件不同的事情。"
+  },
+  "vocab": [
+   [
+    "dress up",
+    "phr.",
+    "盛裝打扮；角色扮裝",
+    "dress up like his favorite character 表示打扮得像自己最喜歡的角色。"
+   ],
+   [
+    "outfit",
+    "n.",
+    "一套服裝；整體穿搭",
+    "His outfit is pretty good. 表示 James 準備的角色服裝相當不錯。"
+   ],
+   [
+    "fake",
+    "adj.",
+    "假的；仿造的",
+    "a fake white beard 表示用於角色扮裝的假白鬍子。"
+   ],
+   [
+    "beard",
+    "n.",
+    "鬍子",
+    "a long white beard 是文章描述 James 角色服裝的重要外觀特徵。"
+   ]
+  ],
+  "memo": "文章提到某個角色不代表那就是答案，看到 isn't 要記得排除，再找後面的真正資訊。",
+  "hints": [
+   "找出第一段中描述 James 最喜歡角色的句子。",
+   "特別注意 No 和 isn't，確認作者正在排除哪一個角色。",
+   "利用後面提到的學校職位、白鬍子和黑色帽子等特徵，核對各選項中的角色。"
+  ]
+ },
+ {
+  "id": "orig-0065",
+  "source": {
+   "paper": "第三回",
+   "section": "閱讀測驗",
+   "no": 49
+  },
+  "ctx": "ctx-james",
+  "type": "mc",
+  "stem": "What will guests do at the party?",
+  "options": {
+   "A": "Watch a Harry Potter movie together",
+   "B": "Vote for the best costume",
+   "C": "Read a chapter from the book",
+   "D": "Cook food for everyone"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "parties",
+   "entertainment"
+  ],
+  "level": 2,
+  "tr": "客人們將在派對上做什麼？",
+  "full": "Guests will vote for the best costume.",
+  "steps": [
+   "先觀察題目中的 guests 和 will do at the party，確認這題詢問的是派對參加者將進行的活動。",
+   "找出第二段中的關鍵線索：there will be a costume contest 和 Everyone will vote for the best costume。",
+   "這題在測驗閱讀理解中的細節定位，以及未來式所描述的活動安排。",
+   "文章明確指出派對將舉辦角色服裝比賽，而且每個人都會投票選出最佳服裝，因此投票是文章中確定安排的派對活動。",
+   "看電影和讀書是文章提到 James 平常做過的事情，不是這場派對明確安排的活動；文章雖然提到派對上會有點心，但沒有說客人需要為大家烹煮食物。"
+  ],
+  "point": {
+   "name": "閱讀理解：活動細節與時間辨識",
+   "formula": "What will + 主詞 + do？→ 主詞 + will + 原形動詞",
+   "tip": "看到 will 時，要找文章中未來將發生的事情；另外，will 表示將會發生的安排，may 則表示可能發生，閱讀時要注意兩者的語氣差異。"
+  },
+  "opts": {
+   "A": "一起觀看《哈利波特》電影：文章說 James 已經看過所有電影，但沒有說派對參加者會一起看電影。",
+   "B": "投票選出最佳服裝：文章明確指出 Everyone will vote for the best costume.，因此這是派對上安排的活動。",
+   "C": "閱讀書中的一個章節：文章提到 James 讀過所有相關書籍，但沒有將閱讀章節列為派對活動。",
+   "D": "為大家烹煮食物：文章提到派對上會有巫師餅乾等點心，但沒有說客人需要負責烹煮食物。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你知道這場派對與《哈利波特》電影有關，但還需要區分派對的主題與文章實際安排的活動。",
+   "C": "如果你選 C，可能是因為你注意到 James 比起電影更喜歡書籍，但這是 James 個人的喜好，不一定代表所有客人都會在派對上閱讀。",
+   "D": "如果你選 D，可能是因為你記得派對上會提供食物，但提供點心並不代表客人必須親自烹煮，可以再確認文章是否有描述這個動作。"
+  },
+  "vocab": [
+   [
+    "guest",
+    "n.",
+    "客人；賓客",
+    "guests 在本題指受邀參加 James 派對的人。"
+   ],
+   [
+    "vote for",
+    "phr.",
+    "投票支持；投票選出",
+    "vote for the best costume 表示投票選出自己認為最棒的角色服裝。"
+   ],
+   [
+    "contest",
+    "n.",
+    "比賽；競賽",
+    "a costume contest 表示一場角色服裝比賽。"
+   ],
+   [
+    "snack",
+    "n.",
+    "點心；零食",
+    "Harry Potter snacks 指以《哈利波特》為主題的點心，例如巫師餅乾。"
+   ]
+  ],
+  "memo": "問派對將做什麼，就找未來的活動安排，不要把人物過去的經驗當成派對活動。",
+  "hints": [
+   "注意題目中的 will 和 at the party，確認要找的是哪個時間的活動。",
+   "將閱讀重點放在第二段，找出描述派對活動安排的未來式句子。",
+   "注意文章提到的一項服裝競賽，看看參加者將如何決定比賽結果。"
+  ]
+ },
+ {
+  "id": "orig-0066",
+  "source": {
+   "paper": "第一回",
+   "section": "單字",
+   "no": 11
+  },
+  "type": "mc",
+  "stem": "Ian often lied to his friends, so they ___ believed him.",
+  "options": {
+   "A": "no longer",
+   "B": "no wonder",
+   "C": "no matter",
+   "D": "no more"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "g-adverb"
+  ],
+  "topics": [
+   "friends",
+   "relationships"
+  ],
+  "level": 3,
+  "tr": "Ian 經常對朋友們說謊，所以他們不再相信他了。",
+  "full": "Ian often lied to his friends, so they no longer believed him.",
+  "steps": [
+   "先觀察空格前面的主詞 they，以及後面的一般動詞 believed，確認空格需要填入能修飾動詞的適當片語。",
+   "找出句子中的關鍵字 often lied to his friends 和連接詞 so，表示前後兩個子句具有因果關係。",
+   "這題在測驗副詞片語的意思與位置，特別是表示原本存在的狀態現在或後來不再持續的用法。",
+   "Ian 經常對朋友說謊，因此朋友後來不再相信他，而 no longer 表示不再，通常放在一般動詞前面，所以 no longer believed him 符合句意與文法。",
+   "no wonder 表示難怪，通常用來引出令人理解的結果；no matter 表示無論，通常需要搭配疑問詞或其他結構；no more 雖然也能表示不再，但直接放在 believed 前面並不是本題語境下自然、常見的用法。"
+  ],
+  "point": {
+   "name": "副詞片語：no longer 表示不再",
+   "formula": "主詞 + no longer + 一般動詞；主詞 + be 動詞 + no longer + 補語；主詞 + do / does / did not + 動詞 + any longer / anymore",
+   "tip": "no longer 通常放在一般動詞前面、be 動詞後面，例如 I no longer live here. 和 She is no longer angry.；not...anymore 則通常將 anymore 放在句尾，兩者都可以表示某個狀態不再持續。"
+  },
+  "opts": {
+   "A": "no longer：不再，放在一般動詞 believed 前面，表示朋友原本可能相信 Ian，但後來因為他經常說謊而不再相信他。",
+   "B": "no wonder：難怪，通常使用 No wonder + 主詞 + 動詞 的句型，例如 No wonder they didn't believe him.，不能直接放在本題的主詞與動詞之間。",
+   "C": "no matter：無論；不管，通常搭配 what、who、how 等疑問詞形成片語，無法單獨放在本題空格中表達不再相信的意思。",
+   "D": "no more：不再；沒有更多，雖然部分用法與 no longer 意思相近，但 they no more believed him 並不是本題語境中自然、常見的現代英文表達方式。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你注意到前後句具有因果關係，因此想到表示難怪的 no wonder，但還需要確認它的句型位置，以及本題是否要表達某個狀態不再持續。",
+   "C": "如果你選 C，可能是因為你記得 no matter 是常見的否定形式片語，但它通常表示無論如何或不管什麼，而不是描述原本存在的信任後來消失。",
+   "D": "如果你選 D，可能是因為你知道 no more 和 no longer 都可能表示不再，這個觀念很接近正確答案，只要再留意兩者在現代英文中的常見搭配與句子位置即可。"
+  },
+  "vocab": [
+   [
+    "lie to",
+    "phr.",
+    "對……說謊",
+    "lied to his friends 表示對朋友們說謊，其中 lied 是 lie 表示說謊時的過去式。"
+   ],
+   [
+    "no longer",
+    "phr.",
+    "不再",
+    "no longer believed him 表示後來不再相信他。"
+   ],
+   [
+    "believe",
+    "v.",
+    "相信",
+    "believe someone 表示相信某人所說的話，believed 是過去式。"
+   ],
+   [
+    "no wonder",
+    "phr.",
+    "難怪；不足為奇",
+    "No wonder he has few friends. 表示難怪他沒有什麼朋友，常用來說明某個可以理解的結果。"
+   ]
+  ],
+  "memo": "不再做某事：no longer 放一般動詞前，not...anymore 則把 anymore 放句尾。",
+  "hints": [
+   "注意 often lied、so 和 believed，想想前後兩句的因果關係。",
+   "句子要表達的是朋友原本可能相信 Ian，但後來這個狀態不再持續。",
+   "比較四個片語的意思與常見位置，找出能自然放在主詞 they 和一般動詞 believed 之間的副詞片語。"
+  ]
+ }
+]

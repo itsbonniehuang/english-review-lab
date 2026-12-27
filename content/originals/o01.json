@@ -1,0 +1,1621 @@
+[
+ {
+  "id": "orig-0001",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "字彙選擇",
+   "no": 6
+  },
+  "type": "mc",
+  "stem": "What kind of ___ do you like, salmon or tuna?",
+  "options": {
+   "A": "winter",
+   "B": "cake",
+   "C": "flower",
+   "D": "fish"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "food"
+  ],
+  "level": 1,
+  "tr": "你喜歡哪一種魚，鮭魚還是鮪魚？",
+  "full": "What kind of fish do you like, salmon or tuna?",
+  "steps": [
+   "先看空格後面：salmon or tuna 是題目給的兩個選擇。",
+   "關鍵字：salmon（鮭魚）、tuna（鮪魚），兩個都是「魚」。",
+   "這題在測：用上下文判斷 What kind of ___ 的空格是哪一個「類別」。",
+   "salmon 和 tuna 都屬於 fish，所以空格填 fish。",
+   "winter、cake、flower 都不是鮭魚和鮪魚所屬的類別。"
+  ],
+  "point": {
+   "name": "What kind of + 名詞",
+   "formula": "What kind of + N + do you like?",
+   "tip": "kind of 後面放「大類別」，後面的選項是這個類別裡的成員。"
+  },
+  "opts": {
+   "A": "winter 冬天：是季節，鮭魚和鮪魚不是季節。",
+   "B": "cake 蛋糕：是甜點，和兩種魚無關。",
+   "C": "flower 花：是植物，不符合。",
+   "D": "fish 魚：salmon、tuna 都是魚，正確。"
+  },
+  "err": {
+   "A": "如果你選 winter，可能沒有認出 salmon、tuna 是魚的名稱，只看到 What kind of 就猜一個名詞。",
+   "B": "如果你選 cake，可能以為 salmon、tuna 是食物口味（例如蛋糕口味），建議記住這兩個常見魚類單字。",
+   "C": "如果你選 flower，可能把 salmon 誤認成某種花或顏色（salmon pink 是鮭魚粉紅色），但這裡指的是魚。"
+  },
+  "vocab": [
+   [
+    "kind",
+    "n.",
+    "種類",
+    "What kind of… 哪一種…"
+   ],
+   [
+    "salmon",
+    "n.",
+    "鮭魚",
+    "題目中的選擇之一"
+   ],
+   [
+    "tuna",
+    "n.",
+    "鮪魚",
+    "題目中的選擇之一"
+   ],
+   [
+    "fish",
+    "n.",
+    "魚",
+    "鮭魚和鮪魚所屬的類別"
+   ]
+  ],
+  "memo": "看到 A or B，就問自己：A 和 B 屬於哪一類？",
+  "hints": [
+   "看看題目最後的 salmon 和 tuna。",
+   "What kind of ___ 要填的是一個「類別」。",
+   "salmon 和 tuna 都住在水裡。"
+  ]
+ },
+ {
+  "id": "orig-0002",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "字彙選擇",
+   "no": 9
+  },
+  "type": "mc",
+  "stem": "Write down your ___ on the cover of your book.",
+  "options": {
+   "A": "name",
+   "B": "nickname",
+   "C": "dream",
+   "D": "talk"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "school"
+  ],
+  "level": 1,
+  "tr": "把你的名字寫在書的封面上。",
+  "full": "Write down your name on the cover of your book.",
+  "steps": [
+   "先看動作：Write down（寫下）。",
+   "再看地點：on the cover of your book（在書的封面上）。",
+   "這題在測：依照生活情境選出最合理的名詞。",
+   "在課本封面上寫的，通常是自己的「名字」，方便辨認是誰的書。",
+   "nickname 雖然也是一種稱呼，但不是一般在書上寫的；dream、talk 更不合理。"
+  ],
+  "point": {
+   "name": "依情境選字",
+   "formula": "動作 + 地點 → 最常見的搭配",
+   "tip": "選字題先想「現實生活中最常這樣做的是什麼」。"
+  },
+  "opts": {
+   "A": "name 名字：在書本封面寫名字是最常見的做法，正確。",
+   "B": "nickname 綽號：可以寫，但不是一般寫在課本封面的資訊，不是最佳答案。",
+   "C": "dream 夢想：不會「寫在書的封面」表示這是誰的書。",
+   "D": "talk 談話：是動詞或名詞「談話」，不能寫在封面上。"
+  },
+  "err": {
+   "B": "如果你選 nickname，可能知道它和 name 有關，但這題要的是「最合理、最常見」的答案。這類題目要選最佳答案，而不是勉強說得通的答案。",
+   "C": "如果你選 dream，可能沒有抓到 on the cover of your book 這個情境。",
+   "D": "如果你選 talk，可能對 talk 的意思不熟，talk 是「說話」，不能被寫下來放在封面。"
+  },
+  "vocab": [
+   [
+    "write down",
+    "phr.",
+    "寫下",
+    "把名字寫下來"
+   ],
+   [
+    "cover",
+    "n.",
+    "封面",
+    "書的封面"
+   ],
+   [
+    "nickname",
+    "n.",
+    "綽號",
+    "朋友間的暱稱"
+   ]
+  ],
+  "memo": "選字題要選「最合理、最常見」的答案。",
+  "hints": [
+   "想想你在新課本上通常會寫什麼。",
+   "on the cover of your book 是在哪裡？",
+   "寫在書上讓別人知道這是誰的書。"
+  ]
+ },
+ {
+  "id": "orig-0003",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "閱讀測驗",
+   "no": 37
+  },
+  "ctx": "ctx-jennifer",
+  "type": "mc",
+  "stem": "What does responsibilities mean?",
+  "options": {
+   "A": "What people like to do.",
+   "B": "Difficult things.",
+   "C": "What one has to do.",
+   "D": "Special jobs."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "r-word-meaning"
+  ],
+  "topics": [
+   "family",
+   "work"
+  ],
+  "level": 2,
+  "tr": "responsibilities 是什麼意思？",
+  "full": "They leave all the responsibilities to me. → responsibilities = what one has to do（一個人必須做的事）。",
+  "steps": [
+   "先回到文章找到 responsibilities 出現的句子：They leave all the responsibilities to me.",
+   "看前後文：李先生的孩子不在乎他吃不吃得飽、有沒有乾淨衣服，於是把照顧的事都留給 Jennifer。",
+   "這題在測：用上下文推測單字意思。",
+   "前文列出 Jennifer 每天「必須做」的事：餵他吃飯、換尿布、洗澡……所以 responsibilities 是「必須負責做的事」。",
+   "Difficult things 只說到「困難」，沒有抓到「必須做」的意思。"
+  ],
+  "point": {
+   "name": "文中字義推測",
+   "formula": "找到單字 → 看前後句 → 用自己的話代換 → 選最接近的選項",
+   "tip": "responsibility（責任）來自 responsible（負責的）。"
+  },
+  "opts": {
+   "A": "What people like to do. 人們喜歡做的事：Jennifer 並不喜歡這種生活，不符合。",
+   "B": "Difficult things. 困難的事：照顧工作也許辛苦，但字義重點是「必須負責」，不是「困難」。",
+   "C": "What one has to do. 一個人必須做的事：符合「責任」的意思，正確。",
+   "D": "Special jobs. 特別的工作：文中都是每天重複的照顧工作，並不特別。"
+  },
+  "err": {
+   "A": "如果你選 A，可能只看到 Jennifer 每天做很多事，但沒有注意到她其實不想過這樣的生活。",
+   "B": "如果你選 B，可能你感受到照顧工作很辛苦，這個理解方向沒錯，但 responsibility 的核心意思是「應該做、必須做的事」，困難不是重點。",
+   "D": "如果你選 D，可能把 responsibilities 想成「職務名稱」，但文中指的是照顧老先生的日常責任。"
+  },
+  "vocab": [
+   [
+    "responsibility",
+    "n.",
+    "責任；職責",
+    "照顧李先生的事情（複數 responsibilities）"
+   ],
+   [
+    "leave",
+    "v.",
+    "留給；丟給",
+    "leave A to B 把 A 留給 B 處理"
+   ],
+   [
+    "take care of",
+    "phr.",
+    "照顧",
+    "照顧一位 90 歲的老人"
+   ]
+  ],
+  "memo": "responsibility = 你「應該、必須」做的事。",
+  "hints": [
+   "回到文章找 responsibilities 那一句。",
+   "誰把什麼留給 Jennifer？",
+   "Jennifer 每天「必須」做哪些事？"
+  ]
+ },
+ {
+  "id": "orig-0004",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "文法選擇",
+   "no": 28
+  },
+  "type": "mc",
+  "stem": "A: ___ John play basketball? He's tall and strong.\nB: Yes, he ___ basketball every morning.",
+  "options": {
+   "A": "Does; plays",
+   "B": "Is; playing",
+   "C": "Do; play",
+   "D": "Does; play"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "g-be-do",
+   "g-sv-agree"
+  ],
+  "topics": [
+   "sports"
+  ],
+  "level": 2,
+  "tr": "A：John 打籃球嗎？他又高又壯。B：是的，他每天早上都打籃球。",
+  "full": "A: Does John play basketball? He's tall and strong. B: Yes, he plays basketball every morning.",
+  "steps": [
+   "第一格：句子裡已經有一般動詞 play，所以問句要用助動詞 Do/Does，不用 Is。",
+   "主詞 John 是第三人稱單數，所以用 Does。",
+   "第二格：B 用肯定句回答，every morning 表示習慣，用現在簡單式。",
+   "主詞 he 是第三人稱單數，肯定句動詞要加 s → plays。",
+   "所以答案是 Does; plays。"
+  ],
+  "point": {
+   "name": "現在簡單式：第三人稱單數",
+   "formula": "問句 Does + 主詞 + 原形動詞？／肯定句 He/She/It + V-s",
+   "tip": "問句的 s 在 Does 身上；肯定句的 s 在動詞身上。s 只能出現一次。"
+  },
+  "opts": {
+   "A": "Does; plays：問句用 Does + 原形，肯定句第三人稱單數動詞加 s，正確。",
+   "B": "Is; playing：Is 後面接 V-ing 是進行式，但第一句是一般問句、第二句有 every morning 表習慣，不能用進行式；而且 Is John play 的組合不成立。",
+   "C": "Do; play：John 是第三人稱單數，不能用 Do；he play 也少了 s。",
+   "D": "Does; play：問句正確，但肯定句 he play 少了第三人稱單數的 s。"
+  },
+  "err": {
+   "B": "如果你選 B，可能看到 He's tall 就以為整題都要用 be 動詞。記得：句子裡有一般動詞（play）時，問句要用 Do/Does。",
+   "C": "如果你選 C，可能沒有注意到 John 是一個人（第三人稱單數），要用 Does。",
+   "D": "如果你選 D，代表你已經知道問句要用 Does，很好！只差一步：肯定句沒有 does 幫忙時，s 要加回動詞身上 → plays。"
+  },
+  "vocab": [
+   [
+    "basketball",
+    "n.",
+    "籃球",
+    "play basketball 打籃球"
+   ],
+   [
+    "strong",
+    "adj.",
+    "強壯的",
+    "He's tall and strong."
+   ],
+   [
+    "every morning",
+    "phr.",
+    "每天早上",
+    "表示習慣的時間"
+   ]
+  ],
+  "memo": "問句 s 給 Does，肯定句 s 還給動詞。",
+  "hints": [
+   "句子裡已經有一般動詞 play，問句要用哪一種助動詞？",
+   "John 是幾個人？要用 Do 還是 Does？",
+   "肯定句裡沒有 does 了，第三人稱單數的 s 要放在哪裡？"
+  ]
+ },
+ {
+  "id": "orig-0005",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "文法選擇",
+   "no": 30
+  },
+  "type": "mc",
+  "stem": "A: ___ your father always at home on weekends?\nB: No, he ___.",
+  "options": {
+   "A": "Does; never does",
+   "B": "Does; never doesn't",
+   "C": "Is; is never",
+   "D": "Is; never is"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "g-be-do",
+   "g-adverb"
+  ],
+  "topics": [
+   "family"
+  ],
+  "level": 3,
+  "tr": "A：你爸爸週末都在家嗎？B：不，他從來不在。",
+  "full": "A: Is your father always at home on weekends? B: No, he never is.",
+  "steps": [
+   "第一格：句子裡沒有一般動詞，at home（在家）要搭配 be 動詞 → Is your father at home?",
+   "主詞 your father 是單數，用 Is。",
+   "第二格：回答時省略 at home，只留下 be 動詞。",
+   "頻率副詞（always、never）一般放在 be 動詞「後面」；但在簡答句尾、be 動詞被單獨留下時，頻率副詞要放在 be 動詞「前面」：he never is。",
+   "所以答案是 Is; never is。"
+  ],
+  "point": {
+   "name": "be 動詞問句與頻率副詞位置",
+   "formula": "Is + 主詞 + (always) + 地點？／簡答：主詞 + never + is.",
+   "tip": "完整句：He is never at home.（副詞在 be 後）；簡答句尾：He never is.（be 單獨留在最後，副詞移到前面）"
+  },
+  "opts": {
+   "A": "Does; never does：at home 前面沒有一般動詞，不能用 Does 問。",
+   "B": "Does; never doesn't：問句錯；而且 never 已經是否定，不能再加 doesn't（雙重否定）。",
+   "C": "Is; is never：問句正確，但 is never 放在句尾後面沒有東西，簡答時副詞要放在 be 動詞前面。",
+   "D": "Is; never is：問句用 Is，簡答用 never is，正確。"
+  },
+  "err": {
+   "A": "如果你選 A，可能把 at home 當成動作。at home 是「在家」的狀態，要用 be 動詞。",
+   "B": "如果你選 B，要特別注意：never 本身就是「從不」，再加 doesn't 會變成雙重否定，英文不這樣用。",
+   "C": "如果你選 C，代表你知道要用 Is，也記得「頻率副詞放在 be 動詞後面」的規則，這是很好的基礎！只是在簡答句、be 動詞單獨放在句尾時，副詞要移到 be 動詞前面：He never is."
+  },
+  "vocab": [
+   [
+    "always",
+    "adv.",
+    "總是",
+    "always at home 總是在家"
+   ],
+   [
+    "never",
+    "adv.",
+    "從不",
+    "表示 0% 的頻率"
+   ],
+   [
+    "on weekends",
+    "phr.",
+    "在週末",
+    "每個週末"
+   ]
+  ],
+  "memo": "be 後面沒東西了，never 就站到 be 前面：He never is.",
+  "hints": [
+   "at home 是動作還是狀態？",
+   "問「在不在家」要用 be 動詞還是 do？",
+   "簡答時 at home 省略了，never 要放在 is 的前面還是後面？"
+  ]
+ },
+ {
+  "id": "orig-0006",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "文法選擇",
+   "no": 31
+  },
+  "type": "mc",
+  "stem": "A: Where ___ you last night?\nB: I ___ at the beach.",
+  "options": {
+   "A": "are; am",
+   "B": "were; were",
+   "C": "was; was",
+   "D": "were; was"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "g-past",
+   "g-sv-agree"
+  ],
+  "topics": [
+   "travel"
+  ],
+  "level": 2,
+  "tr": "A：你昨晚在哪裡？B：我在海灘。",
+  "full": "A: Where were you last night? B: I was at the beach.",
+  "steps": [
+   "先找時間線索：last night（昨晚）→ 過去式。",
+   "be 動詞過去式只有兩個：was 和 were。",
+   "第一格主詞是 you → you 永遠搭配 were。",
+   "第二格主詞是 I → I 搭配 was。",
+   "所以答案是 were; was。"
+  ],
+  "point": {
+   "name": "be 動詞過去式",
+   "formula": "I / he / she / it → was；you / we / they → were",
+   "tip": "現在式 am、is 的過去式是 was；are 的過去式是 were。"
+  },
+  "opts": {
+   "A": "are; am：是現在式，和 last night 不符。",
+   "B": "were; were：第一格對；但 I 要用 was，不是 were。",
+   "C": "was; was：第二格對；但 you 要用 were。",
+   "D": "were; was：you were、I was，正確。"
+  },
+  "err": {
+   "A": "如果你選 A，可能沒有注意到 last night 是過去的時間。",
+   "B": "如果你選 B，代表你已經抓到「過去式」，很棒！只要再記住：am 的過去式是 was，所以 I was。",
+   "C": "如果你選 C，可能以為「單數的人都用 was」。you 不論指一個人或很多人，都用 were。"
+  },
+  "vocab": [
+   [
+    "last night",
+    "phr.",
+    "昨晚",
+    "過去式的時間線索"
+   ],
+   [
+    "beach",
+    "n.",
+    "海灘",
+    "at the beach 在海灘"
+   ]
+  ],
+  "memo": "am、is → was；are → were。I was、you were。",
+  "hints": [
+   "last night 是什麼時候？",
+   "be 動詞的過去式有哪兩個？",
+   "you 和 I 各自要搭配哪一個？"
+  ]
+ },
+ {
+  "id": "orig-0007",
+  "source": {
+   "paper": "綜合練習卷",
+   "section": "文法選擇",
+   "no": 32
+  },
+  "type": "mc",
+  "stem": "Amy ___ jogging in the early morning every day last month, but now she ___.",
+  "options": {
+   "A": "goes; doesn't",
+   "B": "went; doesn't",
+   "C": "went/ don't",
+   "D": "goes; isn't"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "g-past",
+   "g-be-do"
+  ],
+  "topics": [
+   "sports",
+   "daily-life"
+  ],
+  "level": 3,
+  "tr": "Amy 上個月每天清晨都去慢跑，但她現在沒有了。",
+  "full": "Amy went jogging in the early morning every day last month, but now she doesn't (go jogging).",
+  "steps": [
+   "前半句的時間線索：last month（上個月）→ 過去式 went。",
+   "後半句：now（現在）→ 現在式；but 表示和前面相反 → 否定。",
+   "後半句省略了 go jogging，只留下助動詞。go 是一般動詞，要用 do/does 的否定。",
+   "主詞 she 是第三人稱單數 → doesn't。",
+   "所以答案是 went; doesn't。"
+  ],
+  "point": {
+   "name": "時態對比與助動詞省略",
+   "formula": "過去事實（V-ed） + but now + 主詞 + don't/doesn't.",
+   "tip": "後半句省略重複的動詞時，要用「代替那個動詞」的助動詞：一般動詞 → do/does/did；be 動詞 → am/is/are。"
+  },
+  "opts": {
+   "A": "goes; doesn't：last month 是過去，不能用現在式 goes。",
+   "B": "went; doesn't：前過去、後現在，且 she 用 doesn't，正確。",
+   "C": "went/ don't：went 對；但 she 是第三人稱單數，要用 doesn't。",
+   "D": "goes; isn't：goes 時態錯；而且省略的是一般動詞 go，要用 doesn't 不是 isn't。"
+  },
+  "err": {
+   "A": "如果你選 A，可能看到 every day 就想到現在簡單式。但這句還有 last month，表示那是「上個月的習慣」，要用過去式。",
+   "C": "如果你選 C，代表時態判斷正確！只差主詞：she 要搭配 doesn't。",
+   "D": "如果你選 D，可能看到 jogging（V-ing）就想到 be 動詞。go jogging 的動詞是 go，所以否定要用 doesn't。"
+  },
+  "vocab": [
+   [
+    "jog",
+    "v.",
+    "慢跑",
+    "go jogging 去慢跑"
+   ],
+   [
+    "early morning",
+    "phr.",
+    "清晨",
+    "in the early morning"
+   ],
+   [
+    "last month",
+    "phr.",
+    "上個月",
+    "過去式的時間線索"
+   ]
+  ],
+  "memo": "兩個時間，兩個時態：last month 用過去，now 用現在。",
+  "hints": [
+   "這句話有兩個時間線索，分別是什麼？",
+   "後半句省略了什麼動作？那是一般動詞還是 be 動詞？",
+   "she 的否定要用 don't 還是 doesn't？"
+  ]
+ },
+ {
+  "id": "orig-0008",
+  "source": {
+   "paper": "第八回",
+   "section": "字彙與文法",
+   "no": 14
+  },
+  "type": "mc",
+  "stem": "I always spend half an hour ___ before lunch.",
+  "options": {
+   "A": "to study",
+   "B": "eating",
+   "C": "studying",
+   "D": "to eat"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "topics": [
+   "school",
+   "daily-life"
+  ],
+  "level": 2,
+  "tr": "我總是在午餐前花半小時讀書。",
+  "full": "I always spend half an hour studying before lunch.",
+  "steps": [
+   "先找動詞：spend（花費）。",
+   "spend 的固定句型：人 + spend + 時間/金錢 + V-ing。",
+   "所以空格要用 V-ing，先刪掉 to study 和 to eat。",
+   "剩下 eating 和 studying，看句意：before lunch（午餐前）。",
+   "午餐前花半小時「吃東西」不合理，所以選 studying。"
+  ],
+  "point": {
+   "name": "spend 的句型",
+   "formula": "人 + spend + 時間/金錢 + (in) V-ing",
+   "tip": "spend 後面接 V-ing；不要和 It takes + 人 + 時間 + to V 搞混。"
+  },
+  "opts": {
+   "A": "to study：spend 不接 to V。",
+   "B": "eating：形式正確，但「午餐前花半小時吃東西」不合理。",
+   "C": "studying：形式正確，句意合理，正確。",
+   "D": "to eat：形式錯，句意也不合理。"
+  },
+  "err": {
+   "A": "如果你選 to study，可能把 spend 和 It takes me half an hour to study. 的句型混在一起了。spend 要接 V-ing。",
+   "B": "如果你選 eating，代表你知道 spend 要接 V-ing，很好！只是要再看一次 before lunch，午餐前花時間「吃」不合理。",
+   "D": "如果你選 to eat，句型和句意都不符合，建議先複習 spend + 時間 + V-ing。"
+  },
+  "vocab": [
+   [
+    "spend",
+    "v.",
+    "花費（時間、金錢）",
+    "spend half an hour 花半小時"
+   ],
+   [
+    "half an hour",
+    "phr.",
+    "半小時",
+    "30 分鐘"
+   ],
+   [
+    "lunch",
+    "n.",
+    "午餐",
+    "before lunch 午餐前"
+   ]
+  ],
+  "memo": "spend 時間 + V-ing；It takes 時間 + to V。",
+  "hints": [
+   "找出句子裡的主要動詞。",
+   "spend 後面要接 to V 還是 V-ing？",
+   "再看 before lunch，哪個動作比較合理？"
+  ]
+ },
+ {
+  "id": "orig-0009",
+  "source": {
+   "paper": "第八回",
+   "section": "克漏字選擇",
+   "no": 22
+  },
+  "ctx": "ctx-aunt-alice",
+  "type": "mc",
+  "stem": "(22)",
+  "options": {
+   "A": "hot",
+   "B": "sunny",
+   "C": "warm",
+   "D": "cold"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "topics": [
+   "weather"
+  ],
+  "level": 2,
+  "tr": "最近天氣真的很冷，所以我每天戴著（圍巾）上學。",
+  "full": "It has been really cold recently, so I wear it to school every day.",
+  "steps": [
+   "看空格所在句：It has been really ___ recently, so I wear it to school every day.",
+   "it 指的是生日收到的 scarf（圍巾）。",
+   "so（所以）前面是原因：天氣怎麼樣，才會每天戴圍巾？",
+   "每天戴圍巾的原因應該是天氣「冷」。",
+   "warm 是在描述圍巾（it's warm and colorful），不是在描述天氣。"
+  ],
+  "point": {
+   "name": "用 so 判斷因果",
+   "formula": "原因 + , so + 結果",
+   "tip": "克漏字要看空格「前後兩句」的關係，而不是只看空格附近的字。"
+  },
+  "opts": {
+   "A": "hot 熱的：天氣熱不會每天戴圍巾。",
+   "B": "sunny 晴朗的：晴天不一定冷，不是戴圍巾的原因。",
+   "C": "warm 溫暖的：文章用 warm 描述「圍巾很保暖」；如果天氣溫暖，就不需要每天戴圍巾。",
+   "D": "cold 冷的：天氣冷 → 每天戴圍巾，因果合理，正確。"
+  },
+  "err": {
+   "A": "如果你選 hot，可能沒有連結到後面的 so I wear it（所以我戴著它）。",
+   "B": "如果你選 sunny，可能只想到「天氣形容詞」，但還要檢查它是否能當作戴圍巾的原因。",
+   "C": "如果你選 warm，很可能是因為前一句出現 it's warm，這是很常見的陷阱：前一句的 warm 是描述圍巾，這一句是描述天氣。"
+  },
+  "vocab": [
+   [
+    "scarf",
+    "n.",
+    "圍巾",
+    "生日收到的禮物"
+   ],
+   [
+    "recently",
+    "adv.",
+    "最近",
+    "It has been really cold recently."
+   ],
+   [
+    "colorful",
+    "adj.",
+    "色彩繽紛的",
+    "warm and colorful"
+   ]
+  ],
+  "memo": "看到 so，先找「原因」和「結果」能不能接起來。",
+  "hints": [
+   "空格後面有一個連接詞 so，它表示什麼關係？",
+   "it 指的是什麼東西？",
+   "什麼樣的天氣會讓人每天戴圍巾？"
+  ]
+ },
+ {
+  "id": "orig-0010",
+  "source": {
+   "paper": "第八回",
+   "section": "克漏字選擇",
+   "no": 25
+  },
+  "ctx": "ctx-aunt-alice",
+  "type": "mc",
+  "stem": "(25)",
+  "options": {
+   "A": "will",
+   "B": "do",
+   "C": "are",
+   "D": "is"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "g-future",
+   "g-sv-agree"
+  ],
+  "topics": [
+   "family",
+   "celebration"
+  ],
+  "level": 2,
+  "tr": "爸爸和媽媽打算為我辦一場盛大的生日派對。",
+  "full": "Mom and Dad are going to have a big birthday party for me.",
+  "steps": [
+   "看空格後面：___ going to have a big birthday party.",
+   "be going to + 原形動詞 → 表示「打算、將要」，空格要放 be 動詞。",
+   "先刪掉 will 和 do（will going to、do going to 都不成立）。",
+   "主詞是 Mom and Dad → 兩個人，是複數。",
+   "複數主詞搭配 are，所以答案是 are。"
+  ],
+  "point": {
+   "name": "be going to 未來式",
+   "formula": "主詞 + am/is/are + going to + 原形動詞",
+   "tip": "A and B 當主詞時是複數，要用 are。"
+  },
+  "opts": {
+   "A": "will：will 後面要接原形動詞（will have），不能接 going to。",
+   "B": "do：do 不能和 going to 搭配成未來式。",
+   "C": "are：Mom and Dad 是複數，are going to 正確。",
+   "D": "is：is 用於單數主詞；Mom and Dad 是兩個人。"
+  },
+  "err": {
+   "A": "如果你選 will，代表你知道這句在說「未來」，很好！但 will 和 be going to 是兩種寫法，不能混在一起：will have 或 are going to have。",
+   "B": "如果你選 do，可能把 going 當成一般動詞。be going to 是固定組合，前面一定是 be 動詞。",
+   "D": "如果你選 is，可能只看到最接近空格的 Dad。主詞是 Mom and Dad 兩個人，要用 are。"
+  },
+  "vocab": [
+   [
+    "be going to",
+    "phr.",
+    "打算；將要",
+    "are going to have"
+   ],
+   [
+    "birthday party",
+    "n.",
+    "生日派對",
+    "a big birthday party"
+   ]
+  ],
+  "memo": "Mom and Dad = they → are going to。",
+  "hints": [
+   "空格後面是 going to，前面需要哪一種動詞？",
+   "主詞是誰？有幾個人？",
+   "兩個人要用 is 還是 are？"
+  ]
+ },
+ {
+  "id": "orig-0011",
+  "source": {
+   "paper": "第八回",
+   "section": "克漏字選擇",
+   "no": 29
+  },
+  "ctx": "ctx-pets",
+  "type": "mc",
+  "stem": "(29)",
+  "options": {
+   "A": "groomed",
+   "B": "grouped",
+   "C": "grounded",
+   "D": "grooved"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "animals"
+  ],
+  "level": 3,
+  "tr": "牠們需要被餵食、被梳理打扮，也需要被關心。",
+  "full": "They need to be fed, groomed, and given attention.",
+  "steps": [
+   "空格句：They need to be fed, ___, and given attention.",
+   "They 指 pets（寵物），這句在列出照顧寵物要做的事。",
+   "三個動作並列：fed（被餵食）、___、given attention（被關心）。",
+   "照顧寵物時常做的事：幫牠們洗澡、梳毛 → groom（梳理、打扮）。",
+   "grouped、grounded、grooved 拼字很像，但意思和照顧寵物無關。"
+  ],
+  "point": {
+   "name": "並列結構與形近字",
+   "formula": "be + p.p., p.p., and p.p.",
+   "tip": "形近字題先刪掉意思不合的，再確認拼字。groom（梳理）、group（分組）、ground（地面）、groove（溝槽）。"
+  },
+  "opts": {
+   "A": "groomed 被梳理打扮：照顧寵物需要梳毛、清潔，正確。",
+   "B": "grouped 被分組：寵物不需要「被分組」才能被照顧。",
+   "C": "grounded 被禁足：這是指小孩被處罰不准出門，不適合寵物照顧。",
+   "D": "grooved 有溝槽的：描述物體表面，和寵物無關。"
+  },
+  "err": {
+   "B": "如果你選 grouped，可能看到 gro- 開頭就猜。這四個選項外型很像，要逐一確認意思。",
+   "C": "如果你選 grounded，可能聽過 You're grounded!（你被禁足了！），但那是用在人身上。",
+   "D": "如果你選 grooved，可能是被拼字干擾，groove 是「溝槽」，groom 才是「梳理」。"
+  },
+  "vocab": [
+   [
+    "groom",
+    "v.",
+    "梳理（動物的毛）；打扮",
+    "照顧寵物的一部分"
+   ],
+   [
+    "feed",
+    "v.",
+    "餵食",
+    "fed 是 feed 的過去分詞"
+   ],
+   [
+    "attention",
+    "n.",
+    "注意；關心",
+    "given attention 被關心"
+   ]
+  ],
+  "memo": "groom 寵物 = 幫牠梳毛、打理乾淨。",
+  "hints": [
+   "They 指的是誰？",
+   "這句列出照顧寵物要做的三件事。",
+   "除了餵食和關心，還要幫寵物做什麼？"
+  ]
+ },
+ {
+  "id": "orig-0012",
+  "source": {
+   "paper": "第八回",
+   "section": "閱讀測驗",
+   "no": 31
+  },
+  "ctx": "ctx-pie-transport",
+  "type": "mc",
+  "stem": "How many students go to school by scooter?",
+  "options": {
+   "A": "6",
+   "B": "4",
+   "C": "9",
+   "D": "11"
+  },
+  "answer": "D",
+  "shuffle": false,
+  "concepts": [
+   "r-visual"
+  ],
+  "topics": [
+   "transportation",
+   "school"
+  ],
+  "level": 1,
+  "tr": "有多少學生騎（坐）機車上學？",
+  "full": "Eleven students go to school by scooter.",
+  "steps": [
+   "題目問 by scooter（騎機車）。",
+   "在圖表中找到 scooter 那一格。",
+   "表格（原題圓餅圖）顯示 scooter 是 11 Ss。",
+   "Ss = students，所以是 11 位學生。",
+   "4 是騎腳踏車（bike）的人數，9 是走路的人數。"
+  ],
+  "point": {
+   "name": "圖表題：先對應關鍵字",
+   "formula": "題目關鍵字 → 圖表標籤 → 數字",
+   "tip": "by scooter（機車）、by bike（腳踏車）、by car（汽車）、on foot（走路）要分清楚。"
+  },
+  "opts": {
+   "A": "6：是坐汽車的人數（30-11-4-9=6），不是機車。",
+   "B": "4：是騎腳踏車的人數。",
+   "C": "9：是走路的人數。",
+   "D": "11：機車的人數，正確。"
+  },
+  "err": {
+   "A": "如果你選 6，可能先算出了下一題的答案，或把 scooter 和 car 搞混了。",
+   "B": "如果你選 4，可能把 scooter（機車）和 bike（腳踏車）搞混了。scooter 有引擎，bike 要用腳踩。",
+   "C": "如果你選 9，可能是對錯圖表的區塊，建議先在圖上用手指對應 scooter 的位置。"
+  },
+  "vocab": [
+   [
+    "scooter",
+    "n.",
+    "機車；速克達",
+    "by scooter 騎機車"
+   ],
+   [
+    "bike",
+    "n.",
+    "腳踏車",
+    "by bike 騎腳踏車"
+   ],
+   [
+    "by",
+    "prep.",
+    "搭乘（交通工具）",
+    "by + 交通工具（不加 a/the）"
+   ]
+  ],
+  "memo": "scooter 機車、bike 腳踏車、on foot 走路。",
+  "hints": [
+   "題目問的是哪一種交通方式？",
+   "scooter 是機車還是腳踏車？",
+   "在圖表裡找到 scooter 對應的數字。"
+  ]
+ },
+ {
+  "id": "orig-0013",
+  "source": {
+   "paper": "第八回",
+   "section": "選出與其他三者關係最遠的單字",
+   "no": 9
+  },
+  "type": "mc",
+  "stem": "Choose the word that is different from the other three.",
+  "options": {
+   "A": "drawer",
+   "B": "painter",
+   "C": "waiter",
+   "D": "clerk"
+  },
+  "answer": "A",
+  "shuffle": false,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "jobs"
+  ],
+  "level": 2,
+  "tr": "選出和其他三個關係最遠的字。",
+  "full": "painter（畫家）、waiter（服務生）、clerk（店員）都是「職業」；drawer（抽屜）是家具的一部分。",
+  "steps": [
+   "先把四個字的意思寫出來。",
+   "painter 畫家、waiter 服務生、clerk 店員 → 都是「人／職業」。",
+   "drawer 雖然也是 -er 結尾，但它的意思是「抽屜」。",
+   "這題在測：不要只看字尾，要真的知道字義。",
+   "所以和其他三者最不同的是 drawer。"
+  ],
+  "point": {
+   "name": "-er 字尾不一定是「人」",
+   "formula": "V + er → 常表示「做…的人」，但有例外",
+   "tip": "teacher、singer、painter 是人；drawer（抽屜）、computer（電腦）、eraser（橡皮擦）是物品。"
+  },
+  "opts": {
+   "A": "drawer 抽屜：是物品，和其他三個職業不同，正確。",
+   "B": "painter 畫家：職業。",
+   "C": "waiter 服務生：職業。",
+   "D": "clerk 店員：職業（雖然不是 -er 結尾，但也是人）。"
+  },
+  "err": {
+   "B": "如果你選 painter，可能是因為 drawer 和 painter 都和「畫」有關。其實 painter 是畫家（人），drawer 是抽屜（物品）。",
+   "C": "如果你選 waiter，可能以為服務生和其他職業不同類，但 waiter 也是一種職業。",
+   "D": "如果你選 clerk，可能因為它不是 -er 結尾就覺得不同。分類題要看「意思」，不是看拼字。"
+  },
+  "vocab": [
+   [
+    "drawer",
+    "n.",
+    "抽屜",
+    "放東西的抽屜"
+   ],
+   [
+    "painter",
+    "n.",
+    "畫家；油漆工",
+    "職業"
+   ],
+   [
+    "waiter",
+    "n.",
+    "服務生",
+    "在餐廳工作的人"
+   ],
+   [
+    "clerk",
+    "n.",
+    "店員",
+    "在商店工作的人"
+   ]
+  ],
+  "memo": "drawer 是抽屜，不是畫畫的人！",
+  "hints": [
+   "先把四個字的中文意思想出來。",
+   "其中三個字都是「人」。",
+   "-er 結尾的字不一定都是「人」，想想哪一個其實是一件家具。"
+  ]
+ },
+ {
+  "id": "orig-0014",
+  "source": {
+   "paper": "第八回",
+   "section": "文法選擇",
+   "no": 17
+  },
+  "type": "mc",
+  "stem": "There are many ___ on the farm.",
+  "options": {
+   "A": "animal",
+   "B": "chicken",
+   "C": "sheep",
+   "D": "cow"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "g-plural"
+  ],
+  "topics": [
+   "animals"
+  ],
+  "level": 2,
+  "tr": "農場上有很多羊。",
+  "full": "There are many sheep on the farm.",
+  "steps": [
+   "看空格前面：There are many ___。",
+   "many 後面要接「可數名詞的複數形」。",
+   "animal、chicken、cow 都是單數形（複數要加 s：animals、chickens、cows）。",
+   "sheep 的單數和複數長得一樣（one sheep, many sheep）。",
+   "所以只有 sheep 可以放進 many ___。"
+  ],
+  "point": {
+   "name": "單複數同形的名詞",
+   "formula": "many + 可數名詞複數",
+   "tip": "sheep、fish、deer 單複數同形：one sheep → two sheep。"
+  },
+  "opts": {
+   "A": "animal：many 後面要用複數 animals。",
+   "B": "chicken：要改成 chickens。",
+   "C": "sheep：單複數同形，many sheep 正確。",
+   "D": "cow：要改成 cows。"
+  },
+  "err": {
+   "A": "如果你選 animal，可能覺得「動物」最符合農場的意思，句意方向是對的！但 many 後面要用複數 animals，這題考的是形式。",
+   "B": "如果你選 chicken，要注意 chicken 的複數是 chickens。",
+   "D": "如果你選 cow，要注意 cow 的複數是 cows。"
+  },
+  "vocab": [
+   [
+    "sheep",
+    "n.",
+    "綿羊（單複數同形）",
+    "many sheep 很多羊"
+   ],
+   [
+    "farm",
+    "n.",
+    "農場",
+    "on the farm 在農場上"
+   ],
+   [
+    "many",
+    "adj.",
+    "許多的",
+    "+ 可數名詞複數"
+   ]
+  ],
+  "memo": "one sheep, two sheep — sheep 不加 s。",
+  "hints": [
+   "many 後面要接單數還是複數？",
+   "哪一個選項看起來是單數，其實也可以當複數？",
+   "想想 one fish, two fish。"
+  ]
+ },
+ {
+  "id": "orig-0015",
+  "source": {
+   "paper": "第八回",
+   "section": "文法選擇",
+   "no": 19
+  },
+  "type": "mc",
+  "stem": "This teacher is ___. She's slim and beautiful.",
+  "options": {
+   "A": "the boy's and the girl's",
+   "B": "the boy's and the girl",
+   "C": "the boy and the girl's",
+   "D": "the boy and the girl"
+  },
+  "answer": "C",
+  "shuffle": false,
+  "concepts": [
+   "g-possessive"
+  ],
+  "topics": [
+   "school",
+   "family"
+  ],
+  "level": 3,
+  "tr": "這位老師是那個男孩和那個女孩的（老師）。她身材苗條又漂亮。",
+  "full": "This teacher is the boy and the girl's (teacher).",
+  "steps": [
+   "空格表示「這位老師屬於誰」→ 要用所有格（'s）。",
+   "只有「一位」老師，同時是男孩和女孩兩個人的老師 → 共同擁有。",
+   "共同擁有時，只在最後一個名詞加 's：the boy and the girl's。",
+   "如果是各自擁有（兩個人各有不同的東西），才是兩個都加 's。",
+   "所以答案是 C。"
+  ],
+  "point": {
+   "name": "共同所有格 vs. 各自所有格",
+   "formula": "共同：A and B's + N（一個）／各自：A's and B's + N（各有）",
+   "tip": "Tom and Mary's mother（兩人的同一位媽媽）；Tom's and Mary's bags（兩人各自的包包）。"
+  },
+  "opts": {
+   "A": "the boy's and the girl's：表示「各自擁有」，但這裡只有一位老師。",
+   "B": "the boy's and the girl：只有前面加 's，結構錯誤。",
+   "C": "the boy and the girl's：共同擁有一位老師，正確。",
+   "D": "the boy and the girl：沒有所有格，句子變成「這位老師是男孩和女孩」，意思不對。"
+  },
+  "err": {
+   "A": "如果你選 A，代表你知道要用所有格，但要再分辨：只有一位老師 → 兩人共同擁有 → 只在最後一個名詞加 's。",
+   "B": "如果選 B，可能記得要加 's，但位置放錯了。共同擁有時 's 放在最後一個名詞。",
+   "D": "如果選 D，句子會變成「老師就是男孩和女孩」，所以一定要用所有格。"
+  },
+  "vocab": [
+   [
+    "slim",
+    "adj.",
+    "苗條的",
+    "She's slim and beautiful."
+   ],
+   [
+    "beautiful",
+    "adj.",
+    "漂亮的",
+    "描述老師的外表"
+   ]
+  ],
+  "memo": "一個東西兩人共有：'s 只加在最後一個人。",
+  "hints": [
+   "這裡有幾位老師？",
+   "這位老師是誰的？需要用所有格嗎？",
+   "兩個人共同擁有同一個東西時，'s 要加在哪裡？"
+  ]
+ },
+ {
+  "id": "orig-0016",
+  "source": {
+   "paper": "第八回",
+   "section": "文法選擇",
+   "no": 24
+  },
+  "type": "mc",
+  "stem": "John's birthday party is at ___, right?",
+  "options": {
+   "A": "Friday night",
+   "B": "7:30 p.m.",
+   "C": "this week",
+   "D": "March"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "g-preposition"
+  ],
+  "topics": [
+   "celebration",
+   "time"
+  ],
+  "level": 2,
+  "tr": "John 的生日派對是在晚上七點半，對吧？",
+  "full": "John's birthday party is at 7:30 p.m., right?",
+  "steps": [
+   "空格前面的介系詞是 at。",
+   "at 用在「時刻、某個時間點」：at 7:30、at noon、at night。",
+   "Friday night 要用 on（on Friday night）；March 要用 in（in March）。",
+   "this week 前面不加介系詞。",
+   "所以能放在 at 後面的是 7:30 p.m.。"
+  ],
+  "point": {
+   "name": "時間介系詞 at / on / in",
+   "formula": "at + 時刻；on + 星期/日期；in + 月份/年份/季節",
+   "tip": "由小到大：at（點）→ on（天）→ in（月、年）。有 this、next、last 時不加介系詞。"
+  },
+  "opts": {
+   "A": "Friday night：有星期幾要用 on → on Friday night。",
+   "B": "7:30 p.m.：時刻用 at，正確。",
+   "C": "this week：有 this 時不加介系詞（is this week）。",
+   "D": "March：月份用 in → in March。"
+  },
+  "err": {
+   "A": "如果你選 Friday night，可能想到 at night（在晚上）。但前面有 Friday 時，整個詞組要用 on：on Friday night。",
+   "C": "如果你選 this week，要記得 this / next / last 前面不加 at、on、in。",
+   "D": "如果你選 March，要記得月份前面用 in。"
+  },
+  "vocab": [
+   [
+    "birthday party",
+    "n.",
+    "生日派對",
+    "John's birthday party"
+   ],
+   [
+    "p.m.",
+    "abbr.",
+    "下午；晚上（中午 12 點以後）",
+    "7:30 p.m. 晚上七點半"
+   ],
+   [
+    "right",
+    "adj.",
+    "對的",
+    "句尾 , right? 表示「對吧？」"
+   ]
+  ],
+  "memo": "at 點、on 天、in 月年。",
+  "hints": [
+   "空格前面的介系詞是什麼？",
+   "at 通常搭配哪一種時間？",
+   "Friday、March 各自要搭配哪個介系詞？"
+  ]
+ },
+ {
+  "id": "orig-0017",
+  "source": {
+   "paper": "第八回",
+   "section": "文法選擇",
+   "no": 26
+  },
+  "type": "mc",
+  "stem": "I have one dog, and Jason ___, too.",
+  "options": {
+   "A": "have",
+   "B": "has",
+   "C": "do",
+   "D": "does"
+  },
+  "answer": "D",
+  "shuffle": false,
+  "concepts": [
+   "g-be-do",
+   "g-sv-agree"
+  ],
+  "topics": [
+   "animals"
+  ],
+  "level": 3,
+  "tr": "我有一隻狗，Jason 也有。",
+  "full": "I have one dog, and Jason does (have one dog), too.",
+  "steps": [
+   "後半句省略了重複的 have one dog，只留下助動詞代替。",
+   "前半句的動詞 have 是一般動詞 → 用 do/does 代替。",
+   "主詞 Jason 是第三人稱單數 → does。",
+   "所以 Jason does, too. 表示「Jason 也有」。",
+   "這和 orig-0067（her sisters don't）是同一個觀念：用助動詞代替前面的動詞。"
+  ],
+  "point": {
+   "name": "用助動詞代替重複的動詞",
+   "formula": "前句一般動詞 → 後句 do/does/did（+ too / not）",
+   "tip": "I like cats, and he does, too.／I can swim, and she can, too.（前面是 can 就用 can）"
+  },
+  "opts": {
+   "A": "have：主詞 Jason 是第三人稱單數，不能用 have。",
+   "B": "has：在部分英式口語中聽得到，但學校考試的標準答案是用助動詞 does 代替一般動詞。",
+   "C": "do：Jason 是第三人稱單數，要用 does。",
+   "D": "does：用助動詞代替重複的 have one dog，正確。"
+  },
+  "err": {
+   "A": "如果你選 have，可能沒有注意到主詞換成了 Jason。",
+   "B": "如果你選 has，代表你已經注意到 Jason 是第三人稱單數，這個判斷很好！只是英文習慣在省略句裡用助動詞 does 來代替整個動作，而不是重複主要動詞。",
+   "C": "如果你選 do，代表你知道要用助動詞，只差主詞的單複數：Jason → does。"
+  },
+  "vocab": [
+   [
+    "too",
+    "adv.",
+    "也（用於肯定句句尾）",
+    "Jason does, too."
+   ],
+   [
+    "dog",
+    "n.",
+    "狗",
+    "one dog 一隻狗"
+   ]
+  ],
+  "memo": "後句不重複動詞，就請助動詞 do/does/did 代班。",
+  "hints": [
+   "後半句省略了哪些字？",
+   "被省略的 have 是一般動詞還是 be 動詞？",
+   "Jason 是第三人稱單數，助動詞要用哪一個？"
+  ]
+ },
+ {
+  "id": "orig-0018",
+  "source": {
+   "paper": "第八回",
+   "section": "字彙與文法",
+   "no": 9
+  },
+  "type": "mc",
+  "stem": "A: The ___ isn't working on my smartphone, so I can't check my e-mail.\nB: You can use my computer to check it.",
+  "options": {
+   "A": "Internet",
+   "B": "phone",
+   "C": "Interest",
+   "D": "music"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "technology"
+  ],
+  "level": 2,
+  "tr": "A：我手機上的網路不能用，所以我沒辦法收電子郵件。B：你可以用我的電腦查看。",
+  "full": "The Internet isn't working on my smartphone, so I can't check my e-mail.",
+  "steps": [
+   "關鍵線索：isn't working（不能運作）、on my smartphone（在我的手機上）、can't check my e-mail（不能收信）。",
+   "收電子郵件需要什麼？→ 網路（Internet）。",
+   "phone 本身就是手機，不會說「手機上的手機不能用」。",
+   "Interest（興趣）和 Internet 拼字很像，但意思完全不同。",
+   "所以答案是 Internet。"
+  ],
+  "point": {
+   "name": "形近字辨別：Internet / Interest",
+   "formula": "Internet 網際網路；interest 興趣",
+   "tip": "Inter-net：net 是「網」，連在一起的網 → 網路。"
+  },
+  "opts": {
+   "A": "Internet 網路：收信需要網路，正確。",
+   "B": "phone 電話：題目已經說 on my smartphone，不會再說手機上的 phone。",
+   "C": "Interest 興趣：形近字陷阱，意思不合。",
+   "D": "music 音樂：音樂不能用不會影響收信。"
+  },
+  "err": {
+   "B": "如果你選 phone，可能抓到「手機」的情境，但空格是「在手機上」的某個東西。",
+   "C": "如果你選 Interest，很可能是被拼字騙了：Internet（網路）和 Interest（興趣）只差幾個字母。",
+   "D": "如果你選 music，可能沒有連結到後半句的「不能收電子郵件」。"
+  },
+  "vocab": [
+   [
+    "Internet",
+    "n.",
+    "網際網路",
+    "on my smartphone 手機上的網路"
+   ],
+   [
+    "smartphone",
+    "n.",
+    "智慧型手機",
+    "my smartphone"
+   ],
+   [
+    "check",
+    "v.",
+    "查看；檢查",
+    "check my e-mail 收信"
+   ],
+   [
+    "work",
+    "v.",
+    "（機器）運作",
+    "isn't working 不能用"
+   ]
+  ],
+  "memo": "收信靠 Internet（網路），不是 interest（興趣）。",
+  "hints": [
+   "為什麼 A 不能收電子郵件？",
+   "收電子郵件需要什麼？",
+   "小心長得很像的兩個字。"
+  ]
+ },
+ {
+  "id": "orig-0019",
+  "source": {
+   "paper": "第七回",
+   "section": "閱讀測驗",
+   "no": 41
+  },
+  "ctx": "ctx-bob-letter",
+  "type": "mc",
+  "stem": "What did Bob do last month?",
+  "options": {
+   "A": "He moved to New Taipei City.",
+   "B": "He went to school for Sports Day.",
+   "C": "He joined a summer camp.",
+   "D": "He met Ted for the first time."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "school",
+   "sports"
+  ],
+  "level": 1,
+  "tr": "Bob 上個月做了什麼？",
+  "full": "I moved to a new house in New Taipei City last month.",
+  "steps": [
+   "題目關鍵字：last month（上個月）。",
+   "回到文章找 last month：I moved to a new house in New Taipei City last month.",
+   "所以上個月他「搬到新北市」。",
+   "Sports Day 是 Last Saturday（上週六），不是上個月。",
+   "細節題要看清楚「時間」是否對應。"
+  ],
+  "point": {
+   "name": "細節題：時間關鍵字",
+   "formula": "題目時間詞 → 文章中相同時間詞 → 那一句的動作",
+   "tip": "last month、last Saturday、tomorrow 這類時間詞是最好的定位工具。"
+  },
+  "opts": {
+   "A": "He moved to New Taipei City. 他搬到新北市：文章第一段就有，正確。",
+   "B": "He went to school for Sports Day. 去學校參加運動會：這是 last Saturday（上週六）的事。",
+   "C": "He joined a summer camp. 參加夏令營：文章沒有提到。",
+   "D": "He met Ted for the first time. 第一次見到 Ted：Ted 是收信的朋友，文章沒說是第一次見面。"
+  },
+  "err": {
+   "B": "如果你選 B，可能看到運動會是文章的重點，就選了它。細節題要回到文章，確認時間點：Sports Day 是 Last Saturday，不是 last month。",
+   "C": "如果你選 C，文章沒有出現 summer camp，選項中出現文章沒有的資訊時要特別小心。",
+   "D": "如果你選 D，可能是因為信是寫給 Ted，但信裡沒有說他們是第一次見面。"
+  },
+  "vocab": [
+   [
+    "move",
+    "v.",
+    "搬家",
+    "move to… 搬到…"
+   ],
+   [
+    "last month",
+    "phr.",
+    "上個月",
+    "時間關鍵字"
+   ],
+   [
+    "Sports Day",
+    "n.",
+    "運動會",
+    "Last Saturday was Sports Day."
+   ]
+  ],
+  "memo": "細節題先圈時間詞，再回文章找同一個時間詞。",
+  "hints": [
+   "題目的時間關鍵字是什麼？",
+   "在文章裡找到 last month。",
+   "那一句的動詞是什麼？"
+  ]
+ },
+ {
+  "id": "orig-0020",
+  "source": {
+   "paper": "第七回",
+   "section": "克漏字",
+   "no": 35
+  },
+  "ctx": "ctx-andy-cook",
+  "type": "mc",
+  "stem": "(35)",
+  "options": {
+   "A": "to see is to believe",
+   "B": "don't judge a book by its cover",
+   "C": "giving is better than receiving",
+   "D": "one is never too old to learn"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "r-main-idea"
+  ],
+  "topics": [
+   "values"
+  ],
+  "level": 3,
+  "tr": "她明白了施比受更有福。",
+  "full": "She understood that giving is better than receiving.",
+  "steps": [
+   "這一格要選出整篇故事的「道理」。",
+   "故事前半：廚師幫小時候的 Andy 付錢，還送湯給他媽媽。",
+   "故事後半：三十年後，Andy 替受傷的廚師付了醫藥費。",
+   "廚師當年的「付出」，最後換來回報 → 付出比得到更有價值。",
+   "所以答案是 giving is better than receiving（施比受更有福）。"
+  ],
+  "point": {
+   "name": "故事寓意題",
+   "formula": "找出「前因」與「後果」→ 選能連結兩者的道理",
+   "tip": "諺語題不要只看單一句子，要看整個故事的發展。"
+  },
+  "opts": {
+   "A": "to see is to believe 眼見為憑：故事重點不是「親眼看到才相信」。",
+   "B": "don't judge a book by its cover 不要以貌取人：故事沒有談外表與內在的落差。",
+   "C": "giving is better than receiving 施比受更有福：廚師付出善意，多年後得到回報，正確。",
+   "D": "one is never too old to learn 活到老學到老：故事沒有提到年紀大還在學習。"
+  },
+  "err": {
+   "B": "如果你選 B，可能想到「偷東西的孩子其實不壞」，這個想法很有溫度！但故事最後的重點是：廚師的善行在多年後得到回報，所以強調的是「付出」。",
+   "A": "如果你選 A，可能被 Melisa「看到信」的情節影響，但這題問的是整個故事的道理。",
+   "D": "如果你選 D，可能想到 Andy 後來努力讀書，但故事主軸是「幫助他人」。"
+  },
+  "vocab": [
+   [
+    "receive",
+    "v.",
+    "收到；得到",
+    "receiving 得到"
+   ],
+   [
+    "give",
+    "v.",
+    "給予",
+    "giving 付出"
+   ],
+   [
+    "medical cost",
+    "n.",
+    "醫藥費",
+    "his medical cost"
+   ],
+   [
+    "judge",
+    "v.",
+    "評斷",
+    "judge a book by its cover 以貌取人"
+   ]
+  ],
+  "memo": "先付出、後回報 → giving is better than receiving。",
+  "hints": [
+   "這一格是整篇故事的結論。",
+   "廚師以前做了什麼？三十年後發生什麼事？",
+   "哪一句話能連結「付出」與「回報」？"
+  ]
+ },
+ {
+  "id": "orig-0021",
+  "source": {
+   "paper": "第七回",
+   "section": "克漏字",
+   "no": 36
+  },
+  "ctx": "ctx-strawberry",
+  "type": "mc",
+  "stem": "(36)",
+  "options": {
+   "A": "careful",
+   "B": "crazy",
+   "C": "funny",
+   "D": "cheap"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "v-collocation"
+  ],
+  "topics": [
+   "food",
+   "travel"
+  ],
+  "level": 2,
+  "tr": "他們對草莓的甜味非常著迷！",
+  "full": "They are crazy about the sweet taste!",
+  "steps": [
+   "空格句：they are ___ about the sweet taste!",
+   "空格後面接 about，要找能和 about 搭配的形容詞。",
+   "be crazy about = 非常喜愛、為…著迷。",
+   "成千上萬的遊客都來採草莓，表示他們很喜歡草莓的甜味。",
+   "careful about 是「小心…」，不合句意。"
+  ],
+  "point": {
+   "name": "be crazy about",
+   "formula": "be crazy about + N / V-ing",
+   "tip": "Jason is crazy about basketball.（Jason 超愛籃球）"
+  },
+  "opts": {
+   "A": "careful 小心的：be careful about 意思是「對…小心」，不合句意。",
+   "B": "crazy 瘋狂的：be crazy about 非常喜愛，正確。",
+   "C": "funny 好笑的：不能和 about 搭配表達喜愛。",
+   "D": "cheap 便宜的：描述價格，不能描述人對味道的感受。"
+  },
+  "err": {
+   "A": "如果你選 careful，代表你知道 be careful about 是一個搭配，很棒！但這裡要表達的是遊客「很喜歡」甜味，careful 意思不合。",
+   "C": "如果你選 funny，可能把 sweet taste 和快樂的感覺連在一起，但 funny 是「好笑的」。",
+   "D": "如果你選 cheap，可能想到採草莓的價格，但空格描述的是人的感受。"
+  },
+  "vocab": [
+   [
+    "be crazy about",
+    "phr.",
+    "非常喜愛；著迷",
+    "they are crazy about the sweet taste"
+   ],
+   [
+    "taste",
+    "n.",
+    "味道",
+    "the sweet taste 甜甜的味道"
+   ],
+   [
+    "tourist",
+    "n.",
+    "遊客",
+    "thousands of tourists"
+   ]
+  ],
+  "memo": "crazy about = 超愛！",
+  "hints": [
+   "空格後面接的是哪個介系詞？",
+   "哪個形容詞能和 about 組成「很喜歡」的意思？",
+   "遊客為什麼要來草莓園？"
+  ]
+ }
+]

@@ -1,0 +1,658 @@
+[
+ {
+  "id": "orig-0085",
+  "source": {"paper": "線上測驗", "section": "克漏字", "no": 5},
+  "ctx": "ctx-uncle-sam",
+  "type": "mc",
+  "stem": "(5)",
+  "options": {"A": "on their own", "B": "in the city", "C": "just for money", "D": "out of this world"},
+  "answer": "A",
+  "shuffle": true,
+  "concepts": ["r-cloze-logic", "v-collocation"],
+  "topics": ["food", "nature"],
+  "level": 3,
+  "tr": "人們可以去（親自）體驗採水果。",
+  "full": "People can go and experience picking fruit on their own.",
+  "steps": [
+   "先看空格所在的句子：People can go and experience picking fruit ___. 空格要補充「怎麼體驗採水果」。",
+   "往前找線索：文章說大家可以 visit the farm in person（親自到農場）、grow their own food（種自己的作物），Sam 叔叔還會提供免費的種子和工具。",
+   "這題在測試克漏字的上下文邏輯，以及固定片語 on one's own（靠自己、親自）的意思。",
+   "整段都在強調「自己動手」：自己去、自己種、自己用工具，所以最後一句說「自己去體驗採水果」最通順，答案是 on their own。",
+   "in the city 和農場的地點矛盾；just for money 讓句子變成「只為了錢去採水果」，和農場體驗的語氣不合；out of this world 是「好得不得了」，用來形容東西很棒，不能用來形容採水果的方式。"
+  ],
+  "point": {
+   "name": "克漏字上下文邏輯：on one's own",
+   "formula": "on + 所有格（my / your / his / her / their）+ own = 靠自己；獨自；親自",
+   "tip": "克漏字的答案常常藏在前後句。先把整段的重點找出來（這段一直在講「自己動手」），再選和重點一致的選項。"
+  },
+  "opts": {
+   "A": "on their own：靠他們自己、親自。延續前文 visit the farm in person、grow their own food 的「自己動手」，放進句子最通順。",
+   "B": "in the city：在城市裡。採水果是在農場進行，和文章地點矛盾。這個片語適合用在 I live in the city. 這類描述居住地點的句子。",
+   "C": "just for money：只為了錢。文章在介紹農場的體驗活動，沒有提到靠採水果賺錢，語意不合。可以用在 He doesn't work just for money.（他工作不只是為了錢。）",
+   "D": "out of this world：好得不得了、棒極了，通常用來形容食物或東西，例如 The apple pie is out of this world! 不能用來說明「怎麼」採水果。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為看到 in the city 是很常見的地點片語，但可以再確認採水果的地點：文章一直在說農場，而不是城市。",
+   "C": "如果你選 C，可能是因為前文提到水果很貴、可以在網路上買，就聯想到錢；但最後一句在講遊客的體驗，不是工作或賺錢。",
+   "D": "如果你選 D，可能是因為 out of this world 看起來像是「到另一個地方」的意思；其實它是形容東西「好得不得了」的慣用語。"
+  },
+  "vocab": [
+   ["on one's own", "phr.", "靠自己；獨自；親自", "on their own 指遊客自己動手採水果"],
+   ["experience", "v./n.", "體驗；經驗", "experience picking fruit 體驗採水果，experience 後面接 V-ing"],
+   ["pick", "v.", "採摘；挑選", "picking fruit 採水果"],
+   ["in person", "phr.", "親自；本人", "visit the farm in person 親自到農場參觀"],
+   ["out of this world", "phr.", "好得不得了；棒極了", "形容東西很棒的慣用語，不是「離開這個世界」"]
+  ],
+  "memo": "on one's own = 靠自己、親自；克漏字先找出整段一直在強調的重點。",
+  "hints": [
+   "往前看兩、三句，文章一直在強調遊客可以做什麼事？",
+   "注意 in person 和 grow their own food，這些都在說同一種精神。",
+   "找一個意思是「自己動手、親自」的片語。"
+  ]
+ },
+ {
+  "id": "orig-0086",
+  "source": {"paper": "線上測驗", "section": "文法選擇", "no": 1},
+  "type": "mc",
+  "stem": "Hebe: What do you want ___? Ella: A teacher. I plan ___ a job at the school near my house.",
+  "options": {"A": "to be; to find", "B": "to do; to get", "C": "being; finding", "D": "doing; getting"},
+  "answer": "A",
+  "shuffle": true,
+  "concepts": ["g-verb-pattern"],
+  "topics": ["jobs", "school"],
+  "level": 2,
+  "tr": "Hebe：你想要成為什麼？Ella：老師。我打算在我家附近的學校找一份工作。",
+  "full": "Hebe: What do you want to be? Ella: A teacher. I plan to find a job at the school near my house.",
+  "steps": [
+   "先看兩個空格前面的動詞：want ___ 和 plan ___。",
+   "want 和 plan 後面都要接 to + 原形動詞（不定詞），所以 C、D 的 V-ing 先刪掉。",
+   "這題同時測試「動詞後面接不定詞」和「問句與回答要對得上」。",
+   "Ella 回答 A teacher.（一位老師），代表 Hebe 問的是「你想成為什麼」：What do you want to be? 第二格「計畫找工作」用 plan to find a job。",
+   "B 的 What do you want to do? 是問「你想做什麼事」，回答通常是動作，例如 I want to play basketball.，不會只回答 A teacher.。"
+  ],
+  "point": {
+   "name": "want / plan + to V；問職業用 want to be",
+   "formula": "want / plan / hope / decide + to + 原形動詞；What do you want to be? → I want to be a teacher.",
+   "tip": "看到 want、plan、hope、decide，後面先想到 to V。再看回答：回答是「職業或身分」，問句就用 be。"
+  },
+  "opts": {
+   "A": "to be; to find：want to be（想要成為）配合回答 A teacher.；plan to find a job（打算找工作）也符合 plan + to V。",
+   "B": "to do; to get：plan to get a job 文法正確，但 What do you want to do? 是問想做的「動作」，和回答 A teacher. 對不上。",
+   "C": "being; finding：want 和 plan 後面不接 V-ing。V-ing 要放在 enjoy、finish、practice 等動詞後面，例如 I enjoy reading.",
+   "D": "doing; getting：同樣是 V-ing，不能接在 want、plan 後面；而且 doing 也和回答 A teacher. 對不上。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你已經知道 want 和 plan 後面要接 to V，這點很好；下一步是再看回答 A teacher.，判斷問句應該問「成為什麼」。",
+   "C": "如果你選 C，可能是把 want / plan 和 enjoy / finish 這類接 V-ing 的動詞搞混了，可以把兩組動詞分開記。",
+   "D": "如果你選 D，可能是先注意到 do 和 get 的意思，但還沒有確認 want 和 plan 後面要用 to V。"
+  },
+  "vocab": [
+   ["want", "v.", "想要", "want to be 想要成為"],
+   ["plan", "v./n.", "計畫；打算", "plan to find 打算找"],
+   ["find", "v.", "找到；找", "find a job 找工作"],
+   ["job", "n.", "工作；職業", "a job at the school 在學校的工作"],
+   ["near", "prep.", "在……附近", "the school near my house 我家附近的學校"]
+  ],
+  "memo": "want / plan + to V；回答是職業，問句就用 want to be。",
+  "hints": [
+   "先看兩個空格前面的動詞，它們後面習慣接哪一種動詞形式？",
+   "want、plan 都屬於後面接不定詞的動詞。",
+   "再看 Ella 的回答是一個職業，問句應該問「做什麼事」還是「成為什麼」？"
+  ]
+ },
+ {
+  "id": "orig-0087",
+  "source": {"paper": "線上測驗", "section": "文法選擇", "no": 2},
+  "type": "mc",
+  "stem": "Choose the correct sentence.",
+  "options": {"A": "Is your smartphone in front of TV?", "B": "Is there a playground near to here?", "C": "The whole class are my home.", "D": "Inside the cave are some tigers."},
+  "answer": "D",
+  "shuffle": true,
+  "concepts": ["g-sv-agree", "g-preposition"],
+  "topics": ["animals", "places"],
+  "level": 4,
+  "tr": "選出正確的句子。",
+  "full": "Inside the cave are some tigers.",
+  "steps": [
+   "這是「選出正確句子」的題目，要一句一句找錯誤，不能只看哪一句最順。",
+   "A 的 TV 前面少了 the：in front of the TV；B 的 near 已經是介系詞，後面直接接 here，不需要 to。",
+   "C 的 class 和 my home 意思接不起來：全班同學不可能「是我的家」，語意不合理。",
+   "D 是把地點片語放到句首的倒裝句：Inside the cave are some tigers. = Some tigers are inside the cave.，真正的主詞是 some tigers（複數），所以動詞用 are。",
+   "因此只有 D 文法和語意都正確。"
+  ],
+  "point": {
+   "name": "地點倒裝句的主詞動詞一致",
+   "formula": "地點片語 + be 動詞 + 主詞：Inside the cave are some tigers.（主詞 = some tigers）",
+   "tip": "地點放到句首時，動詞後面的名詞才是主詞。先把句子還原成一般語序（Some tigers are inside the cave.），就能判斷動詞要用 is 還是 are。"
+  },
+  "opts": {
+   "A": "Is your smartphone in front of TV?：in front of 後面要說清楚是哪一臺電視，應該是 in front of the TV。",
+   "B": "Is there a playground near to here?：near 本身就是「在……附近」，後面直接接地點：near here。near to 在英文中很少這樣用，課本以 near here 為正確答案。",
+   "C": "The whole class are my home.：全班同學不可能「是我的家」，意思不通。可以改成 The whole class is like my family.（全班就像我的家人）。",
+   "D": "Inside the cave are some tigers.：把地點片語放到句首的倒裝句，主詞是 some tigers，複數用 are，正確。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是只注意到 Is your smartphone 的問句結構正確，可以再檢查名詞前面有沒有少了 the。",
+   "B": "如果你選 B，可能是覺得 near to 唸起來很順；記住 near 本身就是介系詞，後面直接接 here 或地點。",
+   "C": "如果你選 C，可能是在想 class 可以當單數或複數，這個想法很細心；但這句的問題在意思：class 不會「是」my home。"
+  },
+  "vocab": [
+   ["inside", "prep.", "在……裡面", "inside the cave 在洞穴裡"],
+   ["cave", "n.", "洞穴；山洞", "the cave 那個洞穴"],
+   ["in front of", "phr.", "在……前面", "in front of the TV 在電視前面"],
+   ["playground", "n.", "遊樂場；操場", "a playground near here 這附近的遊樂場"],
+   ["whole", "adj.", "全部的；整個的", "the whole class 全班"]
+  ],
+  "memo": "地點放句首時，先還原成一般語序，再找真正的主詞。",
+  "hints": [
+   "一句一句檢查，每一句都可能藏著一個小錯。",
+   "注意冠詞 the、介系詞 near 的用法，還有句子的意思合不合理。",
+   "有一句把地點放在最前面，試著把它還原成一般語序再檢查動詞。"
+  ]
+ },
+ {
+  "id": "orig-0088",
+  "source": {"paper": "線上測驗", "section": "文法選擇", "no": 3},
+  "type": "mc",
+  "stem": "It is ___ here in winter, and it's very cold. I don't like the weather here.",
+  "options": {"A": "rainy", "B": "raining", "C": "rain", "D": "rains"},
+  "answer": "A",
+  "shuffle": true,
+  "concepts": ["v-context", "g-progressive"],
+  "topics": ["weather"],
+  "level": 2,
+  "tr": "這裡冬天常下雨，而且非常冷。我不喜歡這裡的天氣。",
+  "full": "It is rainy here in winter, and it's very cold. I don't like the weather here.",
+  "steps": [
+   "先看空格前後：It is ___ here in winter. 空格在 be 動詞 is 後面。",
+   "找時間線索：in winter（在冬天）表示「每年冬天都是這樣」的一般情況，不是「現在這一刻」。",
+   "這題在測試描述天氣的形容詞（rainy）和現在進行式（is raining）的差別。",
+   "描述某個季節一般的天氣，用 be 動詞 + 形容詞：It is rainy in winter.，所以答案是 rainy。",
+   "It is raining. 是「現在正在下雨」，不能搭配 in winter 這種一般情況；rain 是名詞或原形動詞，rains 是動詞第三人稱單數，都不能直接放在 is 後面。"
+  ],
+  "point": {
+   "name": "天氣形容詞 vs. 現在進行式",
+   "formula": "一般情況：It is + 天氣形容詞（rainy / sunny / windy / cloudy）；現在這一刻：It is + V-ing（raining / snowing）",
+   "tip": "看到 in winter、in summer、usually 這種一般情況，用形容詞 rainy；看到 now、Look! 這種「正在」的線索，才用 raining。"
+  },
+  "opts": {
+   "A": "rainy：形容詞，多雨的。It is rainy here in winter. 描述這裡冬天的一般天氣，正確。",
+   "B": "raining：現在分詞，It is raining. 表示「現在正在下雨」，和 in winter 的一般情況不合。可以用在 Look! It is raining now.",
+   "C": "rain：名詞（雨）或原形動詞（下雨），不能直接放在 is 後面當形容詞。可以說 We have a lot of rain in winter.",
+   "D": "rains：動詞第三人稱單數，前面不能再加 is。可以說 It rains a lot here in winter.（這裡冬天常下雨）。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為 It is raining 是很熟悉的說法；可以再注意 in winter 是一般情況，不是「現在正在」。",
+   "C": "如果你選 C，可能是知道 rain 和天氣有關，但還要確認空格在 is 後面，需要形容詞。",
+   "D": "如果你選 D，可能是想到 It rains a lot.，這句本身是對的；但題目已經有 is，is 和 rains 不能同時出現。"
+  },
+  "vocab": [
+   ["rainy", "adj.", "下雨的；多雨的", "It is rainy here in winter. 這裡冬天多雨"],
+   ["winter", "n.", "冬天", "in winter 在冬天"],
+   ["cold", "adj.", "冷的", "it's very cold 很冷"],
+   ["weather", "n.", "天氣", "the weather here 這裡的天氣"]
+  ],
+  "memo": "一般天氣用 It is rainy；現在正在下雨用 It is raining。",
+  "hints": [
+   "空格前面是 is，後面需要哪一種詞性？",
+   "注意 in winter：這是在說「現在這一刻」，還是「每年冬天的情況」？",
+   "選一個描述天氣狀態的形容詞。"
+  ]
+ },
+ {
+  "id": "orig-0089",
+  "source": {"paper": "線上測驗", "section": "文法選擇", "no": 4},
+  "type": "mc",
+  "stem": "Our government has everyone ___ seeds of fruits or flowers abroad back to our country.",
+  "options": {"A": "not to bring", "B": "not bring", "C": "not bringing", "D": "not brings"},
+  "answer": "B",
+  "shuffle": true,
+  "concepts": ["g-verb-pattern"],
+  "topics": ["countries", "nature"],
+  "level": 4,
+  "tr": "我們的政府要求每個人不要把國外的水果或花的種子帶回國。",
+  "full": "Our government has everyone not bring seeds of fruits or flowers abroad back to our country.",
+  "steps": [
+   "先找句子的主要動詞：Our government has everyone ___. 這裡的 has 不是「擁有」，而是「叫、要求某人做某事」。",
+   "has 後面是 everyone（受詞），再後面是空格，這是使役動詞 have 的句型：have + 人 + 原形動詞。",
+   "這題在測試使役動詞 have 的句型，以及否定時 not 放在原形動詞前面。",
+   "have everyone bring = 叫每個人帶；否定是 have everyone not bring = 叫每個人不要帶，所以答案是 not bring。",
+   "not to bring 是 ask / tell + 人 + not to V 的句型；not bringing、not brings 都不是使役動詞後面的形式。"
+  ],
+  "point": {
+   "name": "使役動詞 have + 人 + 原形動詞",
+   "formula": "have / make / let + 人 + 原形動詞；否定：have + 人 + not + 原形動詞",
+   "tip": "have 後面接「人」再接動詞時，就是使役用法，動詞用原形。對照記：ask / tell + 人 + to V。"
+  },
+  "opts": {
+   "A": "not to bring：to V 要搭配 ask、tell、want 等動詞，例如 The government asks everyone not to bring seeds.。has 是使役動詞，後面不加 to。",
+   "B": "not bring：使役動詞 have + everyone + 原形動詞，否定在原形動詞前加 not，正確。",
+   "C": "not bringing：V-ing 不放在使役動詞 have + 人 的後面。have + 人 + V-ing 偶爾表示「讓某人一直在做某事」，不符合本題「規定不要帶」的意思。",
+   "D": "not brings：brings 是第三人稱單數現在式，只能當句子的主要動詞，不能放在受詞 everyone 後面。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是把使役動詞 have 和 ask、tell 這類動詞搞混了；它們的意思很像，但 ask / tell 要接 to V，have 接原形動詞。",
+   "C": "如果你選 C，可能是想到 not + V-ing 的動名詞用法，但使役動詞 have + 人 後面要接原形動詞。",
+   "D": "如果你選 D，可能是因為 everyone 是單數，想到第三人稱單數要加 s；但這裡的 everyone 是 has 的受詞，不是主詞。"
+  },
+  "vocab": [
+   ["government", "n.", "政府", "our government 我們的政府"],
+   ["have", "v.", "叫；讓；使（某人做某事）", "has everyone not bring 要求每個人不要帶"],
+   ["seed", "n.", "種子", "seeds of fruits or flowers 水果或花的種子"],
+   ["abroad", "adv.", "在國外；到國外", "seeds abroad 國外的種子"],
+   ["bring back", "phr.", "帶回來", "bring seeds back to our country 把種子帶回國"]
+  ],
+  "memo": "have + 人 + 原形動詞；否定就在原形動詞前加 not。",
+  "hints": [
+   "這裡的 has 是「擁有」的意思嗎？",
+   "has 後面先接了人（everyone），這是哪一種動詞句型？",
+   "使役動詞後面的動詞要用什麼形式？否定的 not 放哪裡？"
+  ]
+ },
+ {
+  "id": "orig-0090",
+  "source": {"paper": "線上測驗", "section": "字彙選擇", "no": 5},
+  "type": "mc",
+  "stem": "Stephanie's young brother is only five years old, but he ___ spell many English words.",
+  "options": {"A": "is good at", "B": "is able to", "C": "is afraid of", "D": "believes in"},
+  "answer": "B",
+  "shuffle": true,
+  "concepts": ["v-collocation"],
+  "topics": ["family", "school"],
+  "level": 2,
+  "tr": "Stephanie 的弟弟才五歲，但他已經會拼很多英文單字了。",
+  "full": "Stephanie's young brother is only five years old, but he is able to spell many English words.",
+  "steps": [
+   "先看空格後面接的是 spell（原形動詞），不是 spelling。",
+   "再看句意：only five years old, but…（才五歲，但是……），後面應該是「卻已經能做到某件事」。",
+   "這題在測試片語後面要接什麼詞性：be able to + 原形動詞；be good at、be afraid of、believe in 後面接名詞或 V-ing。",
+   "be able to spell = 能夠拼字，語意和文法都正確，答案是 is able to。",
+   "is good at 雖然意思也通，但後面要接 spelling；is afraid of、believes in 意思不合，而且後面也不接原形動詞。"
+  ],
+  "point": {
+   "name": "be able to + 原形動詞 vs. be good at + V-ing",
+   "formula": "be able to + 原形動詞（能夠）；be good at / be afraid of + 名詞或 V-ing；believe in + 名詞",
+   "tip": "空格後面是原形動詞時，前面要找有 to 或助動詞（can）的選項；介系詞（at、of、in）後面要接名詞或 V-ing。"
+  },
+  "opts": {
+   "A": "is good at：擅長。意思也說得通，但 at 是介系詞，後面要接 V-ing：He is good at spelling English words.",
+   "B": "is able to：能夠，to 後面接原形動詞 spell，文法和語意都正確。",
+   "C": "is afraid of：害怕。意思不合（不會說五歲小孩卻害怕拼字），而且 of 後面要接名詞或 V-ing。",
+   "D": "believes in：相信（某事的存在或價值），例如 He believes in Santa Claus.，意思不合，後面也不接原形動詞。"
+  },
+  "err": {
+   "A": "如果你選 A，代表你有抓到「他很厲害」的句意，這點很好；只差注意 at 是介系詞，後面要接 V-ing（spelling），而題目是 spell。",
+   "C": "如果你選 C，可能是只看到 but 就想選一個負面的意思；可以再讀一次：only five years old, but… 是在說「年紀小卻很厲害」。",
+   "D": "如果你選 D，可能是對 believe in 的意思還不熟，它是「相信某事存在或有價值」，後面接名詞。"
+  },
+  "vocab": [
+   ["be able to", "phr.", "能夠", "is able to spell 能夠拼字"],
+   ["be good at", "phr.", "擅長", "後面接名詞或 V-ing：be good at spelling"],
+   ["be afraid of", "phr.", "害怕", "後面接名詞或 V-ing"],
+   ["believe in", "phr.", "相信（某事存在或有價值）", "believe in yourself 相信自己"],
+   ["spell", "v.", "拼寫；拼字", "spell many English words 拼很多英文單字"]
+  ],
+  "memo": "be able to + 原形動詞；be good at + V-ing。",
+  "hints": [
+   "看看空格後面的 spell 是什麼形式。",
+   "介系詞 at、of、in 後面通常接什麼？哪一個選項的最後是 to？",
+   "再用 only five years old, but… 確認句意。"
+  ]
+ },
+ {
+  "id": "orig-0091",
+  "source": {"paper": "線上測驗", "section": "文法選擇", "no": 6},
+  "type": "mc",
+  "stem": "A: Something bad happened to your car! B: Oh, it ___ the tree. New driver in the car!",
+  "options": {"A": "hits", "B": "hitting", "C": "hit", "D": "to hit"},
+  "answer": "C",
+  "shuffle": true,
+  "concepts": ["g-past"],
+  "topics": ["transportation"],
+  "level": 2,
+  "tr": "A：你的車發生了不好的事！B：喔，它撞到樹了。車上是新手駕駛！",
+  "full": "A: Something bad happened to your car! B: Oh, it hit the tree. New driver in the car!",
+  "steps": [
+   "先找時間線索：A 說 Something bad happened…，happened 是過去式，代表事情已經發生了。",
+   "B 在解釋發生了什麼事：車子撞到樹，這也是已經發生的事，要用過去式。",
+   "這題在測試過去簡單式，以及不規則動詞 hit 的變化：hit - hit - hit（三態同形）。",
+   "主詞 it（車子）後面要接過去式動詞，hit 的過去式還是 hit，所以答案是 hit。",
+   "hits 是現在式第三人稱單數，表示習慣或一般事實；hitting 和 to hit 都不能單獨當句子的主要動詞。"
+  ],
+  "point": {
+   "name": "過去簡單式：三態同形的不規則動詞",
+   "formula": "hit - hit - hit；cut - cut - cut；put - put - put；let - let - let",
+   "tip": "看到 happened、yesterday、last…、ago 等過去線索，動詞改過去式。hit、cut、put 的過去式跟原形一樣，不要多加 -ed。"
+  },
+  "opts": {
+   "A": "hits：現在式第三人稱單數，表示經常發生的事，例如 He hits the ball very hard every game.。車子撞樹是剛發生的事，要用過去式。",
+   "B": "hitting：現在分詞，前面需要 be 動詞（is hitting）才能當動詞，而且「正在撞」也不符合事情已經發生的情境。",
+   "C": "hit：hit 的過去式（三態同形），描述已經發生的車禍，正確。",
+   "D": "to hit：不定詞不能單獨當句子的主要動詞，通常放在 want to hit 這類句型裡。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是看到主詞 it 就想到第三人稱單數要加 s，這個習慣很好；但要先確認時態：happened 告訴我們事情已經發生了。",
+   "B": "如果你選 B，可能是想表達「正在撞」；但 V-ing 前面需要 be 動詞，而且車子已經撞到了。",
+   "D": "如果你選 D，可能是把句子當成「為了撞樹」；這裡需要的是句子的主要動詞，不是不定詞。"
+  },
+  "vocab": [
+   ["happen", "v.", "發生", "Something bad happened to your car. 你的車出事了"],
+   ["hit", "v.", "撞；打", "hit the tree 撞到樹（過去式也是 hit）"],
+   ["tree", "n.", "樹", "the tree 那棵樹"],
+   ["driver", "n.", "駕駛；司機", "new driver 新手駕駛"]
+  ],
+  "memo": "hit 的過去式還是 hit；先找 happened 這類過去線索。",
+  "hints": [
+   "A 說話時用了哪個動詞？它是什麼時態？",
+   "車子撞到樹，是已經發生的事還是正在發生的事？",
+   "這個動詞的三態都長得一樣。"
+  ]
+ },
+ {
+  "id": "orig-0092",
+  "source": {"paper": "線上測驗", "section": "文法選擇", "no": 7},
+  "type": "mc",
+  "stem": "A: Do you see ___ in the glass? B: Yes, there ___ still some juice.",
+  "options": {"A": "something; have", "B": "nothing; has", "C": "a thing; are", "D": "anything; is"},
+  "answer": "D",
+  "shuffle": true,
+  "concepts": ["g-sv-agree", "g-be-do"],
+  "topics": ["food", "daily-life"],
+  "level": 3,
+  "tr": "A：你有看到杯子裡有任何東西嗎？B：有，裡面還有一些果汁。",
+  "full": "A: Do you see anything in the glass? B: Yes, there is still some juice.",
+  "steps": [
+   "先看第二格：there ___ still some juice. 「有……」要用 There is / There are，不能用 have 或 has。",
+   "juice（果汁）是不可數名詞，some juice 視為單數，所以用 There is。四個選項中只有 D 的第二格是 is。",
+   "再檢查第一格：問句中問「有沒有任何東西」，通常用 anything：Do you see anything…?",
+   "這題同時測試 There is / There are 的主詞動詞一致，以及 anything 用在問句。",
+   "A、B 的 have / has 不能和 there 一起表示「有」；C 的 are 不能配不可數的 juice；B 的 nothing 也和回答 Yes 互相矛盾。"
+  ],
+  "point": {
+   "name": "There is + 不可數名詞；問句用 anything",
+   "formula": "There is + 單數名詞 / 不可數名詞；There are + 複數名詞；問句、否定句常用 anything",
+   "tip": "表示「某處有某物」用 there is / are，不用 have。juice、water、milk、bread 都是不可數名詞，搭配 is。"
+  },
+  "opts": {
+   "A": "something; have：There have 不能表示「有」，要用 there is / are。something 用在問句時，通常是預期對方回答「有」，例如 Would you like something to drink?",
+   "B": "nothing; has：Do you see nothing…? 和回答 Yes 互相矛盾，而且 There has 也不能表示「有」。",
+   "C": "a thing; are：a thing 很少這樣用在問句；第二格 juice 是不可數名詞，要用 is，不能用 are。",
+   "D": "anything; is：問句用 anything 問「有沒有任何東西」，juice 不可數，用 There is，正確。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是把「有」直接翻成 have；英文表示「某個地方有某樣東西」要用 there is / there are。",
+   "B": "如果你選 B，可能是只看到第二格要用單數；也要檢查第一格 nothing 和 Yes 有沒有矛盾，還有 there 後面不能接 has。",
+   "C": "如果你選 C，可能是覺得 some juice 有 some 所以是複數；juice 是不可數名詞，some juice 仍然搭配 is。"
+  },
+  "vocab": [
+   ["anything", "pron.", "任何東西", "Do you see anything…? 你有看到任何東西嗎？"],
+   ["glass", "n.", "玻璃杯；玻璃", "in the glass 在杯子裡"],
+   ["still", "adv.", "仍然；還", "there is still some juice 還有一些果汁"],
+   ["juice", "n.", "果汁", "不可數名詞，some juice 搭配 is"]
+  ],
+  "memo": "某處有東西用 there is / are；不可數的 juice 用 is。",
+  "hints": [
+   "先處理第二格：英文說「某處有某物」用什麼句型？",
+   "juice 可以一個一個數嗎？",
+   "第一格是問句，問「有沒有任何東西」常用哪個字？"
+  ]
+ },
+ {
+  "id": "orig-0093",
+  "source": {"paper": "第八回", "section": "選出符合句意的單字", "no": 12},
+  "type": "mc",
+  "stem": "___ is the first day of the week.",
+  "options": {"A": "Monday", "B": "Sunday", "C": "Tuesday", "D": "Friday"},
+  "answer": "B",
+  "shuffle": true,
+  "concepts": ["v-numbers-time"],
+  "topics": ["time"],
+  "level": 1,
+  "tr": "星期日是一週的第一天。",
+  "full": "Sunday is the first day of the week.",
+  "steps": [
+   "這題問一週的第一天，要想英文月曆上一週是怎麼排的。",
+   "英文課本和美式月曆的一週從 Sunday 開始：Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday。",
+   "這題在測試星期的英文名稱和順序。",
+   "照這個順序，第一天是 Sunday，這也是本題老師批改的答案。",
+   "Monday 是第二天（在臺灣的上學、上班日或部分月曆中，一週會從星期一開始排，所以容易混淆）；Tuesday 是第三天，Friday 是第六天。"
+  ],
+  "point": {
+   "name": "星期的英文與順序",
+   "formula": "Sunday → Monday → Tuesday → Wednesday → Thursday → Friday → Saturday",
+   "tip": "英文課本的週曆從 Sunday 開始、到 Saturday 結束，週末 weekend 就是頭尾的 Saturday 和 Sunday。"
+  },
+  "opts": {
+   "A": "Monday：星期一。英文課本的週曆中，Monday 是第二天。有些月曆和上班、上課的週表會從星期一開始排，但本題依照課本，答案不是 Monday。",
+   "B": "Sunday：星期日，英文課本和美式月曆中一週的第一天，正確。",
+   "C": "Tuesday：星期二，一週的第三天。",
+   "D": "Friday：星期五，一週的第六天，也就是週末前的最後一天。"
+  },
+  "err": {
+   "A": "如果你選 A，很可能是因為我們上學和上班是從星期一開始，有些月曆也從星期一排起，這是很合理的想法；英文課本的週曆則是從 Sunday 開始，考試時以課本為準。",
+   "C": "如果你選 C，可能是 Tuesday 和 Thursday 的順序還不熟，可以把七天依序唸幾遍。",
+   "D": "如果你選 D，可能是把星期的名稱和順序搞混了，Friday 是週末前一天。"
+  },
+  "vocab": [
+   ["Sunday", "n.", "星期日", "英文課本的週曆中一週的第一天"],
+   ["first", "adj.", "第一的", "the first day 第一天"],
+   ["week", "n.", "週；星期", "the first day of the week 一週的第一天"],
+   ["Monday", "n.", "星期一", "一週的第二天"]
+  ],
+  "memo": "英文課本的一週：Sunday 開始，Saturday 結束。",
+  "hints": [
+   "想想英文月曆上，最左邊那一欄是星期幾。",
+   "週末 weekend 包含兩天，它們在一週的頭和尾。",
+   "照課本的順序從第一天唸到第七天。"
+  ]
+ },
+ {
+  "id": "orig-0094",
+  "source": {"paper": "第四回", "section": "閱讀測驗", "no": 42},
+  "ctx": "ctx-peter",
+  "type": "mc",
+  "stem": "Which is NOT true?",
+  "options": {"A": "It's late at night.", "B": "Peter's dog is looking for a place to sleep in his room.", "C": "Peter is playing games.", "D": "Peter and his family are sleeping."},
+  "answer": "D",
+  "shuffle": true,
+  "concepts": ["r-detail"],
+  "topics": ["animals", "family"],
+  "level": 3,
+  "tr": "下列哪一項敘述不正確？",
+  "full": "\"Peter and his family are sleeping\" is NOT true. Peter isn't sleeping.",
+  "steps": [
+   "看到 NOT true，要找「和文章不符」的選項，可以把每個選項拿回文章逐一核對。",
+   "A：文章第一句 It's eleven at night.，晚上十一點，正確。C：He is playing games on the cellphone，正確。",
+   "D：文章說 Peter's family is sleeping，但緊接著說 Peter… isn't sleeping，Peter 沒有在睡覺，所以 D 和文章直接相反。",
+   "B：文章最後說 Lucky 來 Peter 房間是 for a hotdog（要熱狗），文章沒說牠來找地方睡覺，所以 B 其實也不是文章的內容。",
+   "這題老師批改的答案是 D。兩個選項看起來都不對時，選「和文章某一句直接相反」的那一個：D 直接違反 Peter isn't sleeping。"
+  ],
+  "point": {
+   "name": "閱讀細節題：NOT true 逐一核對",
+   "formula": "NOT true → 每個選項回文章找證據：符合 ✓、直接相反 ✗、沒提到 ?",
+   "tip": "把選項分成三種：文章有寫（✓）、和文章相反（✗）、文章沒提到（?）。NOT true 題優先選「✗ 直接相反」的選項。"
+  },
+  "opts": {
+   "A": "It's late at night.：文章開頭 It's eleven at night.，晚上十一點確實是深夜，符合文章。",
+   "B": "Peter's dog is looking for a place to sleep in his room.：文章說 Lucky 是為了熱狗（for a hotdog）來的，沒有說牠要找地方睡覺。這個選項也不是文章內容，但它屬於「文章沒提到」，不像 D 和文章直接相反。",
+   "C": "Peter is playing games.：文章說他正躲在棉被裡用手機玩遊戲，符合文章。",
+   "D": "Peter and his family are sleeping.：文章明確說 Peter isn't sleeping，和文章直接相反，是老師批改的答案。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是沒有注意到 eleven at night 就是深夜，可以把時間詞和 late at night 連起來。",
+   "B": "如果你選 B，代表你發現 Lucky 不是來睡覺的，這個觀察是對的。不過 D 和文章「直接相反」（Peter isn't sleeping），比 B 更明確，這題老師的答案是 D。",
+   "C": "如果你選 C，可能是漏看了 He is playing games on the cellphone 這一句，NOT true 題要每個選項都回文章確認。"
+  },
+  "vocab": [
+   ["blanket", "n.", "毯子；棉被", "under his big blanket 在他的大棉被下"],
+   ["scary", "adj.", "可怕的；嚇人的", "It's scary for Peter. 這讓 Peter 很害怕"],
+   ["awake", "adj.", "醒著的", "still awake 還醒著"],
+   ["be in trouble", "phr.", "惹上麻煩", "he will be in big trouble 他就慘了"],
+   ["jump on", "phr.", "撲到……身上；跳到……上", "it jumps on him 牠撲到他身上"]
+  ],
+  "memo": "NOT true 題：每個選項回文章核對，優先選和文章直接相反的那一個。",
+  "hints": [
+   "NOT true 要找和文章不符的選項，請每一個都回文章核對。",
+   "注意文章第二、三句：Peter 的家人在做什麼？Peter 自己呢？",
+   "如果有兩個選項看起來都不對，哪一個和文章某一句「完全相反」？"
+  ]
+ },
+ {
+  "id": "orig-0095",
+  "source": {"paper": "第四回", "section": "閱讀測驗", "no": 46},
+  "ctx": "ctx-sandy-pets",
+  "type": "mc",
+  "stem": "Which is CORRECT?",
+  "options": {"A": "A also has brown hair.", "B": "A's eye is brown.", "C": "B's favorite place is home.", "D": "C hurt its eye a year ago."},
+  "answer": "B",
+  "shuffle": true,
+  "concepts": ["r-visual", "r-detail"],
+  "topics": ["animals", "family"],
+  "level": 4,
+  "tr": "下列哪一項敘述正確？",
+  "full": "A's eye is brown. (A is Tony, and Tony has brown eyes.)",
+  "steps": [
+   "先用表格配對 A、B、C：B 和 C 共有「小隻、藍眼睛」，所以 B、C 是 Nana 和 Lily；C 有「長毛」，所以 C 是 Lily，B 是 Nana。",
+   "A 和 B 共有「短毛、黑白毛、喜歡出門」，B 是 Nana，所以 A 是 Tony。",
+   "這題在測試閱讀圖表：先把代號換成名字，再回文章核對每個選項。",
+   "Tony 有 brown eyes，表格中 A 只有「eye color：____」這一格，答案就是棕色，所以 B「A 的眼睛是棕色」正確。",
+   "A 選項的 also 表示「也」有棕毛，但 Nana 和 Lily 都沒有棕色的毛，只有 Tony 有，所以 also 不成立；C：B（Nana）喜歡去公園，愛待在家的是 Lily；D：C（Lily）沒有受傷，傷了眼睛的是 B（Nana）。"
+  ],
+  "point": {
+   "name": "圖表題：先把代號換成名字",
+   "formula": "找「只有一個人符合」的特徵 → 確定代號 → 回文章核對選項",
+   "tip": "表格裡越特別的特徵（長毛、一隻眼睛受傷）越容易先確定身分。把 A、B、C 寫上名字後再看選項，就不容易搞混。"
+  },
+  "opts": {
+   "A": "A also has brown hair.：A 是 Tony，他確實有棕色的毛，但 also（也）表示別的寵物也有棕毛；Nana 是黑白毛、Lily 是灰白毛，所以 also 不成立。",
+   "B": "A's eye is brown.：A 是 Tony，文章說 He has brown eyes.，正確。",
+   "C": "B's favorite place is home.：B 是 Nana，文章說 Tony and Nana like it（喜歡去公園散步），只想待在家的是 Lily（C）。",
+   "D": "C hurt its eye a year ago.：C 是 Lily；一年前傷了眼睛的是 Nana（B），表格中 B 也有「see things with one eye」。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是記得 Tony 有棕色的毛，這部分是對的；再注意 also（也）這個字：它表示「別人也有」，而其他兩隻都沒有棕毛。",
+   "C": "如果你選 C，可能是把 B 和 C 對調了；愛待在家的 Lily 是 C，B 是喜歡去公園的 Nana。",
+   "D": "如果你選 D，可能是 B、C 的身分還沒確定；表格中「see things with one eye」在 B 那一欄，受傷的是 B（Nana）。"
+  },
+  "vocab": [
+   ["gray", "adj.", "灰色的", "gray and white long hair 灰白色的長毛"],
+   ["hurt", "v.", "使受傷；弄傷（過去式也是 hurt）", "Nana hurt one of her eyes 傷了一隻眼睛"],
+   ["kind", "adj.", "親切的；溫柔的", "kind to his little sisters 對妹妹們很溫柔"],
+   ["also", "adv.", "也", "A also has brown hair 表示「A 也有棕毛」"],
+   ["the day after tomorrow", "phr.", "後天", "have other pets the day after tomorrow 後天會再養其他寵物"]
+  ],
+  "memo": "圖表題先把代號換成名字；also 要確認「別人也有」。",
+  "hints": [
+   "先找表格中只屬於一隻寵物的特徵，確定 A、B、C 是誰。",
+   "B 和 C 都小隻、藍眼睛，C 又有長毛，那 A 是誰？",
+   "A 那一欄只有一個特徵空著沒寫，文章裡怎麼描述他的眼睛？"
+  ]
+ },
+ {
+  "id": "orig-0096",
+  "source": {"paper": "第三回", "section": "閱讀測驗", "no": 37},
+  "ctx": "ctx-bus",
+  "type": "mc",
+  "stem": "According to the timetable above, which of the following descriptions is right?",
+  "options": {
+   "A": "Zoe can take Bus No. 1 to Jackson High School on Christmas Eve.",
+   "B": "Ms. Wang can take Bus No. 306 to the City Zoo in the morning.",
+   "C": "Nina can take the 16:30 bus to the New Year Party, and she can get there at 18:00.",
+   "D": "Henry and his friends can go to the concert at City Zoo on December 6."
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": ["r-visual"],
+  "topics": ["transportation", "holidays"],
+  "level": 4,
+  "tr": "根據上面的時刻表，下列哪一項敘述正確？",
+  "full": "Nina can take the 16:30 bus to the New Year Party, and she can get there at 18:00.",
+  "steps": [
+   "這題要把每個選項拿回時刻表和下方的說明（※）核對：日期、車號、站名、時間都要對。",
+   "A：Christmas Eve 是 12 月 24 日，說明寫那天全天沒有公車；而且 No. 1 在 Jackson High School 是 X，不停靠。",
+   "B：No. 306 到 City Zoo 是 13:45，是下午，不是 in the morning。",
+   "D：說明寫演唱會在 12 月 5 日，那天動物園因為演唱會休園，不是 12 月 6 日。",
+   "C：12 月 31 日有一班 16:30 從總站出發、開往跨年派對（在 City Park）的特別車，Nina 可以搭。表格沒有寫抵達時間，但其他三個選項都和時刻表矛盾，老師批改的答案是 C。"
+  ],
+  "point": {
+   "name": "圖表題：時刻表與附註一起看",
+   "formula": "核對四件事：日期（附註）、車號、站名（X = 不停靠）、時間（上午／下午）",
+   "tip": "時刻表題的陷阱常藏在表格下方的 ※ 附註，和節日的英文說法（Christmas Eve = 12/24、New Year's Eve = 12/31）。"
+  },
+  "opts": {
+   "A": "Zoe 可以在平安夜搭 1 號公車到 Jackson 高中：12/24 全天停駛，而且 1 號公車不停 Jackson High School（X），錯誤。",
+   "B": "王老師可以在早上搭 306 號公車到動物園：306 號到 City Zoo 是 13:45，是下午，錯誤。",
+   "C": "Nina 可以搭 16:30 的公車去跨年派對，18:00 到達：12/31 有 16:30 從總站出發的特別車，派對在 City Park。表格沒寫到達時間，但其他選項都和表格矛盾，這是老師批改的答案。",
+   "D": "Henry 和朋友可以在 12 月 6 日去動物園的演唱會：演唱會在 12 月 5 日，日期不對，錯誤。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是只看了表格，沒有看下方的附註；Christmas Eve（平安夜）就是 12 月 24 日，那天沒有公車。",
+   "B": "如果你選 B，可能是看到 306 號確實會到 City Zoo，這部分是對的；再確認時間 13:45 是下午，不是 in the morning。",
+   "D": "如果你選 D，可能是記得動物園有演唱會，但日期要再核對一次：附註寫的是 December 5。"
+  },
+  "vocab": [
+   ["timetable", "n.", "時刻表", "the timetable above 上面的時刻表"],
+   ["Christmas Eve", "n.", "平安夜（12 月 24 日）", "on Christmas Eve 在平安夜"],
+   ["concert", "n.", "演唱會；音樂會", "the concert at City Zoo 在動物園的演唱會"],
+   ["special", "adj.", "特別的", "a special bus 一班特別車"],
+   ["description", "n.", "描述；說明", "which description is right 哪一個描述正確"]
+  ],
+  "memo": "時刻表題：表格、附註、節日日期三樣一起核對。",
+  "hints": [
+   "每個選項都有日期或時間，把它們拿回表格和附註核對。",
+   "Christmas Eve 是幾月幾日？那天附註怎麼說？",
+   "有三個選項能找到和表格「直接矛盾」的地方，剩下的那一個就是答案。"
+  ]
+ },
+ {
+  "id": "orig-0097",
+  "source": {"paper": "綜合練習卷", "section": "文法選擇", "no": 18},
+  "ctx": "ctx-kelly",
+  "type": "mc",
+  "stem": "Jessica doesn't understand what \"hard\" means in the reading. She looks it up in the dictionary and finds more than one meaning. What does \"hard\" mean here?",
+  "options": {"A": "To be likely to hurt someone.", "B": "Difficult to break.", "C": "To treat somebody not in a very kind way.", "D": "To make sure something is true."},
+  "answer": "C",
+  "shuffle": true,
+  "concepts": ["r-word-meaning"],
+  "topics": ["family", "school"],
+  "level": 3,
+  "tr": "Jessica 看不懂短文裡的 hard 是什麼意思。她查了字典，發現 hard 有好幾個意思。hard 在這裡是什麼意思？",
+  "full": "Here, \"hard\" means to treat somebody not in a very kind way.",
+  "steps": [
+   "這是一字多義的題目，要依照句子判斷 hard 在這裡的意思，不能只想到最常見的「困難的」。",
+   "找 hard 所在的句子：Kelly's mother is hard on her.，注意 be hard on + 人 這個搭配。",
+   "再看後面兩句的線索：她不能說錯話或做錯事，就連週末和假日都只能讀書，代表媽媽對她非常嚴格。",
+   "be hard on someone = 對某人很嚴厲、不太溫和，符合 C「以不太溫和的方式對待某人」。",
+   "A 是「可能傷害人」，B 是「很難弄破的、堅硬的」，D 是「確認某件事是真的」，都不符合後面描述的嚴格管教。"
+  ],
+  "point": {
+   "name": "文中字義推測：一字多義",
+   "formula": "找出單字所在的句子 → 看搭配（be hard on + 人）→ 用前後句的例子確認意思",
+   "tip": "字典裡一個字常常有好幾個意思，作者通常會在後面舉例子說明。把例子讀懂，就知道是哪一個意思。"
+  },
+  "opts": {
+   "A": "To be likely to hurt someone.（可能傷害某人）：文章沒有提到受傷或危險，媽媽是管得很嚴，不是會傷人。",
+   "B": "Difficult to break.（難以打破的、堅硬的）：這是 hard 形容物品的意思，例如 The rock is hard.，不能用來形容人對人的態度。",
+   "C": "To treat somebody not in a very kind way.（以不太溫和的方式對待某人）：be hard on someone 就是對某人很嚴厲，符合後面「不能做錯事、假日也只能讀書」的描述，正確。",
+   "D": "To make sure something is true.（確認某事是真的）：這比較像 check 的意思，不是 hard 的意思。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是感覺到媽媽很兇，就聯想到「傷害」；可以再看例子：她只是管得很嚴，文章沒有提到受傷。",
+   "B": "如果你選 B，可能是想到 hard 形容東西「硬的」；這裡 hard 後面接 on her，是在說人對人的態度。",
+   "D": "如果你選 D，可能是對這個英文解釋的意思還不確定；To make sure something is true 是「確認是真的」，和文章的嚴格管教無關。"
+  },
+  "vocab": [
+   ["be hard on", "phr.", "對……很嚴厲", "Kelly's mother is hard on her. Kelly 的媽媽對她很嚴格"],
+   ["look up", "phr.", "（在字典裡）查", "looks it up in the dictionary 在字典裡查這個字"],
+   ["meaning", "n.", "意思；意義", "more than one meaning 不只一個意思"],
+   ["treat", "v.", "對待", "treat somebody not in a very kind way 不太溫和地對待某人"],
+   ["holiday", "n.", "假日；假期", "even on weekends or holidays 就連週末或假日"]
+  ],
+  "memo": "be hard on + 人 = 對某人很嚴厲；一字多義看後面的例子。",
+  "hints": [
+   "hard 有很多意思，先找出它在短文中的那一句。",
+   "注意 hard 後面接了 on her，再看後面兩句舉了什麼例子。",
+   "選一個描述「人怎麼對待人」的解釋。"
+  ]
+ }
+]

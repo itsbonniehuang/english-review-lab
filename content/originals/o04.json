@@ -1,0 +1,1508 @@
+[
+ {
+  "id": "orig-0067",
+  "source": {
+   "paper": "第一回",
+   "section": "文法",
+   "no": 17
+  },
+  "type": "mc",
+  "stem": "Jenny likes to watch Korean dramas, but her sisters ___.",
+  "options": {
+   "A": "do",
+   "B": "does",
+   "C": "don't",
+   "D": "doesn't"
+  },
+  "answer": "C",
+  "shuffle": false,
+  "concepts": [
+   "g-be-do",
+   "g-sv-agree"
+  ],
+  "topics": [
+   "family",
+   "entertainment"
+  ],
+  "level": 3,
+  "tr": "Jenny 喜歡看韓劇，但是她的姊妹們不喜歡。",
+  "full": "Jenny likes to watch Korean dramas, but her sisters don't.",
+  "steps": [
+   "先觀察句子中的連接詞 but，它表示前後兩個子句具有轉折或對比的關係。",
+   "找出兩個重要線索：前半句的 likes 表示喜歡，後半句的 her sisters 則是複數主詞。",
+   "這題同時測驗現在簡單式的助動詞、主詞動詞一致，以及使用助動詞代替前面已經出現的動詞片語。",
+   "前半句表示 Jenny 喜歡看韓劇，後半句應表達相反的情況，因此需要使用否定助動詞；her sisters 相當於 they，是複數主詞，所以使用 don't，省略後面重複的 like to watch Korean dramas。",
+   "do 和 does 都是肯定形式，無法呈現本題預期的對比；doesn't 雖然是否定形式，但只能搭配第三人稱單數主詞，不適用於 her sisters。"
+  ],
+  "point": {
+   "name": "現在簡單式：助動詞代替與主詞動詞一致",
+   "formula": "I / You / We / They + do / don't；He / She / It + does / doesn't",
+   "tip": "當前後句出現相同的動詞片語時，可以使用 do、does、don't 或 doesn't 代替重複的內容；例如 Amy likes dogs, but I don't.，其中 don't 代表 don't like dogs。"
+  },
+  "opts": {
+   "A": "do：肯定助動詞，可以搭配複數主詞 her sisters，但表示她們也喜歡看韓劇，不符合 but 所呈現的對比。",
+   "B": "does：第三人稱單數的肯定助動詞，不但無法表達相反的情況，也不適用於複數主詞 her sisters。",
+   "C": "don't：do not 的縮寫，適用於複數主詞，可以代替 don't like to watch Korean dramas，正確表達她們不喜歡看韓劇。",
+   "D": "doesn't：does not 的縮寫，雖然能表達否定，但應搭配第三人稱單數主詞，而不是複數的 her sisters。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你已經正確判斷 her sisters 是複數主詞，只要再注意 but 表示的轉折關係，就能判斷應該使用肯定還是否定形式。",
+   "B": "如果你選 B，可能是因為你受到前半句 Jenny likes 的影響，但後半句有自己的主詞，記得分別判斷兩個子句的主詞與動詞。",
+   "D": "如果你選 D，可能是因為你已經掌握了 but 所表示的相反情況，只要再確認 sisters 字尾的 s 代表複數，就能選出適合的否定助動詞。"
+  },
+  "vocab": [
+   [
+    "Korean drama",
+    "n.",
+    "韓劇",
+    "watch Korean dramas 表示觀看韓國電視劇。"
+   ],
+   [
+    "but",
+    "conj.",
+    "但是；然而",
+    "用來連接兩個具有轉折或對比關係的子句。"
+   ],
+   [
+    "sister",
+    "n.",
+    "姊姊；妹妹",
+    "her sisters 表示她的姊妹們，是複數主詞。"
+   ],
+   [
+    "like to",
+    "phr.",
+    "喜歡做……",
+    "like to watch Korean dramas 表示喜歡看韓劇，like 後面可以接 to + 原形動詞。"
+   ]
+  ],
+  "memo": "看到 but 先判斷前後的對比，再根據主詞的單複數選擇適合的助動詞。",
+  "hints": [
+   "圈出句子中的 but 和 her sisters。",
+   "前半句表示喜歡，想想後半句應該表達肯定還是否定的情況。",
+   "將 her sisters 換成適合的人稱代名詞，再判斷應該使用哪一類否定助動詞。"
+  ]
+ },
+ {
+  "id": "orig-0068",
+  "source": {
+   "paper": "第一回",
+   "section": "文法",
+   "no": 19
+  },
+  "type": "mc",
+  "stem": "___ Mike got up late this morning, he missed the school bus.",
+  "options": {
+   "A": "If",
+   "B": "When",
+   "C": "Because",
+   "D": "Although"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "g-conjunction"
+  ],
+  "topics": [
+   "school",
+   "daily-life"
+  ],
+  "level": 2,
+  "tr": "因為 Mike 今天早上太晚起床，所以他錯過了校車。",
+  "full": "Because Mike got up late this morning, he missed the school bus.",
+  "steps": [
+   "先觀察逗號前後的兩個子句，前半句描述 Mike 今天早上晚起床，後半句描述他錯過了校車。",
+   "找出關鍵片語 got up late 和 missed the school bus，思考這兩件事情之間的關係。",
+   "這題在測驗從屬連接詞的用法，需要區分條件、時間、原因和讓步等不同的語意關係。",
+   "晚起床是 Mike 錯過校車的原因，而錯過校車是結果，因此使用 Because 引導表示原因的子句。",
+   "If 表示假設條件；When 表示時間，雖然文法上可能成立，但不如 Because 明確表達因果關係；Although 表示讓步或轉折，與本題的因果邏輯不符。"
+  ],
+  "point": {
+   "name": "從屬連接詞：Because 引導原因子句",
+   "formula": "Because + 主詞 + 動詞（原因）, 主詞 + 動詞（結果）；主詞 + 動詞（結果）+ because + 主詞 + 動詞（原因）",
+   "tip": "中文常說因為……所以……，但英文在一般句型中不要同時使用 Because 和 so 連接同一組原因與結果；可以使用 Because I was tired, I went to bed early.，或 I was tired, so I went to bed early."
+  },
+  "opts": {
+   "A": "If：如果，表示假設或條件，但本題描述的是今天早上已經發生的事情，並非提出假設。",
+   "B": "When：當……的時候，主要表示時間關係，雖然可以形成文法正確的句子，但不如 Because 明確表達晚起床造成錯過校車的因果關係。",
+   "C": "Because：因為，用來引導原因子句，正確說明 Mike 是因為晚起床才錯過校車。",
+   "D": "Although：雖然，表示讓步或與預期不同的結果，但晚起床導致錯過校車是合理的因果關係，並不是轉折。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你想到如果晚起床就可能錯過校車，但題目中的兩個動作都使用過去式，描述的是已經發生的事件，而不是一般的假設。",
+   "B": "如果你選 B，可能是因為你注意到 this morning 這個時間線索，這個觀察很好，但還可以進一步思考前後兩件事是否具有更明確的因果關係。",
+   "D": "如果你選 D，可能是因為你記得 Although 可以連接兩個完整子句，但它通常用於與預期相反的情況，可以試著將雖然代入中文句意，看看是否自然。"
+  },
+  "vocab": [
+   [
+    "get up",
+    "phr.",
+    "起床",
+    "got up 是 get up 的過去式，got up late 表示太晚起床。"
+   ],
+   [
+    "miss",
+    "v.",
+    "錯過；想念",
+    "missed the school bus 表示錯過校車，這裡不是想念的意思。"
+   ],
+   [
+    "school bus",
+    "n.",
+    "校車",
+    "the school bus 指 Mike 原本應該搭乘的校車。"
+   ],
+   [
+    "although",
+    "conj.",
+    "雖然；儘管",
+    "用來引導讓步子句，例如 Although it was raining, we went out."
+   ]
+  ],
+  "memo": "先找原因與結果：because 接原因，so 接結果，although 表示轉折。",
+  "hints": [
+   "找出逗號前後分別發生了哪兩件事情。",
+   "想想 Mike 錯過校車的原因是什麼，判斷前後句的邏輯關係。",
+   "比較四個連接詞的功能，找出專門用來引導原因子句的連接詞。"
+  ]
+ },
+ {
+  "id": "orig-0069",
+  "source": {
+   "paper": "第一回",
+   "section": "對話",
+   "no": 21
+  },
+  "ctx": "ctx-sandy-tom",
+  "type": "mc",
+  "stem": "(21)",
+  "options": {
+   "A": "Who",
+   "B": "What",
+   "C": "Where",
+   "D": "How"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "g-wh-question"
+  ],
+  "topics": [
+   "entertainment",
+   "school"
+  ],
+  "level": 1,
+  "tr": "電視上的那個是什麼？",
+  "full": "What is that on TV?",
+  "steps": [
+   "先觀察空格後面的 is that on TV?，確認這是一個需要填入疑問詞的問句。",
+   "找出 Tom 接下來的回答 It's a show about a school.，意思是這是一個關於學校的節目。",
+   "這題在測驗 Wh- 疑問句，需要根據回答的資訊類型，判斷應該使用哪一個疑問詞。",
+   "Tom 回答的是一個電視節目，也就是某個事物，而不是人物、地點或方式，因此應使用 What 詢問那是什麼。",
+   "Who 用來詢問人物；Where 用來詢問地點；How 通常用來詢問方式、程度或狀態，都與 Tom 回答的資訊類型不符。"
+  ],
+  "point": {
+   "name": "Wh- 疑問句：根據回答選擇疑問詞",
+   "formula": "What + be 動詞 + 主詞？= 詢問事物；Who = 誰；Where = 哪裡；How = 如何、怎麼樣",
+   "tip": "對話填空遇到疑問詞時，先看下一句的回答通常比只看問句更容易判斷；回答是事物就找詢問事物的疑問詞，回答是人物就找詢問人物的疑問詞。"
+  },
+  "opts": {
+   "A": "Who：誰，用來詢問人物，但 Tom 回答的是一個電視節目，而不是某個人的身分。",
+   "B": "What：什麼，用來詢問事物或內容，符合 Tom 回答這是一個關於學校的節目的情境。",
+   "C": "Where：哪裡，用來詢問地點，但 Tom 沒有回答節目或人物所在的位置。",
+   "D": "How：如何；怎麼樣，通常用來詢問方式、程度或狀態，但 Tom 回答的是節目的身分與內容。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到後面的對話提到男孩和女孩，但這個空格詢問的是電視上的節目，而不是節目中的人物。",
+   "C": "如果你選 C，可能是因為你看到 on TV 這個表示媒介或位置的片語，但下一句回答的是節目內容，而不是在哪裡可以看到它。",
+   "D": "如果你選 D，可能是因為你注意到 Sandy 說 It looks fun.，因此想到詢問節目怎麼樣，但 Tom 的回答是在介紹那是什麼節目，而不是評價節目的好壞。"
+  },
+  "vocab": [
+   [
+    "show",
+    "n.",
+    "節目；表演",
+    "a show about a school 表示一個關於學校的節目。"
+   ],
+   [
+    "on TV",
+    "phr.",
+    "在電視上",
+    "that on TV 指電視上正在播放的內容。"
+   ],
+   [
+    "look",
+    "v.",
+    "看起來",
+    "It looks fun. 表示它看起來很好玩，look 在這裡是連綴動詞。"
+   ],
+   [
+    "about",
+    "prep.",
+    "關於",
+    "a show about a school 表示以學校為主題的節目。"
+   ]
+  ],
+  "memo": "疑問詞看回答：問人、問事物、問地點、問方式，要先分清楚資訊類型。",
+  "hints": [
+   "先閱讀 Tom 在空格後面的回答。",
+   "判斷 a show about a school 是人物、事物、地點，還是做事情的方式。",
+   "選擇能用來詢問這類資訊的疑問詞，並確認它可以搭配 is that 形成完整問句。"
+  ]
+ },
+ {
+  "id": "orig-0070",
+  "source": {
+   "paper": "第一回",
+   "section": "克漏字",
+   "no": 28
+  },
+  "ctx": "ctx-goodall",
+  "type": "mc",
+  "stem": "(28)",
+  "options": {
+   "A": "nurse",
+   "B": "lawyer",
+   "C": "youtuber",
+   "D": "scientist"
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "r-cloze-logic"
+  ],
+  "topics": [
+   "animals",
+   "science"
+  ],
+  "level": 2,
+  "tr": "珍古德是一位著名的科學家。",
+  "full": "Jane Goodall was a famous scientist.",
+  "steps": [
+   "先觀察空格前面的 a famous，表示空格需要填入一個描述 Jane Goodall 身分或職業的單數可數名詞。",
+   "繼續閱讀後面的文章，找出 went to Africa to study chimpanzees、watched them 和 She found that 等關鍵線索。",
+   "這題在測驗克漏字的上下文邏輯，需要透過人物的行為、工作內容和研究成果推測她的職業。",
+   "Jane Goodall 前往非洲研究黑猩猩，長期觀察牠們的行為，並且提出研究發現，這些都是科學研究活動，因此 scientist 最符合她的身分。",
+   "nurse 是護理師；lawyer 是律師；youtuber 是 YouTube 影音創作者，文章並沒有提到照護病人、法律工作或製作網路影片等相關活動。"
+  ],
+  "point": {
+   "name": "克漏字：根據人物行為推測職業",
+   "formula": "人物的行為 + 工作內容 + 研究成果 → 判斷人物身分或職業",
+   "tip": "文章第一句出現職業填空時，不一定要先認識這個人物；可以繼續閱讀後面的內容，找出與職業有關的動詞，例如 study、research、observe 和 discover 常出現在科學研究的情境中。"
+  },
+  "opts": {
+   "A": "nurse：護理師，主要從事病人照護等醫療相關工作，但文章描述的是長期研究黑猩猩的行為。",
+   "B": "lawyer：律師，主要從事法律相關工作，文章沒有提到法律案件或提供法律服務。",
+   "C": "youtuber：YouTube 影音創作者，通常透過 YouTube 製作或發布影片，但文章沒有提到這類工作。",
+   "D": "scientist：科學家，透過觀察、研究和分析了解自然現象，符合 Jane Goodall 長期研究黑猩猩的工作內容。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到 Jane Goodall 關心動物並希望保護牠們，但關心生命不一定代表從事護理工作，可以再看看她實際進行了哪些研究活動。",
+   "B": "如果你選 B，可能是因為你注意到她呼籲世界保護野生動物，但倡議動物保育不一定代表她是律師，還需要根據文章描述的主要工作判斷。",
+   "C": "如果你選 C，可能是因為你注意到 famous 和 told the world，想到具有知名度的網路創作者，但有名的人不一定是 YouTuber，可以再找找文章中描述她專業工作的線索。"
+  },
+  "vocab": [
+   [
+    "scientist",
+    "n.",
+    "科學家",
+    "指從事科學研究的人，Jane Goodall 的研究領域與黑猩猩及動物行為有關。"
+   ],
+   [
+    "study",
+    "v.",
+    "學習；研究",
+    "study chimpanzees 在本題表示研究黑猩猩，而不是在學校讀書。"
+   ],
+   [
+    "chimpanzee",
+    "n.",
+    "黑猩猩",
+    "chimpanzees 是 Jane Goodall 長期觀察與研究的動物。"
+   ],
+   [
+    "protect",
+    "v.",
+    "保護",
+    "protect all wild animals 表示保護所有野生動物。"
+   ]
+  ],
+  "memo": "不知道人物的職業也沒關係，從文章描述的工作內容和行為就能找到線索。",
+  "hints": [
+   "注意後文的 study chimpanzees 和 watched them。",
+   "想想長期觀察動物、研究牠們的行為並提出研究發現，屬於哪一類工作。",
+   "逐一比較四個職業的主要工作內容，找出與自然及動物研究最有關聯的職業。"
+  ]
+ },
+ {
+  "id": "orig-0071",
+  "source": {
+   "paper": "第一回",
+   "section": "克漏字",
+   "no": 30
+  },
+  "ctx": "ctx-goodall",
+  "type": "mc",
+  "stem": "(30)",
+  "options": {
+   "A": "very",
+   "B": "like",
+   "C": "only",
+   "D": "around"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "g-preposition"
+  ],
+  "topics": [
+   "animals",
+   "feelings"
+  ],
+  "level": 3,
+  "tr": "牠們和人類一樣有感情。",
+  "full": "They have feelings like people.",
+  "steps": [
+   "先觀察空格所在的句子 They have feelings ___ people.，並確認 They 指的是前一句提到的 chimpanzees，也就是黑猩猩。",
+   "找出空格前後的關鍵字 feelings 和 people，思考作者想表達黑猩猩與人類之間的什麼關係。",
+   "這題在測驗介系詞的用法，以及 like 作為動詞和介系詞時的不同意思。",
+   "文章指出黑猩猩很聰明，而且和人類一樣具有感情，因此需要使用表示相似關係的介系詞 like，後面接名詞 people。",
+   "very 是程度副詞，不能直接修飾名詞 people；only 表示只有或僅僅，無法在這裡建立適當的比較關係；around 表示在……周圍或大約，不符合文章想強調黑猩猩與人類相似的語意。"
+  ],
+  "point": {
+   "name": "介系詞 like：像……一樣",
+   "formula": "like + 名詞 / 代名詞 = 像……一樣；主詞 + like / likes + 名詞 = 喜歡……",
+   "tip": "like 不一定表示喜歡；當句子已經有主要動詞，而且 like 後面接名詞時，它可能是表示相似的介系詞，例如 She looks like her mother. 表示她長得像媽媽。"
+  },
+  "opts": {
+   "A": "very：非常，是程度副詞，通常修飾形容詞或副詞，例如 very smart，不能直接用來連接 feelings 和 people。",
+   "B": "like：像……一樣，在本題是介系詞，like people 表示像人類一樣，符合黑猩猩也具有感情的研究發現。",
+   "C": "only：只有；僅僅，通常用來限制某個事物或行為，放在這裡無法適當表達黑猩猩與人類具有相似特徵的意思。",
+   "D": "around：在……周圍；大約，around people 可以表示在人們身邊，但文章沒有強調黑猩猩在人類身邊時才具有感情。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到前一句有 very smart，並想使用相同的副詞，但這裡的 people 是名詞，而不是可以直接用 very 修飾的形容詞。",
+   "C": "如果你選 C，可能是因為你想強調人類與感情之間的關係，但文章的重點是黑猩猩和人類具有相似的特徵，而不是限制感情只存在於某一方。",
+   "D": "如果你選 D，可能是因為你知道 around 可以搭配表示人物的名詞，但還需要確認句子要表達的是位置關係，還是兩種生物之間的相似關係。"
+  },
+  "vocab": [
+   [
+    "feeling",
+    "n.",
+    "感情；感受",
+    "have feelings 表示具有感情或情緒感受。"
+   ],
+   [
+    "like",
+    "prep.",
+    "像……一樣",
+    "like people 表示像人類一樣，在本題不是喜歡的意思。"
+   ],
+   [
+    "smart",
+    "adj.",
+    "聰明的",
+    "chimpanzees are very smart 表示黑猩猩非常聰明。"
+   ],
+   [
+    "people",
+    "n.",
+    "人們；人類",
+    "people 在本題泛指人類，用來與黑猩猩的特徵作比較。"
+   ]
+  ],
+  "memo": "Like 當動詞是喜歡，當介系詞是像……一樣，先找句子的主要動詞再判斷。",
+  "hints": [
+   "確認 They 指的是哪一種動物，並注意 feelings 和 people。",
+   "文章想說明黑猩猩與人類具有相似的特徵，而不是描述牠們所在的位置。",
+   "句子已經有主要動詞 have，因此可以尋找一個能接名詞、表示兩者相似關係的介系詞。"
+  ]
+ },
+ {
+  "id": "orig-0072",
+  "source": {
+   "paper": "第一回",
+   "section": "閱讀",
+   "no": 35
+  },
+  "ctx": "ctx-library",
+  "type": "mc",
+  "stem": "What is book inventory?",
+  "options": {
+   "A": "Counting all the books.",
+   "B": "Closing books.",
+   "C": "Opening the library.",
+   "D": "Changing opening hours."
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "r-word-meaning"
+  ],
+  "topics": [
+   "school",
+   "library"
+  ],
+  "level": 3,
+  "tr": "Book inventory（書籍盤點）是什麼意思？",
+  "full": "Book inventory means counting all the books.",
+  "steps": [
+   "先觀察題目中的 What is book inventory?，確認這題要求我們根據公告推測 book inventory 的意思。",
+   "找出公告中的兩個關鍵線索：The Library is closed because of book inventory. 和 Return all the books to the Library before these days.",
+   "這題在測驗閱讀理解中的上下文單字推測，即使不認識 inventory，也可以透過相關的原因、行動和情境推測詞義。",
+   "圖書館因為 book inventory 而暫時閉館，並要求讀者事先歸還所有書籍，表示圖書館需要集中書籍，以便清點館藏數量並核對書籍狀態，因此 Counting all the books 最符合這個詞的意思。",
+   "Closing books 是把書本闔上；Opening the library 是開放圖書館；Changing opening hours 是更改開放時間，這些行為都無法合理解釋為什麼圖書館要求事先歸還所有書籍。"
+  ],
+  "point": {
+   "name": "閱讀理解：利用上下文推測陌生單字",
+   "formula": "陌生單字 + 前後文線索 + 原因與結果 + 生活情境 → 推測詞義",
+   "tip": "遇到不認識的單字時，不要急著猜它的中文意思，可以先問自己：這件事為什麼發生？相關的人需要做什麼？這些行動通常能幫助我們推測陌生單字的意思。"
+  },
+  "opts": {
+   "A": "Counting all the books.：清點所有書籍，符合圖書館暫時閉館並要求讀者事先歸還書籍，以便核對館藏的情境。",
+   "B": "Closing books.：把書本闔上，這個動作不需要圖書館特別閉館，也無法解釋為什麼要事先歸還所有書籍。",
+   "C": "Opening the library.：開放圖書館，與公告中因 book inventory 而暫時閉館的情況不符。",
+   "D": "Changing opening hours.：更改開放時間，雖然公告中確實有開放時間的調整，但這是盤點造成的安排之一，而不是 book inventory 本身的意思。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你注意到公告中的 closed，但 The Library is closed. 指的是圖書館閉館，而不是把書本闔上，可以再確認動作所描述的對象。",
+   "C": "如果你選 C，可能是因為你注意到表格標題 Opening Hours，但題目詢問的是造成特定日期閉館的原因，而不是圖書館開放的時間。",
+   "D": "如果你選 D，可能是因為你注意到圖書館的開放時間確實有變動，這個觀察很好，但還需要區分造成時間變動的原因，以及時間變動本身。"
+  },
+  "vocab": [
+   [
+    "inventory",
+    "n.",
+    "盤點；庫存清單",
+    "book inventory 在本題指圖書館清點書籍、核對館藏數量與狀態的工作。"
+   ],
+   [
+    "return",
+    "v.",
+    "歸還；返回",
+    "Return all the books to the Library. 表示將所有借出的書籍歸還圖書館。"
+   ],
+   [
+    "opening hours",
+    "n.",
+    "開放時間；營業時間",
+    "公告中的 Opening Hours 表示圖書館開放給讀者使用的時間。"
+   ],
+   [
+    "book drop",
+    "n.",
+    "還書箱",
+    "圖書館閉館時，讀者可以將借閱的書籍投入還書箱。"
+   ]
+  ],
+  "memo": "遇到陌生單字先找前後文，尤其注意事情發生的原因、結果，以及人們被要求採取的行動。",
+  "hints": [
+   "找出公告中包含 book inventory 的句子，看看圖書館因此做了什麼安排。",
+   "注意公告要求讀者在這些日期之前歸還所有書籍，想想為什麼需要這樣做。",
+   "比較四個選項，找出最需要集中館內所有書籍才能順利完成的工作。"
+  ]
+ },
+ {
+  "id": "orig-0073",
+  "source": {
+   "paper": "第一回",
+   "section": "閱讀",
+   "no": 39
+  },
+  "ctx": "ctx-park-map",
+  "type": "mc",
+  "stem": "Which place is on the southeast corner of Park Road and Green Street?",
+  "options": {
+   "A": "The School.",
+   "B": "The Flower Shop.",
+   "C": "The Library.",
+   "D": "The Bakery."
+  },
+  "answer": "D",
+  "shuffle": true,
+  "concepts": [
+   "r-visual"
+  ],
+  "topics": [
+   "directions",
+   "places"
+  ],
+  "level": 3,
+  "tr": "哪個地方位於 Park Road 和 Green Street 交叉路口的東南角？",
+  "full": "The Bakery is on the southeast corner of Park Road and Green Street.",
+  "steps": [
+   "先觀察題目中的 southeast corner，確認這題要找的是兩條道路交叉路口東南角的建築物。",
+   "找出地圖上的方向線索 North is up，表示地圖上方是北方，因此下方是南方、右方是東方、左方是西方。",
+   "這題在測驗地圖閱讀、英文方位詞，以及如何根據道路交叉點判斷建築物的位置。",
+   "將 Park Road 和 Green Street 的交叉路口當作中心點，south 表示南方，east 表示東方，兩者合起來的 southeast 就是右下方；根據地圖，位於這個路口右下方的建築物是 The Bakery。",
+   "The Library 位於路口左下方；The School 和 The Flower Shop 則位於更南邊的位置，雖然花店也在 Green Street 的東側，但並不是緊鄰 Park Road 交叉路口東南角的建築物。"
+  ],
+  "point": {
+   "name": "地圖閱讀：八大方位與交叉路口",
+   "formula": "north = 北（上）；south = 南（下）；east = 東（右）；west = 西（左）；southeast = south + east = 東南（右下）",
+   "tip": "看到 corner of A and B 時，要先找到兩條道路的交叉點，而不是以 You are here 的位置作為中心；另外，判斷方向前要先確認地圖上的北方指向哪裡。"
+  },
+  "opts": {
+   "A": "The School：學校，位於 Green Street 的西側，而且不是緊鄰指定交叉路口的東南角。",
+   "B": "The Flower Shop：花店，雖然位於 Green Street 的東側，但位置比麵包店更南邊，並不是指定路口的東南角。",
+   "C": "The Library：圖書館，位於 Park Road 和 Green Street 交叉路口的西南角，也就是路口左下方。",
+   "D": "The Bakery：麵包店，位於指定交叉路口的右下方，也就是東南角，符合題目要求。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你將地圖的東方與西方混淆了，可以先在地圖四周標記 N、S、E、W，再重新判斷方向。",
+   "B": "如果你選 B，可能是因為你已經正確找到了 Green Street 的東側，但還需要注意 corner 指的是緊鄰兩條道路交叉點的位置，而不是整條道路的東南區域。",
+   "C": "如果你選 C，可能是因為你已經正確找到交叉路口的南側，但可以再確認 east 和 west 分別代表地圖上的右方還是左方。"
+  },
+  "vocab": [
+   [
+    "southeast",
+    "n.",
+    "東南方",
+    "the southeast corner 表示東南角，在北方朝上的地圖中就是右下方。"
+   ],
+   [
+    "corner",
+    "n.",
+    "角落；街角",
+    "the corner of Park Road and Green Street 表示這兩條道路交叉路口的街角。"
+   ],
+   [
+    "bakery",
+    "n.",
+    "麵包店；烘焙坊",
+    "The Bakery 是地圖上販售麵包及烘焙食品的店家。"
+   ],
+   [
+    "place",
+    "n.",
+    "地方；場所",
+    "Which place...? 表示詢問哪一個地方或場所。"
+   ]
+  ],
+  "memo": "北上南下、東右西左；找街角時，要以指定的道路交叉點為中心。",
+  "hints": [
+   "圈出題目中的 southeast corner，以及兩條道路的名稱。",
+   "根據 North is up，在地圖上標記東、南、西、北四個方向。",
+   "以兩條道路的交叉點為中心，找出同時位於南側與東側，而且緊鄰路口的建築物。"
+  ]
+ },
+ {
+  "id": "orig-0074",
+  "source": {
+   "paper": "第一回",
+   "section": "閱讀",
+   "no": 40
+  },
+  "ctx": "ctx-park-map",
+  "type": "mc",
+  "stem": "The Flower Shop is ___ the School.",
+  "options": {
+   "A": "next to",
+   "B": "across from",
+   "C": "behind",
+   "D": "inside"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "g-preposition"
+  ],
+  "topics": [
+   "directions",
+   "places"
+  ],
+  "level": 2,
+  "tr": "花店位於學校的對面。",
+  "full": "The Flower Shop is across from the School.",
+  "steps": [
+   "先觀察空格前面的 The Flower Shop is，以及後面的 the School，確認這題要描述兩個地點之間的相對位置。",
+   "在地圖上找出 The Flower Shop 和 The School，並注意兩者中間是否有道路隔開。",
+   "這題在測驗表示地點與相對位置的介系詞及介系詞片語。",
+   "花店位於 Green Street 的東側，學校位於 Green Street 的西側，兩者隔著同一條道路彼此相對，因此應使用 across from，表示在……的對面。",
+   "next to 表示緊鄰在旁邊；behind 表示在後方；inside 表示在內部，這些都無法正確描述花店與學校隔著道路相對的位置。"
+  ],
+  "point": {
+   "name": "地點介系詞：across from 與 next to",
+   "formula": "A + be 動詞 + across from + B = A 在 B 的對面；A + be 動詞 + next to + B = A 緊鄰 B 的旁邊",
+   "tip": "如果兩個建築物隔著一條道路彼此相對，通常使用 across from；如果兩個建築物在道路同一側，而且彼此緊鄰，則通常使用 next to。"
+  },
+  "opts": {
+   "A": "next to：在……旁邊；緊鄰，通常表示兩個地方相鄰，但花店與學校之間隔著 Green Street。",
+   "B": "across from：在……的對面，正確描述花店與學校分別位於同一條道路兩側的位置關係。",
+   "C": "behind：在……的後面，表示某個事物位於另一個事物的後方，但地圖顯示花店與學校是隔街相對。",
+   "D": "inside：在……的裡面，表示某個事物位於另一個空間的內部，但花店並不在學校裡面。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你看到花店和學校在地圖上的同一排，但還需要注意兩者中間隔著一條道路，並不是直接緊鄰的建築物。",
+   "C": "如果你選 C，可能是因為你對地圖上的相對位置還不太熟悉，可以先找出兩個建築物的位置，再觀察它們是前後排列還是左右相對。",
+   "D": "如果你選 D，可能是因為你還不熟悉 inside 的用法，可以記住它表示位於某個空間的內部，例如 inside the classroom，而不是兩個獨立建築物之間的位置關係。"
+  },
+  "vocab": [
+   [
+    "across from",
+    "phr.",
+    "在……的對面",
+    "用來描述兩個地方彼此相對，例如 The bank is across from the park."
+   ],
+   [
+    "next to",
+    "phr.",
+    "在……旁邊；緊鄰",
+    "表示兩個人、物品或地點彼此相鄰，例如 The bakery is next to the flower shop."
+   ],
+   [
+    "behind",
+    "prep.",
+    "在……的後面",
+    "behind the school 表示在學校的後方。"
+   ],
+   [
+    "inside",
+    "prep.",
+    "在……的裡面",
+    "inside the school 表示位於學校內部。"
+   ]
+  ],
+  "memo": "隔著道路面對面用 across from，直接緊鄰在旁邊用 next to。",
+  "hints": [
+   "先在地圖上找到花店與學校的位置。",
+   "觀察兩個建築物中間是否隔著 Green Street，以及它們是如何排列的。",
+   "比較四個位置介系詞，找出能表示兩個地方隔著道路彼此相對的片語。"
+  ]
+ },
+ {
+  "id": "orig-0075",
+  "source": {
+   "paper": "第二回",
+   "section": "單字",
+   "no": 3
+  },
+  "type": "mc",
+  "stem": "Rose is in Taiwan. I ___ her a gift from Japan last week.",
+  "options": {
+   "A": "spoke",
+   "B": "hated",
+   "C": "sent",
+   "D": "gave"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "travel",
+   "gifts"
+  ],
+  "level": 3,
+  "tr": "Rose 在臺灣。我上星期從日本寄了一份禮物給她。",
+  "full": "I sent her a gift from Japan last week.",
+  "steps": [
+   "先觀察空格後面的 her a gift，確認句子需要一個可以描述將禮物交付或傳送給某人的動詞。",
+   "找出句子中的關鍵線索：Rose is in Taiwan、from Japan 和 last week，分別表示收件者的位置、禮物的來源，以及事情發生的時間。",
+   "這題在測驗單字的語境判斷、不規則動詞的過去式，以及授與動詞的雙受詞句型。",
+   "依照題目預期的情境，Rose 在臺灣，而說話者上星期從日本寄送禮物給她，因此使用表示寄送的 send；因為 last week 表示過去時間，所以要使用 send 的過去式 sent。",
+   "spoke 表示說話，hated 表示討厭，都無法搭配本題的雙受詞句型；gave 雖然可以表示送禮，而且文法上也能成立，但 sent 更能表達題目預期的跨地寄送情境。"
+  ],
+  "point": {
+   "name": "授與動詞：send 與 give 的語意差異",
+   "formula": "send + 人 + 物 = send + 物 + to + 人；give + 人 + 物 = give + 物 + to + 人；send → sent → sent；give → gave → given",
+   "tip": "send 強調寄送或傳送的過程，give 強調將某樣東西給予某人；兩者都能使用雙受詞句型，因此除了檢查文法，也要根據上下文判斷哪個動詞最符合情境。"
+  },
+  "opts": {
+   "A": "spoke：說話，是 speak 的過去式，通常使用 spoke to someone 表示與某人說話，不能用 spoke her a gift 表示送禮。",
+   "B": "hated：討厭，是 hate 的過去式，無法用 hated her a gift 表示將禮物交給或寄給某人。",
+   "C": "sent：寄送；傳送，是 send 的過去式，符合上星期從日本寄送禮物給 Rose 的預期情境。",
+   "D": "gave：給予；贈送，是 give 的過去式，文法上可以成立，也可能表示送了一份來自日本的禮物，但不如 sent 明確表達從日本寄送禮物的過程。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你記得 spoke 是過去式，但除了確認時態之外，也要確認動詞是否能與 her a gift 搭配，形成符合句意的結構。",
+   "B": "如果你選 B，可能是因為你注意到 hated 符合過去式的形式，但可以再將討厭的意思代入句子，確認是否符合送禮的情境。",
+   "D": "如果你選 D，可能是因為你知道 give someone a gift 是正確的英文句型，這個觀念沒有錯，但本題更希望你根據兩個不同地點的線索，選出能明確表達寄送過程的動詞。"
+  },
+  "vocab": [
+   [
+    "send",
+    "v.",
+    "寄送；傳送",
+    "send her a gift 表示寄一份禮物給她，send 的過去式與過去分詞都是 sent。"
+   ],
+   [
+    "give",
+    "v.",
+    "給予；贈送",
+    "give someone a gift 表示送某人一份禮物，過去式為 gave，過去分詞為 given。"
+   ],
+   [
+    "gift",
+    "n.",
+    "禮物",
+    "a gift from Japan 表示一份來自日本的禮物。"
+   ],
+   [
+    "last week",
+    "phr.",
+    "上星期",
+    "表示已經過去的時間，通常搭配過去簡單式。"
+   ]
+  ],
+  "memo": "Send 強調寄送，give 強調給予；兩者的過去式分別是 sent 和 gave。",
+  "hints": [
+   "注意 Taiwan、Japan 和 last week 這三個線索。",
+   "思考說話者可能透過什麼方式，將禮物從一個地方交付給另一個地方的人。",
+   "比較四個動詞的意思，找出最能強調跨地傳送物品的動詞，並確認它是過去式。"
+  ]
+ },
+ {
+  "id": "orig-0076",
+  "source": {
+   "paper": "第二回",
+   "section": "單字",
+   "no": 5
+  },
+  "type": "mc",
+  "stem": "It's autumn. A salmon swims out the sea and ___ the river of its birth.",
+  "options": {
+   "A": "looks for",
+   "B": "looks at",
+   "C": "looks after",
+   "D": "looks out"
+  },
+  "answer": "A",
+  "shuffle": true,
+  "concepts": [
+   "v-collocation"
+  ],
+  "topics": [
+   "animals",
+   "nature"
+  ],
+  "level": 3,
+  "tr": "秋天到了，一條鮭魚游離大海，尋找牠出生的河流。",
+  "full": "It's autumn. A salmon swims out the sea and looks for the river of its birth.",
+  "steps": [
+   "先觀察四個選項，發現它們都是由動詞 look 搭配不同單字所組成的片語，因此要比較各片語的完整意思。",
+   "找出句子中的關鍵字 autumn、salmon 和 the river of its birth，確認這個情境與鮭魚返回出生地有關。",
+   "這題在測驗 look 相關動詞片語的語意辨識，以及根據上下文選擇適當的固定搭配。",
+   "許多鮭魚會從海洋返回出生的河流繁殖，因此句子描述的是鮭魚正在尋找牠出生的河流；look for 表示尋找，而主詞 A salmon 是第三人稱單數，所以使用 looks for。",
+   "looks at 表示注視某物；looks after 表示照顧某人或某物；looks out 通常表示小心或向外看，都不符合鮭魚尋找出生河流的情境。"
+  ],
+  "point": {
+   "name": "動詞片語：look for、look at、look after、look out",
+   "formula": "look for + 人或物 = 尋找；look at + 人或物 = 看著；look after + 人或物 = 照顧；look out = 小心；look out for + 人或物 = 留意",
+   "tip": "look 搭配不同的單字，意思可能完全不同；尤其要區分 look for 和 find，前者強調尋找的過程，後者強調成功找到的結果。"
+  },
+  "opts": {
+   "A": "looks for：尋找，表示鮭魚正在尋找牠出生的河流，符合文章描述的自然行為。",
+   "B": "looks at：看著；注視，表示鮭魚正在看著河流，但沒有表達牠正在尋找出生地的意思。",
+   "C": "looks after：照顧；照料，通常用來表示照顧人、動物或管理事物，不符合鮭魚返回出生河流的情境。",
+   "D": "looks out：向外看；小心，通常不能直接接 the river 作為受詞，因此文法與語意都不符合本題。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你知道 look at 是常見的片語，但這裡的鮭魚不是單純看著河流，而是要找到牠原本出生的地方，可以再比較觀看與尋找的差異。",
+   "C": "如果你選 C，可能是因為你將 look after 和 look for 的意思混淆了，可以透過 look after a baby 和 look for a lost key 這兩個生活情境來區分。",
+   "D": "如果你選 D，可能是因為你注意到前面的 swims out，因而聯想到 looks out，但動詞片語需要根據完整句意判斷，不能只因為出現相同的單字就選擇它。"
+  },
+  "vocab": [
+   [
+    "salmon",
+    "n.",
+    "鮭魚",
+    "A salmon 表示一條鮭魚，salmon 的單數與常見複數形式相同。"
+   ],
+   [
+    "autumn",
+    "n.",
+    "秋天",
+    "It's autumn. 表示現在是秋天，美式英文也常使用 fall 表示秋天。"
+   ],
+   [
+    "look for",
+    "phr.",
+    "尋找",
+    "look for the river 表示尋找河流，強調尚在進行的尋找過程。"
+   ],
+   [
+    "birth",
+    "n.",
+    "出生；誕生",
+    "the river of its birth 表示牠出生的河流，其中 its 是所有格，表示牠的。"
+   ]
+  ],
+  "memo": "Look for 是找東西，look at 是看東西，look after 是照顧，look out 是小心。",
+  "hints": [
+   "注意 the river of its birth，想想這條河流與鮭魚有什麼關係。",
+   "鮭魚要回到出生的河流，首先需要確認並找到那個地方，而不是單純看著它。",
+   "比較四個 look 片語的意思，找出能描述試圖找到某個人、物品或地點的片語。"
+  ]
+ },
+ {
+  "id": "orig-0077",
+  "source": {
+   "paper": "第二回",
+   "section": "單字",
+   "no": 10
+  },
+  "type": "mc",
+  "stem": "Because the rain was too ___, we didn't go out.",
+  "options": {
+   "A": "big",
+   "B": "a lot",
+   "C": "heavy",
+   "D": "a lot of"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "v-collocation"
+  ],
+  "topics": [
+   "weather",
+   "daily-life"
+  ],
+  "level": 2,
+  "tr": "因為雨下得太大，所以我們沒有出門。",
+  "full": "Because the rain was too heavy, we didn't go out.",
+  "steps": [
+   "先觀察空格前面的 was too，確認這裡需要一個能描述雨勢程度的形容詞。",
+   "找出句子中的關鍵字 the rain 和 didn't go out，表示某種下雨的情況導致我們沒有出門。",
+   "這題在測驗英文的固定搭配，以及 too 後面接形容詞或副詞的用法。",
+   "英文描述雨勢很大時，通常使用 heavy rain 或 The rain is heavy.，因此在 was too 後面填入 heavy，就能表達雨勢過大而無法出門的情境。",
+   "big 雖然有大的意思，但通常不用來描述雨勢；a lot 可以修飾某些動詞或表示數量，但不能直接放在本題的 too 後面；a lot of 則需要接名詞，因此也不適合。"
+  ],
+  "point": {
+   "name": "天氣固定搭配：heavy rain 與 too + 形容詞",
+   "formula": "heavy rain = 大雨；light rain = 小雨；rain heavily = 雨下得很大；too + 形容詞 / 副詞 = 太……",
+   "tip": "中文的雨很大不能直接翻成 The rain is big.；英文通常使用 The rain is heavy. 或 It's raining heavily.，前者用形容詞 heavy 描述雨勢，後者用副詞 heavily 修飾下雨的動作。"
+  },
+  "opts": {
+   "A": "big：大的，通常描述物體的大小，例如 a big house，但不是描述雨勢大小的自然英文用法。",
+   "B": "a lot：很多；非常，可以用在 It rained a lot. 等句子中，但不能使用 The rain was too a lot. 這樣的結構。",
+   "C": "heavy：重的；大量的；猛烈的，用來形容雨勢時表示雨下得很大，符合 too + 形容詞的句型。",
+   "D": "a lot of：許多；大量的，後面必須接名詞，例如 a lot of rain，不能單獨放在本題空格中。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你直接將中文的雨很大翻譯成英文，但英文形容雨勢時有自己的固定搭配，可以特別記住描述雨勢與描述物體大小時使用的形容詞不同。",
+   "B": "如果你選 B，可能是因為你知道 a lot 可以表示很多，而且 It rained a lot. 確實是正確的句子，但本題的 was too 後面需要適合的形容詞。",
+   "D": "如果你選 D，可能是因為你知道 a lot of rain 可以表示大量的雨水，但本題的 rain 已經是主詞，空格需要的是描述雨勢的形容詞，而不是修飾名詞數量的片語。"
+  },
+  "vocab": [
+   [
+    "heavy",
+    "adj.",
+    "重的；大量的；猛烈的",
+    "heavy rain 表示大雨，heavy 在這裡描述雨勢，而不是雨水的重量。"
+   ],
+   [
+    "heavily",
+    "adv.",
+    "大量地；猛烈地",
+    "rain heavily 表示雨下得很大，heavily 是修飾動詞 rain 的副詞。"
+   ],
+   [
+    "rain",
+    "n.",
+    "雨；雨水",
+    "the rain 在本題是不可數名詞，也是 because 子句中的主詞。"
+   ],
+   [
+    "go out",
+    "phr.",
+    "外出；出門",
+    "we didn't go out 表示我們沒有出門，didn't 後面接原形動詞 go。"
+   ]
+  ],
+  "memo": "大雨不是 big rain，而是 heavy rain；雨下得很大則可以說 rain heavily。",
+  "hints": [
+   "注意空格前面的 was too，以及主詞 the rain。",
+   "這個空格需要一個形容詞，用來描述雨勢大到讓人無法出門的情況。",
+   "想想英文形容雨勢時，是否會使用一個原本也能表示重量的形容詞，而不是直接翻譯中文的大小。"
+  ]
+ },
+ {
+  "id": "orig-0078",
+  "source": {
+   "paper": "第二回",
+   "section": "單字",
+   "no": 12
+  },
+  "type": "mc",
+  "stem": "The singer is ___ around the world. Many people know his name.",
+  "options": {
+   "A": "forever",
+   "B": "something",
+   "C": "well known",
+   "D": "bright"
+  },
+  "answer": "C",
+  "shuffle": true,
+  "concepts": [
+   "v-context"
+  ],
+  "topics": [
+   "music",
+   "entertainment"
+  ],
+  "level": 2,
+  "tr": "這位歌手聞名全世界，許多人都知道他的名字。",
+  "full": "The singer is well known around the world.",
+  "steps": [
+   "先觀察空格前面的 The singer is，確認句子需要一個能描述這位歌手身分、特徵或狀態的適當詞語。",
+   "找出兩個關鍵線索：around the world 表示全世界，而 Many people know his name. 表示許多人都知道他的名字。",
+   "這題在測驗單字的語境判斷，以及 be 動詞後面接形容詞或形容詞片語的用法。",
+   "既然全世界有許多人知道這位歌手的名字，就表示他具有很高的知名度，而 well known 表示廣為人知的、知名的，因此符合完整句意。",
+   "forever 表示永遠，與知名度無關；something 表示某事或某物，不能直接表達歌手聞名全球；bright 雖然是形容詞，但通常表示明亮的或聰明的，與許多人知道他的名字這個線索不符。"
+  ],
+  "point": {
+   "name": "形容詞片語：be well known",
+   "formula": "be well known = 廣為人知；be well known for + 特色或成就 = 因……而聞名；be well known as + 身分 = 以……的身分聞名",
+   "tip": "well known 和 famous 都可以表示知名的；放在 be 動詞後面時，通常寫成 well known，例如 She is well known.；放在名詞前面修飾名詞時，通常加上連字號，寫成 a well-known singer。"
+  },
+  "opts": {
+   "A": "forever：永遠；永久地，是表示時間的副詞，無法適當描述這位歌手受到全世界許多人認識的狀態。",
+   "B": "something：某事；某物，是不定代名詞，放在這裡無法自然表達歌手的知名度。",
+   "C": "well known：廣為人知的；知名的，符合後一句許多人都知道這位歌手名字的線索。",
+   "D": "bright：明亮的；聰明的，雖然可以放在 be 動詞後面描述特徵，但文章並沒有提到歌手的智力或明亮程度。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你將 around the world 聯想到長久或廣泛的影響力，但 forever 強調的是時間長度，而後一句強調的是有多少人認識這位歌手。",
+   "B": "如果你選 B，可能是因為你還不太熟悉 something 的詞性，可以記住它通常指某件事情或某樣東西，而本題需要描述歌手廣受認識的狀態。",
+   "D": "如果你選 D，可能是因為你已經知道 be 動詞後面可以接形容詞，這個文法觀念是正確的，只要再根據 Many people know his name. 判斷應該描述歌手的哪一種特徵即可。"
+  },
+  "vocab": [
+   [
+    "well known",
+    "adj.",
+    "廣為人知的；知名的",
+    "The singer is well known. 表示這位歌手受到許多人認識，意思與 famous 相近。"
+   ],
+   [
+    "around the world",
+    "phr.",
+    "全世界；世界各地",
+    "well known around the world 表示在世界各地都廣為人知。"
+   ],
+   [
+    "singer",
+    "n.",
+    "歌手",
+    "singer 是由動詞 sing 加上字尾 -er 所形成的名詞，表示唱歌的人。"
+   ],
+   [
+    "famous",
+    "adj.",
+    "有名的；著名的",
+    "a famous singer 表示一位著名的歌手，famous 與 well known 的意思相近。"
+   ]
+  ],
+  "memo": "Well known 就是廣為人知，be well known for 表示因某個特色或成就而聞名。",
+  "hints": [
+   "注意第二句 Many people know his name.，這句話提供了最重要的線索。",
+   "想想如果全世界有許多人知道某位歌手的名字，我們通常會如何描述他的知名度。",
+   "比較四個選項，找出意思與 famous 相近，而且能放在 be 動詞後面描述人物狀態的詞語。"
+  ]
+ },
+ {
+  "id": "orig-0079",
+  "source": {
+   "paper": "第二回",
+   "section": "文法與對話",
+   "no": 21
+  },
+  "type": "mc",
+  "stem": "They ___ lunch at a food stand the next day on the way to the temple.",
+  "options": {
+   "A": "have",
+   "B": "had",
+   "C": "are having",
+   "D": "don't have"
+  },
+  "answer": "B",
+  "shuffle": false,
+  "concepts": [
+   "g-past"
+  ],
+  "topics": [
+   "travel",
+   "food"
+  ],
+  "level": 2,
+  "tr": "隔天，他們在前往寺廟的路上，在一個小吃攤吃了午餐。",
+  "full": "They had lunch at a food stand the next day on the way to the temple.",
+  "steps": [
+   "先觀察空格前面的主詞 They，以及後面的 lunch，確認這裡需要填入表示吃午餐的動詞。",
+   "找出句子中的時間線索 the next day，意思是隔天，並注意 on the way to the temple 描述的是前往寺廟途中的活動。",
+   "這題在測驗過去簡單式，以及不規則動詞 have 的過去式變化。",
+   "依照本題預期的旅遊敘事情境，句子是在描述過去某一天之後發生的事情，因此使用 have 的過去式 had，表示他們當時吃了午餐。",
+   "have 是現在簡單式；are having 是現在進行式；don't have 是現在簡單式的否定形式，都不符合本題預期的過去敘事情境。"
+  ],
+  "point": {
+   "name": "過去簡單式：不規則動詞 have",
+   "formula": "主詞 + 過去式動詞；have / has → had → had；主詞 + did not + 原形動詞",
+   "tip": "the next day 表示某個時間點的隔天，本身不一定代表過去，也可能出現在未來的情境中；本題依照預期的過去旅遊敘事選擇 had，判斷時態時仍應搭配完整上下文。"
+  },
+  "opts": {
+   "A": "have：吃；擁有，是原形動詞，可用於複數主詞的現在簡單式，但不符合本題預期的過去敘事。",
+   "B": "had：have 的過去式，had lunch 表示在過去某個時間吃了午餐，符合本題情境。",
+   "C": "are having：正在吃，是現在進行式，也可能表示已安排的未來活動，但本題預期描述的是過去發生的旅遊活動。",
+   "D": "don't have：沒有；不吃，是現在簡單式的否定形式，與本題預期描述已經吃過午餐的情境不符。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你知道 They 是複數主詞，所以可以搭配 have，但除了主詞的單複數之外，也要確認句子描述的是哪個時間發生的事情。",
+   "C": "如果你選 C，可能是因為你想到他們正在旅途中吃午餐的畫面，但本題預期是在回顧已經發生的旅遊活動，而不是描述此刻正在進行的動作。",
+   "D": "如果你選 D，可能是因為你記得複數主詞可以搭配 don't，但題目沒有提供否定的線索，而且預期使用的是過去式，可以再確認句子的時間與語意。"
+  },
+  "vocab": [
+   [
+    "have lunch",
+    "phr.",
+    "吃午餐",
+    "have lunch 的過去式是 had lunch，表示過去吃了午餐。"
+   ],
+   [
+    "food stand",
+    "n.",
+    "小吃攤；餐飲攤位",
+    "at a food stand 表示在一個小吃攤。"
+   ],
+   [
+    "the next day",
+    "phr.",
+    "隔天；第二天",
+    "表示相對於前面提到的某一天之後的一天，需要搭配上下文判斷時態。"
+   ],
+   [
+    "on the way to",
+    "phr.",
+    "在前往……的路上",
+    "on the way to the temple 表示在前往寺廟的途中。"
+   ]
+  ],
+  "memo": "判斷時態要先看時間與上下文，have 的過去式是不規則變化 had。",
+  "hints": [
+   "注意句子中的 the next day 和 on the way to the temple。",
+   "依照本題回顧旅遊經過的情境，思考吃午餐是已經發生的事情，還是現在正在進行的事情。",
+   "這題需要表示吃午餐的動詞，試著回想 have 的不規則過去式變化。"
+  ]
+ },
+ {
+  "id": "orig-0080",
+  "source": {
+   "paper": "第二回",
+   "section": "文法與對話",
+   "no": 22
+  },
+  "type": "mc",
+  "stem": "Amy: ___ your brothers busy last night?\nBrian: Yes, they had a lot of homework.",
+  "options": {
+   "A": "Were",
+   "B": "Was",
+   "C": "Does",
+   "D": "Did"
+  },
+  "answer": "A",
+  "shuffle": false,
+  "concepts": [
+   "g-be-do",
+   "g-past"
+  ],
+  "topics": [
+   "family",
+   "school"
+  ],
+  "level": 3,
+  "tr": "Amy：你的兄弟們昨天晚上很忙嗎？\nBrian：是的，他們有很多家庭作業。",
+  "full": "Amy: Were your brothers busy last night?\nBrian: Yes, they had a lot of homework.",
+  "steps": [
+   "先觀察問句中的 your brothers busy，確認 busy 是形容詞，表示忙碌的，而不是一般動詞。",
+   "找出兩個重要線索：your brothers 是複數主詞，而 last night 表示昨天晚上，是過去的時間。",
+   "這題同時測驗 be 動詞與一般動詞的區別、過去式的 be 動詞，以及主詞動詞一致。",
+   "因為 busy 是形容詞，所以需要搭配 be 動詞；your brothers 相當於 they，而且事情發生在昨天晚上，因此應使用複數主詞的過去式 be 動詞 were，並將它放在句首形成問句。",
+   "Was 是單數主詞使用的過去式 be 動詞；Does 是現在簡單式的助動詞；Did 雖然表示過去式，但後面需要搭配原形動詞，不能直接搭配形容詞 busy。"
+  ],
+  "point": {
+   "name": "過去式 be 動詞問句：Was 與 Were",
+   "formula": "Was + I / he / she / it + 形容詞？；Were + you / we / they + 形容詞？；Did + 主詞 + 原形動詞？",
+   "tip": "看到 busy、happy、tired 等形容詞時，要先想到 be 動詞；如果是詢問過去的動作，例如 Did they study last night?，才使用助動詞 Did 搭配原形動詞。"
+  },
+  "opts": {
+   "A": "Were：are 的過去式，適用於複數主詞 your brothers，並能搭配形容詞 busy 形成過去式問句。",
+   "B": "Was：am 或 is 的過去式，通常搭配 I、he、she、it 或單數名詞，不適用於複數主詞 your brothers。",
+   "C": "Does：現在簡單式的助動詞，適用於第三人稱單數主詞，而且需要搭配原形動詞，不符合本題的時態與句型。",
+   "D": "Did：過去簡單式的助動詞，雖然符合 last night 的過去時間，但 busy 是形容詞，不能直接使用 Did your brothers busy? 這樣的句型。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你已經正確判斷這題需要過去式 be 動詞，只要再注意 brothers 是複數名詞，就能選出適合的形式。",
+   "C": "如果你選 C，可能是因為你想到一般英文問句常使用 Do 或 Does，但這題的 busy 是形容詞，而且時間是昨天晚上，因此需要重新確認動詞種類與時態。",
+   "D": "如果你選 D，可能是因為你正確注意到了 last night 這個過去時間線索，但還需要區分形容詞和一般動詞，因為形容詞應搭配 be 動詞。"
+  },
+  "vocab": [
+   [
+    "busy",
+    "adj.",
+    "忙碌的",
+    "busy 是形容詞，通常使用 be busy 表示某人很忙。"
+   ],
+   [
+    "last night",
+    "phr.",
+    "昨天晚上",
+    "表示已經過去的時間，通常搭配過去式。"
+   ],
+   [
+    "homework",
+    "n.",
+    "家庭作業；功課",
+    "homework 是不可數名詞，可以使用 a lot of homework，但不能說 many homeworks。"
+   ],
+   [
+    "a lot of",
+    "phr.",
+    "許多；大量的",
+    "a lot of homework 表示很多家庭作業，a lot of 可以修飾可數名詞複數或不可數名詞。"
+   ]
+  ],
+  "memo": "形容詞搭配 be 動詞，一般動詞問句才用 do、does 或 did；過去式複數主詞使用 were。",
+  "hints": [
+   "圈出 your brothers、busy 和 last night。",
+   "判斷 busy 是形容詞還是動詞，再思考它需要搭配哪一類動詞。",
+   "將 your brothers 換成適合的人稱代名詞，並選擇符合複數主詞與過去時間的 be 動詞。"
+  ]
+ },
+ {
+  "id": "orig-0081",
+  "source": {
+   "paper": "第二回",
+   "section": "克漏字",
+   "no": 32
+  },
+  "ctx": "ctx-potluck",
+  "type": "mc",
+  "stem": "(32)",
+  "options": {
+   "A": "save",
+   "B": "saving",
+   "C": "saves",
+   "D": "saved"
+  },
+  "answer": "A",
+  "shuffle": false,
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "topics": [
+   "food",
+   "parties"
+  ],
+  "level": 2,
+  "tr": "何不讓自己省去一些麻煩，舉辦一場大家各自帶菜的聚餐呢？",
+  "full": "Why not save yourself some trouble and throw a potluck?",
+  "steps": [
+   "先觀察空格前面的 Why not，確認這是一個用來提出建議的常見英文句型。",
+   "找出空格後面的 yourself some trouble，以及後半句的 and throw a potluck，注意 throw 使用的是原形動詞。",
+   "這題在測驗 Why not 的固定句型，以及連接詞 and 連接兩個並列動詞時的平行結構。",
+   "Why not 後面應接原形動詞，因此使用 save；後面的 throw 同樣是原形動詞，兩者透過 and 連接，形成完整的建議句型。",
+   "saving 是 V-ing 形式；saves 是第三人稱單數現在式；saved 是過去式或過去分詞，都不符合 Why not 後面直接接原形動詞的規則。"
+  ],
+  "point": {
+   "name": "提出建議的句型：Why not + 原形動詞",
+   "formula": "Why not + 原形動詞？= 何不……呢？；Why don't you + 原形動詞？= 你為什麼不……呢？；How about + V-ing？= ……怎麼樣？",
+   "tip": "Why not 和 How about 都可以用來提出建議，但後面的動詞形式不同；例如 Why not go swimming? 和 How about going swimming? 都表示建議去游泳。"
+  },
+  "opts": {
+   "A": "save：節省；省去，是原形動詞，符合 Why not + 原形動詞的句型，也能與後面的 throw 形成平行結構。",
+   "B": "saving：save 的 V-ing 形式，可以用於 How about saving some money? 等句型，但不能直接接在本題的 Why not 後面。",
+   "C": "saves：save 的第三人稱單數現在式，通常搭配 he、she、it 等主詞，但本題的 Why not 後面應使用原形動詞。",
+   "D": "saved：save 的過去式或過去分詞，不能直接接在 Why not 後面形成這種提出建議的句型。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你記得 How about 後面要接 V-ing，但 Why not 和 How about 雖然都能提出建議，後面使用的動詞形式卻不同。",
+   "C": "如果你選 C，可能是因為你想到現在簡單式的第三人稱單數動詞變化，但本題不是一般的現在簡單式陳述句，而是提出建議的固定句型。",
+   "D": "如果你選 D，可能是因為你記得 save 的過去式是 saved，但這裡是在建議接下來可以做什麼，而不是描述過去已經完成的事情。"
+  },
+  "vocab": [
+   [
+    "save",
+    "v.",
+    "節省；省去；拯救",
+    "save yourself some trouble 表示讓自己省去一些麻煩。"
+   ],
+   [
+    "trouble",
+    "n.",
+    "麻煩；困難",
+    "some trouble 表示一些麻煩，trouble 在本題是不可數名詞。"
+   ],
+   [
+    "throw a party",
+    "phr.",
+    "舉辦派對",
+    "throw 在這個片語中表示舉辦，而不是將東西丟出去。"
+   ],
+   [
+    "potluck",
+    "n.",
+    "百樂餐；各自帶菜的聚餐",
+    "參加者各自準備一道料理或食物，帶到聚餐現場與其他人分享。"
+   ]
+  ],
+  "memo": "Why not 接原形動詞，How about 接 V-ing，兩者都是提出建議的常見句型。",
+  "hints": [
+   "注意空格前面的 Why not，這是一個提出建議的固定句型。",
+   "回想 Why not 和 How about 後面使用的動詞形式有什麼不同。",
+   "觀察 and 後面的 throw 使用哪一種動詞形式，再讓空格中的動詞與它保持平行。"
+  ]
+ },
+ {
+  "id": "orig-0082",
+  "source": {
+   "paper": "第二回",
+   "section": "克漏字",
+   "no": 34
+  },
+  "ctx": "ctx-potluck",
+  "type": "mc",
+  "stem": "(34)",
+  "options": {
+   "A": "Besides",
+   "B": "Therefore",
+   "C": "Actually",
+   "D": "However"
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "g-conjunction"
+  ],
+  "topics": [
+   "food",
+   "culture"
+  ],
+  "level": 3,
+  "tr": "因此，吃這些鍋子裡食物的客人，就是在試試「鍋子的運氣」。",
+  "full": "Therefore, guests who ate from these pots tried the \"luck of the pot.\"",
+  "steps": [
+   "先觀察空格位於新句子的開頭，確認這裡需要一個能連接前後文邏輯關係的轉承詞。",
+   "找出前一句的關鍵線索 people kept their leftovers in pots，以及後一句的 guests who ate from these pots tried the \"luck of the pot.\"。",
+   "這題在測驗轉承副詞的用法，需要區分補充、因果、說明與轉折等不同的語意關係。",
+   "依照文章的說明，過去人們將剩餘食物放在鍋子裡，因此客人吃這些食物時，就像是在碰運氣，看看鍋裡有什麼；前一句是背景原因，後一句是由此產生的結果，所以使用 Therefore。",
+   "Besides 表示除此之外，主要用於補充資訊；Actually 表示事實上，常用於澄清或補充實情；However 表示然而，用於轉折，都不如 Therefore 能明確表達本題的因果關係。"
+  ],
+  "point": {
+   "name": "轉承副詞：Therefore 表示因果結果",
+   "formula": "原因句. Therefore, 結果句.；原因句; therefore, 結果句.；原因子句, so + 結果子句。",
+   "tip": "Therefore 和 so 都可以表示因此，但 Therefore 是轉承副詞，不是一般的對等連接詞；連接兩個完整句子時，可以使用句號或分號，再搭配 therefore，避免只用一個逗號連接兩個完整句子。"
+  },
+  "opts": {
+   "A": "Besides：此外；除此之外，主要用來補充另一項資訊，但本題前後句具有更明確的原因與結果關係。",
+   "B": "Therefore：因此；所以，用來引出前面原因所造成的結果，符合文章對 potluck 名稱的解釋。",
+   "C": "Actually：事實上；其實，常用來補充真實情況或修正原本的認知，但本題並沒有需要澄清的誤解。",
+   "D": "However：然而；不過，用來表示轉折或對比，但客人碰運氣吃鍋裡的食物，是前面儲存剩餘食物情境的延伸，而不是相反的情況。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你注意到後一句提供了更多與 potluck 有關的資訊，但還可以進一步判斷這些資訊是單純補充，還是前面情況所造成的結果。",
+   "C": "如果你選 C，可能是因為你認為作者正在介紹 potluck 名稱背後的故事，但這兩句之間的重點是因果關係，而不是修正讀者原本的認知。",
+   "D": "如果你選 D，可能是因為你知道 However 常放在句首連接前後文，但選擇轉承詞時不能只看位置，也要確認前後句是否真的存在對比或轉折。"
+  },
+  "vocab": [
+   [
+    "therefore",
+    "adv.",
+    "因此；所以",
+    "用來引出前面原因所造成的結果，放在句首時通常後接逗號。"
+   ],
+   [
+    "leftovers",
+    "n.",
+    "剩菜；剩餘食物",
+    "keep their leftovers in pots 表示將剩餘的食物保存在鍋子裡。"
+   ],
+   [
+    "pot",
+    "n.",
+    "鍋子；壺；罐",
+    "these pots 指前一句提到用來存放剩餘食物的鍋子。"
+   ],
+   [
+    "luck",
+    "n.",
+    "運氣",
+    "the luck of the pot 在文章中指客人不知道鍋裡會有什麼食物，只能碰碰運氣。"
+   ]
+  ],
+  "memo": "轉承詞先看邏輯：補充用 besides，結果用 therefore，轉折用 however。",
+  "hints": [
+   "閱讀空格前後的完整句子，找出人們如何保存食物，以及客人如何取得食物。",
+   "思考後一句是前一句的結果、補充說明，還是與前一句相反的情況。",
+   "選擇能夠引出某個原因所造成結果的轉承副詞，並確認它可以放在句首。"
+  ]
+ },
+ {
+  "id": "orig-0083",
+  "source": {
+   "paper": "第二回",
+   "section": "克漏字",
+   "no": 35
+  },
+  "ctx": "ctx-potluck",
+  "type": "mc",
+  "stem": "(35)",
+  "options": {
+   "A": "preparing",
+   "B": "prepares",
+   "C": "to prepare",
+   "D": "prepared"
+  },
+  "answer": "A",
+  "shuffle": false,
+  "concepts": [
+   "g-verb-pattern"
+  ],
+  "topics": [
+   "food",
+   "parties"
+  ],
+  "level": 3,
+  "tr": "現在，百樂餐是一種有趣的聚會，客人們會花很多時間準備食物，並嘗試新的食物。",
+  "full": "Now, potlucks are fun parties where guests spend a lot of time preparing and trying new food.",
+  "steps": [
+   "先觀察空格前面的 guests spend a lot of time，確認這裡使用的是表示花費時間做某件事情的句型。",
+   "找出兩個重要線索：spend a lot of time，以及空格後面的 and trying new food。",
+   "這題同時測驗 spend 表示花費時間的固定句型，以及連接詞 and 所連接的平行結構。",
+   "英文表示某人花時間做某件事時，使用 spend + 時間 + V-ing，因此 prepare 必須改成 preparing；此外，後面的 trying 也是 V-ing 形式，兩個動詞應保持平行。",
+   "prepares 是第三人稱單數現在式；to prepare 是不定詞；prepared 是過去式或過去分詞，都不符合 spend time + V-ing 的固定句型，也無法與 trying 形成正確的平行結構。"
+  ],
+  "point": {
+   "name": "花費時間的句型：spend time + V-ing",
+   "formula": "人 + spend(s) / spent + 時間 + V-ing；人 + spend(s) / spent + 時間或金錢 + on + 名詞；It takes + 人 + 時間 + to + 原形動詞",
+   "tip": "spend 和 take 都能表示花費時間，但句型不同；例如 I spend two hours studying English. 和 It takes me two hours to study English. 都可以表示我花兩個小時讀英文。"
+  },
+  "opts": {
+   "A": "preparing：prepare 的 V-ing 形式，符合 spend time + V-ing 的句型，也能與後面的 trying 形成平行結構。",
+   "B": "prepares：prepare 的第三人稱單數現在式，但本題已經有主要動詞 spend，而且空格需要使用 V-ing。",
+   "C": "to prepare：prepare 的不定詞形式，適用於 It takes time to prepare food. 等句型，但不符合本題的 spend time + V-ing 結構。",
+   "D": "prepared：prepare 的過去式或過去分詞，但本題描述的是人們花時間從事的活動，不需要使用過去式或過去分詞。"
+  },
+  "err": {
+   "B": "如果你選 B，可能是因為你看到文章使用現在簡單式，因此想到動詞的現在式變化，但句子的主要動詞已經是 spend，空格需要配合 spend 的固定句型。",
+   "C": "如果你選 C，可能是因為你將 spend 和 take 的花費時間句型混淆了，可以透過比較 I spend time reading. 和 It takes time to read. 來加深印象。",
+   "D": "如果你選 D，可能是因為你想到食物需要事先準備完成，但本題是在描述客人花時間進行的活動，而不是強調食物已經被準備好。"
+  },
+  "vocab": [
+   [
+    "spend",
+    "v.",
+    "花費時間或金錢；度過",
+    "spend a lot of time doing something 表示花很多時間做某件事，過去式與過去分詞都是 spent。"
+   ],
+   [
+    "prepare",
+    "v.",
+    "準備",
+    "prepare food 表示準備食物，在 spend time 後面需要使用 V-ing 形式。"
+   ],
+   [
+    "try",
+    "v.",
+    "嘗試；試吃",
+    "try new food 表示嘗試新的食物，在本題是品嚐不同料理的意思。"
+   ],
+   [
+    "guest",
+    "n.",
+    "客人；賓客",
+    "guests 在本題指參加百樂餐聚會的人。"
+   ]
+  ],
+  "memo": "人 spend 時間 doing，It takes 人 時間 to do；看到 and 也要檢查前後動詞形式是否平行。",
+  "hints": [
+   "圈出空格前面的 spend a lot of time。",
+   "回想 spend 和 take 表示花費時間時，後面的動詞形式有什麼不同。",
+   "觀察空格後面的 and trying，讓空格中的動詞與 trying 使用相同的形式。"
+  ]
+ },
+ {
+  "id": "orig-0084",
+  "source": {
+   "paper": "第二回",
+   "section": "閱讀測驗",
+   "no": 43
+  },
+  "ctx": "ctx-nyc",
+  "type": "mc",
+  "stem": "What will the writer do tomorrow?",
+  "options": {
+   "A": "They will go to the Brooklyn Bridge.",
+   "B": "They will see some paintings.",
+   "C": "They will watch Night at the Museum.",
+   "D": "They will go shopping in a department store."
+  },
+  "answer": "B",
+  "shuffle": true,
+  "concepts": [
+   "r-detail"
+  ],
+  "topics": [
+   "travel",
+   "art"
+  ],
+  "level": 3,
+  "tr": "作者明天將會做什麼？",
+  "full": "The writer will see some paintings.",
+  "steps": [
+   "先觀察題目中的 will 和 tomorrow，確認這題要找的是作者明天預計進行的活動，而不是昨天已經完成的行程。",
+   "找出文章第二段開頭的 Tomorrow, we are going to have a museum day.，以及後面的 I really want to see Monet's and Picasso's paintings。",
+   "這題在測驗閱讀理解中的細節定位與時間辨識，需要區分已經發生的活動、未來計畫，以及文章中單純提到的背景資訊。",
+   "作者明天早上將前往大都會藝術博物館，並且希望欣賞莫內與畢卡索的畫作，因此觀看畫作符合作者明天的預定行程。",
+   "前往布魯克林大橋是昨天已經完成的活動；《博物館驚魂夜》是用來介紹博物館的電影背景資訊，不代表作者明天要看電影；文章也沒有提到去百貨公司購物的計畫。"
+  ],
+  "point": {
+   "name": "閱讀理解：時間線與未來行程辨識",
+   "formula": "yesterday + 過去式 = 過去活動；tomorrow + will / be going to + 原形動詞 = 未來活動",
+   "tip": "閱讀旅遊日記時，可以先畫出簡單的時間線，將昨天、今天和明天的活動分開；如果文章提到電影、書籍或著名人物，也要確認它們是實際行程，還是單純用來介紹景點的背景資訊。"
+  },
+  "opts": {
+   "A": "他們將前往布魯克林大橋：文章第一段指出作者昨天已經騎腳踏車前往布魯克林大橋，因此不是明天的預定活動。",
+   "B": "他們將欣賞一些畫作：文章指出作者明天早上會前往大都會藝術博物館，並希望欣賞莫內與畢卡索的畫作，因此符合題意。",
+   "C": "他們將觀看《博物館驚魂夜》：文章提到美國自然史博物館是這部電影的故事場景，但沒有說作者明天要觀看這部電影。",
+   "D": "他們將前往百貨公司購物：文章沒有提到百貨公司或購物行程，因此缺乏支持這個選項的線索。"
+  },
+  "err": {
+   "A": "如果你選 A，可能是因為你正確記住了作者曾經前往布魯克林大橋，但還需要確認這項活動發生的日期，下次可以先將文章中的行程按照時間順序分類。",
+   "C": "如果你選 C，可能是因為你注意到文章第二段確實提到 Night at the Museum，但可以再看看 It was the setting for 這個片語，確認作者是在介紹電影的故事場景，而不是安排觀影活動。",
+   "D": "如果你選 D，可能是因為你聯想到前往紐約旅遊時常見的購物活動，但閱讀測驗需要根據文章提供的資訊作答，而不是依照一般旅遊經驗推測。"
+  },
+  "vocab": [
+   [
+    "painting",
+    "n.",
+    "畫作；繪畫作品",
+    "Monet's and Picasso's paintings 表示莫內與畢卡索各自的畫作。"
+   ],
+   [
+    "museum",
+    "n.",
+    "博物館；美術館",
+    "have a museum day 表示安排一整天參觀博物館或美術館。"
+   ],
+   [
+    "setting",
+    "n.",
+    "故事背景；場景",
+    "the setting for the movie 表示電影故事發生的場景，不一定代表實際拍攝地點。"
+   ],
+   [
+    "department store",
+    "n.",
+    "百貨公司",
+    "go shopping in a department store 表示到百貨公司購物，但這不是文章中提到的行程。"
+   ]
+  ],
+  "memo": "旅遊閱讀題先整理時間線，再區分實際行程、未來計畫與景點背景資訊。",
+  "hints": [
+   "注意題目中的 tomorrow，並找出文章中從 Tomorrow 開始的段落。",
+   "將作者昨天已經完成的活動與明天預計進行的活動分開。",
+   "仔細閱讀作者明天早上要參觀的場所，以及 I really want to see 後面提到的內容，再與四個選項比較。"
+  ]
+ }
+]
